@@ -3,3 +3,7 @@
 _raw/
 
 .DS_Store
+
+# Raw political data used by scripts/build_pai.py. Only the derived
+# assets/data/pai.json ships with the site.
+assets/data/*.csv
