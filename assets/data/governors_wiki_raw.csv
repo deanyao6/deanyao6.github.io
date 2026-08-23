@@ -1,0 +1,4208 @@
+state,term_start,term_end,party
+Alabama,1819,1820,D
+Alabama,1820,1821,D
+Alabama,1821,1825,D
+Alabama,1821,1825,D
+Alabama,1825,1829,D
+Alabama,1825,1829,D
+Alabama,1829,1831,D
+Alabama,1831,1831,D
+Alabama,1831,1835,D
+Alabama,1831,1835,D
+Alabama,1835,1837,D
+Alabama,1837,1837,D
+Alabama,1837,1841,D
+Alabama,1837,1841,D
+Alabama,1841,1845,D
+Alabama,1841,1845,D
+Alabama,1845,1847,O
+Alabama,1847,1849,D
+Alabama,1849,1853,D
+Alabama,1849,1853,D
+Alabama,1853,1857,D
+Alabama,1853,1857,D
+Alabama,1857,1861,D
+Alabama,1857,1861,D
+Alabama,1861,1863,D
+Alabama,1863,1865,O
+Alabama,1865,1865,O
+Alabama,1865,1865,O
+Alabama,1865,1868,O
+Alabama,1867,1868,O
+Alabama,1868,1870,R
+Alabama,1868,1870,R
+Alabama,1870,1872,D
+Alabama,1872,1874,R
+Alabama,1874,1878,D
+Alabama,1874,1878,D
+Alabama,1878,1882,D
+Alabama,1878,1882,D
+Alabama,1882,1886,D
+Alabama,1882,1886,D
+Alabama,1886,1890,D
+Alabama,1886,1890,D
+Alabama,1890,1894,D
+Alabama,1890,1894,D
+Alabama,1894,1896,D
+Alabama,1896,1900,D
+Alabama,1896,1900,D
+Alabama,1900,1900,D
+Alabama,1900,1901,D
+Alabama,1901,1907,D
+Alabama,1901,1907,D
+Alabama,1907,1911,D
+Alabama,1911,1915,D
+Alabama,1915,1919,D
+Alabama,1919,1923,D
+Alabama,1923,1927,D
+Alabama,1927,1931,D
+Alabama,1931,1935,D
+Alabama,1935,1939,D
+Alabama,1935,1939,D
+Alabama,1939,1943,D
+Alabama,1943,1947,D
+Alabama,1947,1951,D
+Alabama,1951,1955,D
+Alabama,1955,1959,D
+Alabama,1959,1963,D
+Alabama,1963,1967,D
+Alabama,1967,1968,D
+Alabama,1968,1971,D
+Alabama,1971,1979,D
+Alabama,1971,1979,D
+Alabama,1979,1983,D
+Alabama,1983,1987,D
+Alabama,1987,1993,R
+Alabama,1987,1993,R
+Alabama,1993,1995,D
+Alabama,1995,1999,R
+Alabama,1999,2003,D
+Alabama,2003,2011,R
+Alabama,2003,2011,R
+Alabama,2011,2017,R
+Alabama,2011,2017,R
+Alabama,2017,2025,R
+Alabama,2017,2025,R
+Alabama,2017,2025,R
+Alaska,1959,1966,D
+Alaska,1959,1966,D
+Alaska,1966,1969,R
+Alaska,1969,1970,R
+Alaska,1970,1974,D
+Alaska,1974,1982,R
+Alaska,1974,1982,R
+Alaska,1982,1986,D
+Alaska,1986,1990,D
+Alaska,1990,1994,O
+Alaska,1994,2002,D
+Alaska,1994,2002,D
+Alaska,2002,2006,R
+Alaska,2006,2009,R
+Alaska,2009,2014,R
+Alaska,2009,2014,R
+Alaska,2009,2014,R
+Alaska,2014,2018,O
+Alaska,2014,2018,O
+Alaska,2018,2025,R
+Alaska,2018,2025,R
+Arizona,1912,1917,D
+Arizona,1912,1917,D
+Arizona,1917,1917,R
+Arizona,1917,1919,D
+Arizona,1919,1923,R
+Arizona,1919,1923,R
+Arizona,1923,1929,D
+Arizona,1923,1929,D
+Arizona,1923,1929,D
+Arizona,1929,1931,R
+Arizona,1931,1933,D
+Arizona,1933,1937,D
+Arizona,1933,1937,D
+Arizona,1937,1939,D
+Arizona,1939,1941,D
+Arizona,1941,1948,D
+Arizona,1941,1948,D
+Arizona,1941,1948,D
+Arizona,1941,1948,D
+Arizona,1948,1951,D
+Arizona,1948,1951,D
+Arizona,1951,1955,R
+Arizona,1951,1955,R
+Arizona,1955,1959,D
+Arizona,1955,1959,D
+Arizona,1959,1965,R
+Arizona,1959,1965,R
+Arizona,1959,1965,R
+Arizona,1965,1967,D
+Arizona,1967,1975,R
+Arizona,1967,1975,R
+Arizona,1967,1975,R
+Arizona,1975,1977,D
+Arizona,1977,1978,D
+Arizona,1978,1987,D
+Arizona,1978,1987,D
+Arizona,1978,1987,D
+Arizona,1987,1988,R
+Arizona,1988,1991,D
+Arizona,1991,1997,R
+Arizona,1991,1997,R
+Arizona,1997,2003,R
+Arizona,1997,2003,R
+Arizona,2003,2009,D
+Arizona,2003,2009,D
+Arizona,2009,2015,R
+Arizona,2009,2015,R
+Arizona,2015,2023,R
+Arizona,2015,2023,R
+Arizona,2023,2025,D
+Arkansas,1836,1840,D
+Arkansas,1840,1844,D
+Arkansas,1844,1844,D
+Arkansas,1844,1849,D
+Arkansas,1844,1849,D
+Arkansas,1849,1849,D
+Arkansas,1849,1852,D
+Arkansas,1852,1860,D
+Arkansas,1852,1860,D
+Arkansas,1860,1862,D
+Arkansas,1862,1862,D
+Arkansas,1862,1865,O
+Arkansas,1864,1868,O
+Arkansas,1864,1868,O
+Arkansas,1868,1871,R
+Arkansas,1868,1871,R
+Arkansas,1871,1873,R
+Arkansas,1873,1874,R
+Arkansas,1874,1877,D
+Arkansas,1877,1881,D
+Arkansas,1877,1881,D
+Arkansas,1881,1883,D
+Arkansas,1883,1885,D
+Arkansas,1885,1889,D
+Arkansas,1885,1889,D
+Arkansas,1889,1893,D
+Arkansas,1889,1893,D
+Arkansas,1893,1895,D
+Arkansas,1895,1897,D
+Arkansas,1897,1901,D
+Arkansas,1897,1901,D
+Arkansas,1901,1907,D
+Arkansas,1901,1907,D
+Arkansas,1901,1907,D
+Arkansas,1907,1907,D
+Arkansas,1907,1907,D
+Arkansas,1907,1909,D
+Arkansas,1909,1909,D
+Arkansas,1909,1913,D
+Arkansas,1909,1913,D
+Arkansas,1913,1913,D
+Arkansas,1913,1913,D
+Arkansas,1913,1913,D
+Arkansas,1913,1917,D
+Arkansas,1913,1917,D
+Arkansas,1917,1921,D
+Arkansas,1917,1921,D
+Arkansas,1921,1925,D
+Arkansas,1921,1925,D
+Arkansas,1925,1927,D
+Arkansas,1927,1928,D
+Arkansas,1928,1933,D
+Arkansas,1928,1933,D
+Arkansas,1928,1933,D
+Arkansas,1933,1937,D
+Arkansas,1933,1937,D
+Arkansas,1937,1941,D
+Arkansas,1937,1941,D
+Arkansas,1941,1945,D
+Arkansas,1941,1945,D
+Arkansas,1945,1949,D
+Arkansas,1945,1949,D
+Arkansas,1949,1953,D
+Arkansas,1949,1953,D
+Arkansas,1953,1955,D
+Arkansas,1955,1967,D
+Arkansas,1955,1967,D
+Arkansas,1955,1967,D
+Arkansas,1955,1967,D
+Arkansas,1955,1967,D
+Arkansas,1955,1967,D
+Arkansas,1967,1971,R
+Arkansas,1967,1971,R
+Arkansas,1971,1975,D
+Arkansas,1971,1975,D
+Arkansas,1975,1975,D
+Arkansas,1975,1979,D
+Arkansas,1975,1979,D
+Arkansas,1979,1979,D
+Arkansas,1979,1981,D
+Arkansas,1981,1983,R
+Arkansas,1983,1992,D
+Arkansas,1983,1992,D
+Arkansas,1983,1992,D
+Arkansas,1983,1992,D
+Arkansas,1992,1996,D
+Arkansas,1992,1996,D
+Arkansas,1992,1996,D
+Arkansas,1996,2007,R
+Arkansas,1996,2007,R
+Arkansas,1996,2007,R
+Arkansas,1996,2007,R
+Arkansas,1996,2007,R
+Arkansas,2007,2015,D
+Arkansas,2007,2015,D
+Arkansas,2007,2015,D
+Arkansas,2015,2023,R
+Arkansas,2015,2023,R
+Arkansas,2023,2025,R
+California,1849,1851,O
+California,1851,1852,O
+California,1852,1856,D
+California,1852,1856,D
+California,1856,1858,O
+California,1858,1860,D
+California,1860,1860,D
+California,1860,1862,D
+California,1860,1862,D
+California,1862,1863,R
+California,1863,1867,O
+California,1867,1871,D
+California,1871,1875,R
+California,1875,1875,R
+California,1875,1880,D
+California,1880,1883,R
+California,1883,1887,D
+California,1887,1887,D
+California,1887,1891,R
+California,1891,1895,R
+California,1895,1899,D
+California,1895,1899,D
+California,1895,1899,D
+California,1899,1903,R
+California,1903,1907,R
+California,1907,1911,R
+California,1911,1917,R
+California,1911,1917,O
+California,1911,1917,O
+California,1911,1917,O
+California,1917,1923,R
+California,1917,1923,R
+California,1923,1927,R
+California,1927,1931,R
+California,1927,1931,R
+California,1927,1931,R
+California,1931,1934,R
+California,1934,1939,R
+California,1934,1939,R
+California,1939,1943,D
+California,1943,1953,R
+California,1943,1953,R
+California,1943,1953,R
+California,1953,1959,R
+California,1953,1959,R
+California,1959,1967,D
+California,1959,1967,D
+California,1967,1975,R
+California,1967,1975,R
+California,1967,1975,R
+California,1967,1975,R
+California,1975,1983,D
+California,1975,1983,D
+California,1983,1991,R
+California,1983,1991,R
+California,1991,1999,R
+California,1991,1999,R
+California,1999,2003,D
+California,1999,2003,D
+California,2003,2011,R
+California,2003,2011,R
+California,2003,2011,R
+California,2003,2011,R
+California,2011,2019,D
+California,2011,2019,D
+California,2011,2019,D
+California,2019,2025,D
+California,2019,2025,D
+California,2019,2025,D
+Colorado,1876,1879,R
+Colorado,1879,1883,R
+Colorado,1879,1883,R
+Colorado,1883,1885,D
+Colorado,1885,1887,R
+Colorado,1887,1889,D
+Colorado,1889,1891,R
+Colorado,1891,1893,R
+Colorado,1893,1895,O
+Colorado,1895,1897,R
+Colorado,1897,1899,D
+Colorado,1899,1901,D
+Colorado,1901,1903,D
+Colorado,1903,1905,R
+Colorado,1905,1905,D
+Colorado,1905,1905,R
+Colorado,1905,1907,R
+Colorado,1905,1907,R
+Colorado,1907,1909,R
+Colorado,1909,1913,D
+Colorado,1909,1913,D
+Colorado,1913,1915,D
+Colorado,1915,1917,R
+Colorado,1917,1919,D
+Colorado,1919,1923,R
+Colorado,1919,1923,R
+Colorado,1923,1925,D
+Colorado,1925,1927,R
+Colorado,1927,1933,D
+Colorado,1927,1933,D
+Colorado,1927,1933,D
+Colorado,1933,1937,D
+Colorado,1933,1937,D
+Colorado,1937,1937,D
+Colorado,1937,1939,D
+Colorado,1939,1943,R
+Colorado,1939,1943,R
+Colorado,1943,1947,R
+Colorado,1943,1947,R
+Colorado,1947,1950,D
+Colorado,1947,1950,D
+Colorado,1950,1951,D
+Colorado,1951,1955,R
+Colorado,1951,1955,R
+Colorado,1955,1957,D
+Colorado,1957,1963,D
+Colorado,1957,1963,D
+Colorado,1963,1973,R
+Colorado,1963,1973,R
+Colorado,1963,1973,R
+Colorado,1973,1975,R
+Colorado,1975,1987,D
+Colorado,1975,1987,D
+Colorado,1975,1987,D
+Colorado,1987,1999,D
+Colorado,1987,1999,D
+Colorado,1987,1999,D
+Colorado,1987,1999,D
+Colorado,1999,2007,R
+Colorado,1999,2007,R
+Colorado,2007,2011,D
+Colorado,2011,2019,D
+Colorado,2011,2019,D
+Colorado,2011,2019,D
+Colorado,2019,2025,D
+Colorado,2019,2025,D
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1809,O
+Connecticut,1809,1811,O
+Connecticut,1809,1811,O
+Connecticut,1811,1812,O
+Connecticut,1811,1812,O
+Connecticut,1812,1817,O
+Connecticut,1812,1817,O
+Connecticut,1812,1817,O
+Connecticut,1812,1817,O
+Connecticut,1812,1817,O
+Connecticut,1812,1817,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1817,1827,O
+Connecticut,1827,1831,D
+Connecticut,1827,1831,R
+Connecticut,1827,1831,R
+Connecticut,1827,1831,R
+Connecticut,1831,1833,R
+Connecticut,1831,1833,R
+Connecticut,1831,1833,R
+Connecticut,1833,1834,D
+Connecticut,1834,1835,O
+Connecticut,1835,1838,D
+Connecticut,1835,1838,D
+Connecticut,1835,1838,D
+Connecticut,1838,1842,O
+Connecticut,1838,1842,O
+Connecticut,1838,1842,O
+Connecticut,1838,1842,O
+Connecticut,1842,1844,D
+Connecticut,1842,1844,D
+Connecticut,1844,1846,O
+Connecticut,1844,1846,O
+Connecticut,1846,1847,D
+Connecticut,1847,1849,O
+Connecticut,1847,1849,O
+Connecticut,1849,1850,O
+Connecticut,1850,1853,D
+Connecticut,1850,1853,D
+Connecticut,1850,1853,D
+Connecticut,1850,1853,D
+Connecticut,1853,1854,D
+Connecticut,1854,1855,O
+Connecticut,1855,1857,O
+Connecticut,1855,1857,O
+Connecticut,1857,1858,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1858,1866,R
+Connecticut,1866,1867,R
+Connecticut,1867,1869,D
+Connecticut,1867,1869,D
+Connecticut,1869,1870,R
+Connecticut,1870,1871,D
+Connecticut,1871,1873,R
+Connecticut,1871,1873,R
+Connecticut,1873,1877,D
+Connecticut,1873,1877,D
+Connecticut,1873,1877,D
+Connecticut,1873,1877,D
+Connecticut,1877,1879,D
+Connecticut,1879,1881,R
+Connecticut,1881,1883,R
+Connecticut,1883,1885,D
+Connecticut,1885,1887,R
+Connecticut,1887,1889,R
+Connecticut,1889,1893,R
+Connecticut,1889,1893,R
+Connecticut,1893,1895,D
+Connecticut,1895,1897,R
+Connecticut,1897,1899,R
+Connecticut,1899,1901,R
+Connecticut,1901,1903,R
+Connecticut,1903,1905,R
+Connecticut,1905,1907,R
+Connecticut,1907,1909,R
+Connecticut,1909,1909,R
+Connecticut,1909,1911,R
+Connecticut,1911,1915,D
+Connecticut,1911,1915,D
+Connecticut,1915,1921,R
+Connecticut,1915,1921,R
+Connecticut,1915,1921,R
+Connecticut,1921,1923,R
+Connecticut,1923,1925,R
+Connecticut,1925,1925,R
+Connecticut,1925,1931,R
+Connecticut,1925,1931,R
+Connecticut,1925,1931,R
+Connecticut,1931,1939,D
+Connecticut,1931,1939,D
+Connecticut,1931,1939,D
+Connecticut,1931,1939,D
+Connecticut,1939,1941,R
+Connecticut,1941,1943,D
+Connecticut,1943,1946,R
+Connecticut,1943,1946,R
+Connecticut,1946,1947,D
+Connecticut,1947,1948,R
+Connecticut,1948,1949,R
+Connecticut,1949,1951,D
+Connecticut,1951,1955,R
+Connecticut,1955,1961,D
+Connecticut,1955,1961,D
+Connecticut,1961,1971,D
+Connecticut,1961,1971,D
+Connecticut,1961,1971,D
+Connecticut,1961,1971,D
+Connecticut,1971,1975,R
+Connecticut,1971,1975,R
+Connecticut,1975,1980,D
+Connecticut,1975,1980,D
+Connecticut,1980,1991,D
+Connecticut,1980,1991,D
+Connecticut,1980,1991,D
+Connecticut,1991,1995,O
+Connecticut,1995,2004,R
+Connecticut,1995,2004,R
+Connecticut,1995,2004,R
+Connecticut,2004,2011,R
+Connecticut,2004,2011,R
+Connecticut,2011,2019,D
+Connecticut,2011,2019,D
+Connecticut,2019,2025,D
+Connecticut,2019,2025,D
+Delaware,1801,1801,O
+Delaware,1801,1802,O
+Delaware,1802,1805,D
+Delaware,1805,1808,O
+Delaware,1808,1811,O
+Delaware,1811,1814,D
+Delaware,1814,1817,O
+Delaware,1817,1820,O
+Delaware,1820,1821,O
+Delaware,1821,1822,D
+Delaware,1822,1823,O
+Delaware,1823,1823,D
+Delaware,1823,1824,D
+Delaware,1824,1827,O
+Delaware,1827,1830,O
+Delaware,1830,1833,R
+Delaware,1833,1836,D
+Delaware,1836,1837,O
+Delaware,1837,1841,O
+Delaware,1841,1845,O
+Delaware,1845,1846,O
+Delaware,1846,1846,O
+Delaware,1846,1847,O
+Delaware,1847,1851,D
+Delaware,1851,1855,D
+Delaware,1855,1859,O
+Delaware,1859,1863,D
+Delaware,1863,1865,O
+Delaware,1865,1871,D
+Delaware,1865,1871,D
+Delaware,1871,1875,D
+Delaware,1875,1879,D
+Delaware,1879,1883,D
+Delaware,1883,1887,D
+Delaware,1887,1891,D
+Delaware,1891,1895,D
+Delaware,1895,1895,R
+Delaware,1895,1897,D
+Delaware,1897,1901,D
+Delaware,1901,1905,R
+Delaware,1905,1909,R
+Delaware,1909,1913,R
+Delaware,1913,1917,R
+Delaware,1917,1921,R
+Delaware,1921,1925,R
+Delaware,1925,1929,R
+Delaware,1929,1937,R
+Delaware,1929,1937,R
+Delaware,1937,1941,D
+Delaware,1941,1949,R
+Delaware,1941,1949,R
+Delaware,1949,1953,D
+Delaware,1953,1960,R
+Delaware,1953,1960,R
+Delaware,1960,1961,R
+Delaware,1961,1965,D
+Delaware,1965,1969,D
+Delaware,1969,1973,R
+Delaware,1973,1977,D
+Delaware,1977,1985,R
+Delaware,1977,1985,R
+Delaware,1985,1993,R
+Delaware,1985,1993,R
+Delaware,1993,1993,R
+Delaware,1993,2001,D
+Delaware,1993,2001,D
+Delaware,2001,2009,D
+Delaware,2001,2009,D
+Delaware,2001,2009,D
+Delaware,2009,2017,D
+Delaware,2009,2017,D
+Delaware,2009,2017,D
+Delaware,2017,2025,D
+Delaware,2017,2025,D
+Delaware,2025,2025,D
+Delaware,2025,2025,D
+Florida,1845,1849,D
+Florida,1849,1853,O
+Florida,1853,1857,D
+Florida,1857,1861,D
+Florida,1861,1865,D
+Florida,1865,1865,D
+Florida,1865,1865,O
+Florida,1865,1865,O
+Florida,1865,1868,O
+Florida,1868,1873,R
+Florida,1868,1873,R
+Florida,1868,1873,R
+Florida,1868,1873,R
+Florida,1873,1874,R
+Florida,1874,1877,R
+Florida,1877,1881,D
+Florida,1877,1881,D
+Florida,1881,1885,D
+Florida,1885,1889,D
+Florida,1889,1893,D
+Florida,1893,1897,D
+Florida,1897,1901,D
+Florida,1901,1905,D
+Florida,1905,1909,D
+Florida,1909,1913,D
+Florida,1913,1917,D
+Florida,1917,1921,O
+Florida,1921,1925,D
+Florida,1925,1929,D
+Florida,1929,1933,D
+Florida,1933,1937,D
+Florida,1937,1941,D
+Florida,1941,1945,D
+Florida,1945,1949,D
+Florida,1949,1953,D
+Florida,1953,1953,D
+Florida,1953,1955,D
+Florida,1955,1961,D
+Florida,1955,1961,D
+Florida,1961,1965,D
+Florida,1965,1967,D
+Florida,1967,1971,R
+Florida,1967,1971,R
+Florida,1971,1979,D
+Florida,1971,1979,D
+Florida,1979,1987,D
+Florida,1979,1987,D
+Florida,1987,1987,D
+Florida,1987,1991,R
+Florida,1991,1998,D
+Florida,1991,1998,D
+Florida,1998,1999,D
+Florida,1999,2007,R
+Florida,1999,2007,R
+Florida,1999,2007,R
+Florida,2007,2011,R
+Florida,2011,2019,R
+Florida,2011,2019,R
+Florida,2011,2019,R
+Florida,2011,2019,R
+Florida,2019,2025,R
+Florida,2019,2025,R
+Florida,2019,2025,R
+Florida,2019,2025,R
+Georgia,1801,1801,D
+Georgia,1801,1801,D
+Georgia,1801,1801,D
+Georgia,1801,1802,D
+Georgia,1802,1806,D
+Georgia,1802,1806,D
+Georgia,1802,1806,D
+Georgia,1806,1809,D
+Georgia,1806,1809,D
+Georgia,1809,1813,D
+Georgia,1809,1813,D
+Georgia,1813,1815,D
+Georgia,1815,1817,D
+Georgia,1817,1819,D
+Georgia,1817,1819,D
+Georgia,1819,1819,D
+Georgia,1819,1823,D
+Georgia,1819,1823,D
+Georgia,1823,1827,D
+Georgia,1823,1827,D
+Georgia,1827,1829,D
+Georgia,1829,1831,D
+Georgia,1831,1835,D
+Georgia,1831,1835,D
+Georgia,1835,1837,D
+Georgia,1837,1839,O
+Georgia,1839,1843,D
+Georgia,1839,1843,D
+Georgia,1843,1847,O
+Georgia,1843,1847,O
+Georgia,1847,1851,D
+Georgia,1847,1851,D
+Georgia,1851,1853,O
+Georgia,1853,1857,D
+Georgia,1853,1857,D
+Georgia,1857,1865,D
+Georgia,1857,1865,D
+Georgia,1857,1865,D
+Georgia,1857,1865,D
+Georgia,1865,1865,O
+Georgia,1865,1868,D
+Georgia,1868,1868,O
+Georgia,1868,1871,R
+Georgia,1871,1872,R
+Georgia,1872,1877,D
+Georgia,1872,1877,D
+Georgia,1877,1882,D
+Georgia,1877,1882,D
+Georgia,1882,1883,D
+Georgia,1883,1883,D
+Georgia,1883,1886,D
+Georgia,1883,1886,D
+Georgia,1886,1890,D
+Georgia,1886,1890,D
+Georgia,1890,1894,D
+Georgia,1890,1894,D
+Georgia,1894,1898,D
+Georgia,1894,1898,D
+Georgia,1898,1902,D
+Georgia,1898,1902,D
+Georgia,1902,1907,D
+Georgia,1902,1907,D
+Georgia,1907,1909,D
+Georgia,1909,1911,D
+Georgia,1911,1911,D
+Georgia,1911,1912,D
+Georgia,1912,1913,D
+Georgia,1913,1915,D
+Georgia,1915,1917,D
+Georgia,1917,1921,D
+Georgia,1917,1921,D
+Georgia,1921,1923,D
+Georgia,1923,1927,D
+Georgia,1923,1927,D
+Georgia,1927,1931,D
+Georgia,1927,1931,D
+Georgia,1931,1933,D
+Georgia,1933,1937,D
+Georgia,1933,1937,D
+Georgia,1937,1941,D
+Georgia,1937,1941,D
+Georgia,1941,1943,D
+Georgia,1943,1947,D
+Georgia,1947,1947,D
+Georgia,1947,1948,D
+Georgia,1948,1955,D
+Georgia,1948,1955,D
+Georgia,1955,1959,D
+Georgia,1959,1963,D
+Georgia,1963,1967,D
+Georgia,1967,1971,D
+Georgia,1971,1975,D
+Georgia,1975,1983,D
+Georgia,1975,1983,D
+Georgia,1983,1991,D
+Georgia,1983,1991,D
+Georgia,1991,1999,D
+Georgia,1991,1999,D
+Georgia,1999,2003,D
+Georgia,2003,2011,R
+Georgia,2003,2011,R
+Georgia,2011,2019,R
+Georgia,2011,2019,R
+Georgia,2019,2025,R
+Georgia,2019,2025,R
+Hawaii,1959,1962,R
+Hawaii,1962,1974,D
+Hawaii,1962,1974,D
+Hawaii,1962,1974,D
+Hawaii,1962,1974,D
+Hawaii,1974,1986,D
+Hawaii,1974,1986,D
+Hawaii,1974,1986,D
+Hawaii,1986,1994,D
+Hawaii,1986,1994,D
+Hawaii,1994,2002,D
+Hawaii,1994,2002,D
+Hawaii,2002,2010,R
+Hawaii,2002,2010,R
+Hawaii,2010,2014,D
+Hawaii,2010,2014,D
+Hawaii,2010,2014,D
+Hawaii,2014,2022,D
+Hawaii,2014,2022,D
+Hawaii,2014,2022,D
+Hawaii,2014,2022,D
+Hawaii,2022,2025,D
+Idaho,1890,1890,R
+Idaho,1890,1893,R
+Idaho,1893,1897,R
+Idaho,1893,1897,R
+Idaho,1897,1901,D
+Idaho,1897,1901,D
+Idaho,1901,1903,D
+Idaho,1903,1905,R
+Idaho,1905,1909,R
+Idaho,1905,1909,R
+Idaho,1909,1911,R
+Idaho,1911,1913,D
+Idaho,1913,1915,R
+Idaho,1915,1919,D
+Idaho,1915,1919,D
+Idaho,1919,1923,R
+Idaho,1919,1923,R
+Idaho,1923,1927,R
+Idaho,1923,1927,R
+Idaho,1927,1931,R
+Idaho,1927,1931,R
+Idaho,1927,1931,R
+Idaho,1927,1931,R
+Idaho,1931,1937,D
+Idaho,1931,1937,D
+Idaho,1931,1937,D
+Idaho,1937,1939,D
+Idaho,1939,1941,R
+Idaho,1941,1943,D
+Idaho,1943,1945,R
+Idaho,1945,1945,D
+Idaho,1945,1947,D
+Idaho,1945,1947,D
+Idaho,1947,1951,R
+Idaho,1951,1955,R
+Idaho,1955,1967,R
+Idaho,1955,1967,R
+Idaho,1955,1967,R
+Idaho,1967,1971,R
+Idaho,1971,1977,D
+Idaho,1971,1977,D
+Idaho,1977,1987,D
+Idaho,1977,1987,D
+Idaho,1977,1987,D
+Idaho,1977,1987,D
+Idaho,1987,1995,D
+Idaho,1987,1995,D
+Idaho,1995,1999,R
+Idaho,1999,2006,R
+Idaho,1999,2006,R
+Idaho,1999,2006,R
+Idaho,1999,2006,R
+Idaho,2006,2007,R
+Idaho,2006,2007,R
+Idaho,2007,2019,R
+Idaho,2007,2019,R
+Idaho,2007,2019,R
+Idaho,2007,2019,R
+Idaho,2007,2019,R
+Idaho,2019,2025,R
+Idaho,2019,2025,R
+Illinois,1818,1822,D
+Illinois,1822,1826,O
+Illinois,1826,1830,D
+Illinois,1830,1834,D
+Illinois,1830,1834,D
+Illinois,1834,1834,D
+Illinois,1834,1838,O
+Illinois,1834,1838,O
+Illinois,1838,1842,D
+Illinois,1842,1846,D
+Illinois,1846,1853,D
+Illinois,1846,1853,D
+Illinois,1853,1857,D
+Illinois,1857,1860,R
+Illinois,1860,1861,R
+Illinois,1861,1865,R
+Illinois,1865,1869,R
+Illinois,1869,1873,R
+Illinois,1873,1873,R
+Illinois,1873,1877,R
+Illinois,1873,1877,R
+Illinois,1877,1883,R
+Illinois,1877,1883,R
+Illinois,1883,1885,R
+Illinois,1885,1889,R
+Illinois,1889,1893,R
+Illinois,1893,1897,D
+Illinois,1897,1901,R
+Illinois,1901,1905,R
+Illinois,1905,1913,R
+Illinois,1905,1913,R
+Illinois,1913,1917,D
+Illinois,1917,1921,R
+Illinois,1921,1929,R
+Illinois,1921,1929,R
+Illinois,1929,1933,R
+Illinois,1933,1940,D
+Illinois,1933,1940,D
+Illinois,1940,1941,D
+Illinois,1941,1949,R
+Illinois,1941,1949,R
+Illinois,1949,1953,D
+Illinois,1953,1961,R
+Illinois,1953,1961,R
+Illinois,1961,1968,D
+Illinois,1961,1968,D
+Illinois,1968,1969,D
+Illinois,1969,1973,R
+Illinois,1973,1977,D
+Illinois,1977,1991,R
+Illinois,1977,1991,R
+Illinois,1977,1991,R
+Illinois,1977,1991,R
+Illinois,1977,1991,R
+Illinois,1991,1999,R
+Illinois,1991,1999,R
+Illinois,1991,1999,R
+Illinois,1999,2003,R
+Illinois,2003,2009,D
+Illinois,2003,2009,D
+Illinois,2009,2015,D
+Illinois,2009,2015,D
+Illinois,2015,2019,R
+Illinois,2019,2025,D
+Illinois,2019,2025,D
+Indiana,1816,1822,D
+Indiana,1816,1822,D
+Indiana,1816,1822,D
+Indiana,1822,1822,D
+Indiana,1822,1825,D
+Indiana,1822,1825,D
+Indiana,1825,1831,D
+Indiana,1825,1831,D
+Indiana,1825,1831,D
+Indiana,1831,1837,R
+Indiana,1831,1837,O
+Indiana,1837,1840,O
+Indiana,1840,1843,O
+Indiana,1843,1848,D
+Indiana,1843,1848,D
+Indiana,1843,1848,D
+Indiana,1848,1849,D
+Indiana,1849,1857,D
+Indiana,1849,1857,D
+Indiana,1857,1860,D
+Indiana,1860,1861,D
+Indiana,1861,1861,R
+Indiana,1861,1867,R
+Indiana,1861,1867,O
+Indiana,1867,1873,O
+Indiana,1867,1873,R
+Indiana,1867,1873,R
+Indiana,1873,1877,D
+Indiana,1877,1880,D
+Indiana,1880,1881,D
+Indiana,1881,1885,R
+Indiana,1885,1889,D
+Indiana,1885,1889,D
+Indiana,1889,1891,R
+Indiana,1891,1893,R
+Indiana,1893,1897,D
+Indiana,1897,1901,R
+Indiana,1901,1905,R
+Indiana,1905,1909,R
+Indiana,1909,1913,D
+Indiana,1913,1917,D
+Indiana,1917,1921,R
+Indiana,1921,1924,R
+Indiana,1924,1925,R
+Indiana,1925,1929,R
+Indiana,1929,1933,R
+Indiana,1933,1937,D
+Indiana,1937,1941,D
+Indiana,1941,1945,D
+Indiana,1945,1949,R
+Indiana,1945,1949,R
+Indiana,1945,1949,R
+Indiana,1945,1949,R
+Indiana,1949,1953,D
+Indiana,1953,1957,R
+Indiana,1957,1961,R
+Indiana,1961,1965,D
+Indiana,1965,1969,D
+Indiana,1969,1973,R
+Indiana,1973,1981,R
+Indiana,1973,1981,R
+Indiana,1981,1989,R
+Indiana,1981,1989,R
+Indiana,1989,1997,D
+Indiana,1989,1997,D
+Indiana,1997,2003,D
+Indiana,1997,2003,D
+Indiana,2003,2005,D
+Indiana,2003,2005,D
+Indiana,2005,2013,R
+Indiana,2005,2013,R
+Indiana,2013,2017,R
+Indiana,2013,2017,R
+Indiana,2013,2017,R
+Indiana,2017,2025,R
+Indiana,2017,2025,R
+Indiana,2025,2025,R
+Iowa,1846,1850,D
+Iowa,1850,1854,D
+Iowa,1854,1858,O
+Iowa,1858,1860,R
+Iowa,1860,1864,R
+Iowa,1860,1864,R
+Iowa,1864,1868,R
+Iowa,1864,1868,R
+Iowa,1868,1872,R
+Iowa,1868,1872,R
+Iowa,1868,1872,R
+Iowa,1868,1872,R
+Iowa,1872,1876,R
+Iowa,1872,1876,R
+Iowa,1876,1877,R
+Iowa,1877,1878,R
+Iowa,1878,1882,R
+Iowa,1878,1882,R
+Iowa,1882,1886,R
+Iowa,1882,1886,R
+Iowa,1886,1890,R
+Iowa,1886,1890,R
+Iowa,1890,1894,D
+Iowa,1890,1894,D
+Iowa,1894,1896,R
+Iowa,1896,1898,R
+Iowa,1898,1902,R
+Iowa,1898,1902,R
+Iowa,1902,1908,R
+Iowa,1902,1908,R
+Iowa,1902,1908,R
+Iowa,1908,1909,R
+Iowa,1909,1913,R
+Iowa,1909,1913,R
+Iowa,1913,1917,R
+Iowa,1913,1917,R
+Iowa,1917,1921,R
+Iowa,1917,1921,R
+Iowa,1921,1925,R
+Iowa,1921,1925,R
+Iowa,1925,1931,R
+Iowa,1925,1931,R
+Iowa,1925,1931,R
+Iowa,1925,1931,R
+Iowa,1925,1931,R
+Iowa,1931,1933,R
+Iowa,1933,1937,D
+Iowa,1933,1937,D
+Iowa,1937,1939,D
+Iowa,1939,1943,R
+Iowa,1939,1943,R
+Iowa,1943,1945,R
+Iowa,1945,1949,R
+Iowa,1945,1949,R
+Iowa,1949,1954,R
+Iowa,1949,1954,R
+Iowa,1949,1954,R
+Iowa,1954,1955,R
+Iowa,1955,1957,R
+Iowa,1957,1961,D
+Iowa,1957,1961,D
+Iowa,1961,1963,R
+Iowa,1963,1969,D
+Iowa,1963,1969,D
+Iowa,1963,1969,D
+Iowa,1969,1969,D
+Iowa,1969,1983,R
+Iowa,1969,1983,R
+Iowa,1969,1983,R
+Iowa,1969,1983,R
+Iowa,1969,1983,R
+Iowa,1983,1999,R
+Iowa,1983,1999,R
+Iowa,1983,1999,R
+Iowa,1983,1999,R
+Iowa,1999,2007,D
+Iowa,1999,2007,D
+Iowa,2007,2011,D
+Iowa,2011,2017,R
+Iowa,2011,2017,R
+Iowa,2017,2025,R
+Iowa,2017,2025,R
+Iowa,2017,2025,R
+Iowa,2017,2025,R
+Iowa,2017,2025,R
+Iowa,2017,2025,R
+Kansas,1861,1863,R
+Kansas,1863,1865,R
+Kansas,1865,1868,R
+Kansas,1865,1868,R
+Kansas,1868,1869,R
+Kansas,1869,1873,R
+Kansas,1869,1873,R
+Kansas,1873,1877,R
+Kansas,1873,1877,R
+Kansas,1877,1879,R
+Kansas,1877,1879,R
+Kansas,1879,1883,R
+Kansas,1879,1883,R
+Kansas,1883,1885,D
+Kansas,1885,1889,R
+Kansas,1885,1889,R
+Kansas,1889,1893,R
+Kansas,1889,1893,R
+Kansas,1893,1895,O
+Kansas,1895,1897,R
+Kansas,1897,1899,O
+Kansas,1899,1903,R
+Kansas,1899,1903,R
+Kansas,1903,1905,R
+Kansas,1905,1909,R
+Kansas,1905,1909,R
+Kansas,1909,1913,R
+Kansas,1909,1913,R
+Kansas,1913,1915,D
+Kansas,1915,1919,R
+Kansas,1915,1919,R
+Kansas,1919,1923,R
+Kansas,1919,1923,R
+Kansas,1923,1925,D
+Kansas,1925,1929,R
+Kansas,1925,1929,R
+Kansas,1929,1931,R
+Kansas,1931,1933,D
+Kansas,1933,1937,R
+Kansas,1933,1937,R
+Kansas,1937,1939,D
+Kansas,1939,1943,R
+Kansas,1939,1943,R
+Kansas,1943,1947,R
+Kansas,1943,1947,R
+Kansas,1947,1950,R
+Kansas,1947,1950,R
+Kansas,1950,1951,R
+Kansas,1951,1955,R
+Kansas,1951,1955,R
+Kansas,1955,1957,R
+Kansas,1957,1957,R
+Kansas,1957,1961,D
+Kansas,1957,1961,D
+Kansas,1961,1965,R
+Kansas,1961,1965,R
+Kansas,1965,1967,R
+Kansas,1967,1975,D
+Kansas,1967,1975,D
+Kansas,1967,1975,D
+Kansas,1967,1975,D
+Kansas,1975,1979,R
+Kansas,1979,1987,D
+Kansas,1979,1987,D
+Kansas,1987,1991,R
+Kansas,1991,1995,D
+Kansas,1995,2003,R
+Kansas,1995,2003,R
+Kansas,1995,2003,R
+Kansas,1995,2003,R
+Kansas,2003,2009,D
+Kansas,2003,2009,D
+Kansas,2009,2011,D
+Kansas,2009,2011,D
+Kansas,2011,2018,R
+Kansas,2011,2018,R
+Kansas,2018,2019,R
+Kansas,2018,2019,R
+Kansas,2019,2025,D
+Kansas,2019,2025,D
+Kansas,2019,2025,D
+Kentucky,1804,1804,D
+Kentucky,1804,1804,D
+Kentucky,1804,1808,D
+Kentucky,1804,1808,D
+Kentucky,1804,1808,D
+Kentucky,1808,1812,D
+Kentucky,1812,1816,D
+Kentucky,1816,1816,D
+Kentucky,1816,1820,D
+Kentucky,1820,1824,D
+Kentucky,1824,1828,D
+Kentucky,1828,1832,R
+Kentucky,1832,1834,D
+Kentucky,1834,1836,R
+Kentucky,1836,1839,O
+Kentucky,1839,1840,O
+Kentucky,1840,1844,O
+Kentucky,1844,1848,O
+Kentucky,1848,1850,O
+Kentucky,1850,1851,O
+Kentucky,1851,1855,D
+Kentucky,1855,1859,O
+Kentucky,1859,1862,D
+Kentucky,1859,1862,D
+Kentucky,1862,1863,D
+Kentucky,1863,1867,D
+Kentucky,1867,1867,D
+Kentucky,1867,1871,D
+Kentucky,1867,1871,D
+Kentucky,1871,1875,D
+Kentucky,1871,1875,D
+Kentucky,1875,1879,D
+Kentucky,1879,1883,D
+Kentucky,1883,1887,D
+Kentucky,1887,1891,D
+Kentucky,1891,1895,D
+Kentucky,1895,1899,R
+Kentucky,1899,1900,R
+Kentucky,1900,1900,D
+Kentucky,1900,1907,D
+Kentucky,1900,1907,D
+Kentucky,1900,1907,D
+Kentucky,1907,1911,R
+Kentucky,1911,1915,D
+Kentucky,1915,1919,D
+Kentucky,1919,1919,D
+Kentucky,1919,1923,R
+Kentucky,1923,1927,D
+Kentucky,1927,1931,R
+Kentucky,1931,1935,D
+Kentucky,1935,1939,D
+Kentucky,1939,1943,D
+Kentucky,1939,1943,D
+Kentucky,1943,1947,R
+Kentucky,1947,1950,D
+Kentucky,1950,1955,D
+Kentucky,1950,1955,D
+Kentucky,1955,1959,D
+Kentucky,1959,1963,D
+Kentucky,1963,1967,D
+Kentucky,1967,1971,R
+Kentucky,1971,1974,D
+Kentucky,1974,1979,D
+Kentucky,1974,1979,D
+Kentucky,1979,1983,D
+Kentucky,1983,1987,D
+Kentucky,1987,1991,D
+Kentucky,1991,1995,D
+Kentucky,1995,2003,D
+Kentucky,1995,2003,D
+Kentucky,2003,2007,R
+Kentucky,2007,2015,D
+Kentucky,2007,2015,D
+Kentucky,2007,2015,D
+Kentucky,2015,2019,R
+Kentucky,2019,2025,D
+Kentucky,2019,2025,D
+Louisiana,1812,1816,D
+Louisiana,1816,1820,D
+Louisiana,1820,1824,D
+Louisiana,1824,1824,D
+Louisiana,1824,1828,R
+Louisiana,1828,1829,R
+Louisiana,1829,1830,R
+Louisiana,1830,1831,R
+Louisiana,1831,1835,R
+Louisiana,1835,1839,O
+Louisiana,1839,1843,O
+Louisiana,1843,1846,D
+Louisiana,1846,1850,D
+Louisiana,1850,1853,D
+Louisiana,1853,1856,D
+Louisiana,1853,1856,D
+Louisiana,1856,1860,D
+Louisiana,1856,1860,D
+Louisiana,1860,1864,D
+Louisiana,1862,1864,O
+Louisiana,1864,1865,D
+Louisiana,1864,1865,R
+Louisiana,1865,1867,O
+Louisiana,1865,1867,O
+Louisiana,1867,1868,O
+Louisiana,1868,1868,O
+Louisiana,1868,1872,O
+Louisiana,1868,1872,R
+Louisiana,1868,1872,R
+Louisiana,1868,1872,R
+Louisiana,1872,1873,R
+Louisiana,1873,1873,D
+Louisiana,1873,1877,R
+Louisiana,1877,1877,R
+Louisiana,1877,1880,D
+Louisiana,1880,1881,D
+Louisiana,1881,1888,D
+Louisiana,1881,1888,D
+Louisiana,1881,1888,D
+Louisiana,1888,1892,D
+Louisiana,1892,1900,D
+Louisiana,1892,1900,D
+Louisiana,1892,1900,D
+Louisiana,1892,1900,D
+Louisiana,1900,1904,D
+Louisiana,1904,1908,D
+Louisiana,1908,1912,D
+Louisiana,1912,1916,D
+Louisiana,1916,1920,D
+Louisiana,1920,1924,D
+Louisiana,1920,1924,D
+Louisiana,1924,1926,D
+Louisiana,1926,1928,D
+Louisiana,1928,1932,D
+Louisiana,1928,1932,D
+Louisiana,1932,1932,D
+Louisiana,1932,1936,D
+Louisiana,1932,1936,D
+Louisiana,1936,1936,D
+Louisiana,1936,1939,D
+Louisiana,1939,1940,D
+Louisiana,1940,1944,D
+Louisiana,1944,1948,D
+Louisiana,1948,1952,D
+Louisiana,1952,1956,D
+Louisiana,1956,1960,D
+Louisiana,1960,1964,D
+Louisiana,1964,1972,D
+Louisiana,1964,1972,D
+Louisiana,1972,1980,D
+Louisiana,1972,1980,D
+Louisiana,1980,1984,R
+Louisiana,1984,1988,D
+Louisiana,1988,1992,D
+Louisiana,1992,1996,D
+Louisiana,1996,2004,R
+Louisiana,1996,2004,R
+Louisiana,2004,2008,D
+Louisiana,2008,2016,R
+Louisiana,2008,2016,R
+Louisiana,2008,2016,R
+Louisiana,2008,2016,R
+Louisiana,2016,2024,D
+Louisiana,2016,2024,D
+Louisiana,2024,2025,R
+Maine,1820,1821,D
+Maine,1821,1821,D
+Maine,1821,1822,D
+Maine,1822,1822,D
+Maine,1822,1827,D
+Maine,1822,1827,D
+Maine,1822,1827,D
+Maine,1822,1827,D
+Maine,1822,1827,D
+Maine,1827,1829,D
+Maine,1827,1829,D
+Maine,1827,1829,D
+Maine,1829,1830,D
+Maine,1830,1830,D
+Maine,1830,1831,R
+Maine,1831,1834,D
+Maine,1831,1834,D
+Maine,1831,1834,D
+Maine,1834,1838,D
+Maine,1834,1838,D
+Maine,1834,1838,D
+Maine,1834,1838,D
+Maine,1838,1839,O
+Maine,1839,1841,D
+Maine,1839,1841,D
+Maine,1841,1841,O
+Maine,1841,1842,O
+Maine,1842,1843,D
+Maine,1842,1843,D
+Maine,1843,1844,D
+Maine,1844,1844,D
+Maine,1844,1844,D
+Maine,1844,1847,D
+Maine,1844,1847,D
+Maine,1844,1847,D
+Maine,1847,1850,D
+Maine,1847,1850,D
+Maine,1847,1850,D
+Maine,1850,1853,D
+Maine,1850,1853,D
+Maine,1853,1855,O
+Maine,1853,1855,O
+Maine,1855,1856,R
+Maine,1856,1857,D
+Maine,1857,1857,R
+Maine,1857,1858,R
+Maine,1858,1861,R
+Maine,1858,1861,R
+Maine,1858,1861,R
+Maine,1861,1863,R
+Maine,1861,1863,R
+Maine,1863,1864,R
+Maine,1864,1867,R
+Maine,1864,1867,R
+Maine,1864,1867,R
+Maine,1867,1871,R
+Maine,1867,1871,R
+Maine,1867,1871,R
+Maine,1867,1871,R
+Maine,1871,1874,R
+Maine,1871,1874,R
+Maine,1871,1874,R
+Maine,1874,1876,R
+Maine,1874,1876,R
+Maine,1876,1879,R
+Maine,1876,1879,R
+Maine,1876,1879,R
+Maine,1879,1880,D
+Maine,1880,1881,R
+Maine,1881,1883,D
+Maine,1883,1887,R
+Maine,1883,1887,R
+Maine,1887,1887,R
+Maine,1887,1889,R
+Maine,1889,1893,R
+Maine,1889,1893,R
+Maine,1893,1897,R
+Maine,1893,1897,R
+Maine,1897,1901,R
+Maine,1897,1901,R
+Maine,1901,1905,R
+Maine,1901,1905,R
+Maine,1905,1909,R
+Maine,1905,1909,R
+Maine,1909,1911,R
+Maine,1911,1913,D
+Maine,1913,1915,R
+Maine,1915,1917,D
+Maine,1917,1921,R
+Maine,1917,1921,R
+Maine,1921,1921,R
+Maine,1921,1925,R
+Maine,1921,1925,R
+Maine,1925,1929,R
+Maine,1925,1929,R
+Maine,1929,1933,R
+Maine,1929,1933,R
+Maine,1933,1937,D
+Maine,1933,1937,D
+Maine,1937,1941,R
+Maine,1937,1941,R
+Maine,1941,1945,R
+Maine,1941,1945,R
+Maine,1945,1949,R
+Maine,1945,1949,R
+Maine,1949,1952,R
+Maine,1949,1952,R
+Maine,1952,1953,R
+Maine,1953,1953,R
+Maine,1953,1955,R
+Maine,1955,1959,D
+Maine,1955,1959,D
+Maine,1959,1959,R
+Maine,1959,1959,D
+Maine,1959,1967,R
+Maine,1959,1967,R
+Maine,1959,1967,R
+Maine,1967,1975,D
+Maine,1967,1975,D
+Maine,1975,1979,O
+Maine,1979,1987,D
+Maine,1979,1987,D
+Maine,1987,1995,R
+Maine,1987,1995,R
+Maine,1995,2003,O
+Maine,1995,2003,O
+Maine,2003,2011,D
+Maine,2003,2011,D
+Maine,2011,2019,R
+Maine,2011,2019,R
+Maine,2019,2025,D
+Maine,2019,2025,D
+Maryland,1801,1801,O
+Maryland,1801,1801,O
+Maryland,1801,1801,O
+Maryland,1801,1803,D
+Maryland,1801,1803,D
+Maryland,1803,1806,D
+Maryland,1803,1806,D
+Maryland,1803,1806,D
+Maryland,1806,1809,D
+Maryland,1806,1809,D
+Maryland,1806,1809,D
+Maryland,1809,1809,D
+Maryland,1809,1811,D
+Maryland,1809,1811,D
+Maryland,1809,1811,D
+Maryland,1811,1812,D
+Maryland,1812,1816,O
+Maryland,1812,1816,O
+Maryland,1812,1816,O
+Maryland,1816,1819,O
+Maryland,1816,1819,O
+Maryland,1816,1819,O
+Maryland,1819,1819,O
+Maryland,1819,1822,D
+Maryland,1819,1822,D
+Maryland,1819,1822,D
+Maryland,1822,1826,D
+Maryland,1822,1826,D
+Maryland,1822,1826,D
+Maryland,1826,1829,D
+Maryland,1826,1829,D
+Maryland,1826,1829,D
+Maryland,1829,1830,O
+Maryland,1830,1831,O
+Maryland,1831,1831,O
+Maryland,1831,1833,O
+Maryland,1831,1833,O
+Maryland,1833,1836,O
+Maryland,1833,1836,O
+Maryland,1833,1836,O
+Maryland,1836,1839,O
+Maryland,1836,1839,O
+Maryland,1836,1839,O
+Maryland,1839,1842,D
+Maryland,1842,1845,D
+Maryland,1845,1848,O
+Maryland,1848,1851,D
+Maryland,1851,1854,D
+Maryland,1854,1858,D
+Maryland,1858,1862,O
+Maryland,1862,1866,O
+Maryland,1866,1869,O
+Maryland,1869,1872,D
+Maryland,1872,1874,D
+Maryland,1874,1876,D
+Maryland,1876,1880,D
+Maryland,1880,1884,D
+Maryland,1884,1885,D
+Maryland,1885,1888,D
+Maryland,1888,1892,D
+Maryland,1892,1896,D
+Maryland,1896,1900,R
+Maryland,1900,1904,D
+Maryland,1904,1908,D
+Maryland,1908,1912,D
+Maryland,1912,1916,R
+Maryland,1916,1920,D
+Maryland,1920,1935,D
+Maryland,1920,1935,D
+Maryland,1920,1935,D
+Maryland,1920,1935,D
+Maryland,1935,1939,R
+Maryland,1939,1947,D
+Maryland,1939,1947,D
+Maryland,1947,1951,D
+Maryland,1947,1951,D
+Maryland,1951,1959,R
+Maryland,1951,1959,R
+Maryland,1959,1967,D
+Maryland,1959,1967,D
+Maryland,1967,1969,R
+Maryland,1969,1979,D
+Maryland,1969,1979,D
+Maryland,1969,1979,D
+Maryland,1977,1979,D
+Maryland,1979,1987,D
+Maryland,1979,1987,D
+Maryland,1987,1995,D
+Maryland,1987,1995,D
+Maryland,1995,2003,D
+Maryland,1995,2003,D
+Maryland,2003,2007,R
+Maryland,2007,2015,D
+Maryland,2007,2015,D
+Maryland,2015,2023,R
+Maryland,2015,2023,R
+Maryland,2023,2025,D
+Massachusetts,1800,1800,O
+Massachusetts,1800,1800,O
+Massachusetts,1800,1807,O
+Massachusetts,1800,1807,O
+Massachusetts,1800,1807,O
+Massachusetts,1800,1807,O
+Massachusetts,1800,1807,O
+Massachusetts,1800,1807,O
+Massachusetts,1800,1807,O
+Massachusetts,1807,1808,D
+Massachusetts,1807,1808,D
+Massachusetts,1808,1809,D
+Massachusetts,1809,1810,O
+Massachusetts,1810,1812,D
+Massachusetts,1810,1812,D
+Massachusetts,1812,1816,O
+Massachusetts,1812,1816,O
+Massachusetts,1812,1816,O
+Massachusetts,1812,1816,O
+Massachusetts,1816,1823,O
+Massachusetts,1816,1823,O
+Massachusetts,1816,1823,O
+Massachusetts,1816,1823,O
+Massachusetts,1816,1823,O
+Massachusetts,1816,1823,O
+Massachusetts,1816,1823,O
+Massachusetts,1823,1825,D
+Massachusetts,1823,1825,D
+Massachusetts,1825,1825,D
+Massachusetts,1825,1834,D
+Massachusetts,1825,1834,D
+Massachusetts,1825,1834,D
+Massachusetts,1825,1834,D
+Massachusetts,1825,1834,R
+Massachusetts,1825,1834,R
+Massachusetts,1825,1834,R
+Massachusetts,1825,1834,R
+Massachusetts,1825,1834,R
+Massachusetts,1834,1835,R
+Massachusetts,1834,1835,O
+Massachusetts,1835,1836,O
+Massachusetts,1836,1840,O
+Massachusetts,1836,1840,O
+Massachusetts,1836,1840,O
+Massachusetts,1836,1840,O
+Massachusetts,1840,1841,D
+Massachusetts,1841,1843,O
+Massachusetts,1841,1843,O
+Massachusetts,1843,1844,D
+Massachusetts,1844,1851,O
+Massachusetts,1844,1851,O
+Massachusetts,1844,1851,O
+Massachusetts,1844,1851,O
+Massachusetts,1844,1851,O
+Massachusetts,1844,1851,O
+Massachusetts,1844,1851,O
+Massachusetts,1851,1853,D
+Massachusetts,1851,1853,D
+Massachusetts,1853,1854,O
+Massachusetts,1854,1855,O
+Massachusetts,1855,1858,O
+Massachusetts,1855,1858,O
+Massachusetts,1855,1858,O
+Massachusetts,1858,1861,R
+Massachusetts,1858,1861,R
+Massachusetts,1858,1861,R
+Massachusetts,1861,1866,R
+Massachusetts,1861,1866,R
+Massachusetts,1861,1866,R
+Massachusetts,1861,1866,R
+Massachusetts,1861,1866,R
+Massachusetts,1866,1869,R
+Massachusetts,1866,1869,R
+Massachusetts,1866,1869,R
+Massachusetts,1869,1872,R
+Massachusetts,1869,1872,R
+Massachusetts,1869,1872,R
+Massachusetts,1872,1874,R
+Massachusetts,1872,1874,R
+Massachusetts,1872,1874,R
+Massachusetts,1874,1875,R
+Massachusetts,1875,1876,D
+Massachusetts,1876,1879,R
+Massachusetts,1876,1879,R
+Massachusetts,1876,1879,R
+Massachusetts,1879,1880,R
+Massachusetts,1880,1883,R
+Massachusetts,1880,1883,R
+Massachusetts,1880,1883,R
+Massachusetts,1883,1884,D
+Massachusetts,1884,1887,R
+Massachusetts,1884,1887,R
+Massachusetts,1884,1887,R
+Massachusetts,1887,1890,R
+Massachusetts,1887,1890,R
+Massachusetts,1887,1890,R
+Massachusetts,1890,1891,R
+Massachusetts,1891,1894,D
+Massachusetts,1891,1894,D
+Massachusetts,1891,1894,D
+Massachusetts,1894,1896,R
+Massachusetts,1894,1896,R
+Massachusetts,1894,1896,R
+Massachusetts,1896,1900,R
+Massachusetts,1896,1900,R
+Massachusetts,1896,1900,R
+Massachusetts,1896,1900,R
+Massachusetts,1900,1903,R
+Massachusetts,1900,1903,R
+Massachusetts,1900,1903,R
+Massachusetts,1903,1905,R
+Massachusetts,1903,1905,R
+Massachusetts,1905,1906,D
+Massachusetts,1906,1909,R
+Massachusetts,1906,1909,R
+Massachusetts,1906,1909,R
+Massachusetts,1909,1911,R
+Massachusetts,1909,1911,R
+Massachusetts,1911,1914,D
+Massachusetts,1911,1914,D
+Massachusetts,1911,1914,D
+Massachusetts,1914,1916,D
+Massachusetts,1914,1916,D
+Massachusetts,1916,1919,R
+Massachusetts,1916,1919,R
+Massachusetts,1916,1919,R
+Massachusetts,1919,1921,R
+Massachusetts,1919,1921,R
+Massachusetts,1921,1925,R
+Massachusetts,1921,1925,R
+Massachusetts,1925,1929,R
+Massachusetts,1925,1929,R
+Massachusetts,1929,1931,R
+Massachusetts,1931,1935,D
+Massachusetts,1931,1935,D
+Massachusetts,1935,1937,D
+Massachusetts,1937,1939,D
+Massachusetts,1939,1945,R
+Massachusetts,1939,1945,R
+Massachusetts,1939,1945,R
+Massachusetts,1945,1947,D
+Massachusetts,1947,1949,R
+Massachusetts,1949,1953,D
+Massachusetts,1949,1953,D
+Massachusetts,1953,1957,R
+Massachusetts,1953,1957,R
+Massachusetts,1957,1961,D
+Massachusetts,1957,1961,D
+Massachusetts,1957,1961,D
+Massachusetts,1961,1963,R
+Massachusetts,1963,1965,D
+Massachusetts,1965,1969,R
+Massachusetts,1965,1969,R
+Massachusetts,1969,1975,R
+Massachusetts,1969,1975,R
+Massachusetts,1975,1979,D
+Massachusetts,1979,1983,D
+Massachusetts,1983,1991,D
+Massachusetts,1983,1991,D
+Massachusetts,1983,1991,D
+Massachusetts,1991,1997,R
+Massachusetts,1991,1997,R
+Massachusetts,1997,2001,R
+Massachusetts,1997,2001,R
+Massachusetts,2001,2003,R
+Massachusetts,2003,2007,R
+Massachusetts,2007,2015,D
+Massachusetts,2007,2015,D
+Massachusetts,2007,2015,D
+Massachusetts,2015,2023,R
+Massachusetts,2015,2023,R
+Massachusetts,2023,2025,D
+Michigan,1835,1840,D
+Michigan,1835,1840,D
+Michigan,1840,1841,O
+Michigan,1841,1842,O
+Michigan,1842,1846,D
+Michigan,1842,1846,D
+Michigan,1846,1847,D
+Michigan,1847,1848,D
+Michigan,1848,1850,D
+Michigan,1850,1852,D
+Michigan,1852,1853,D
+Michigan,1852,1853,D
+Michigan,1853,1855,D
+Michigan,1855,1859,R
+Michigan,1855,1859,R
+Michigan,1859,1861,R
+Michigan,1861,1865,R
+Michigan,1861,1865,R
+Michigan,1861,1865,R
+Michigan,1861,1865,R
+Michigan,1865,1869,R
+Michigan,1865,1869,R
+Michigan,1869,1873,R
+Michigan,1869,1873,R
+Michigan,1873,1877,R
+Michigan,1873,1877,R
+Michigan,1877,1881,R
+Michigan,1877,1881,R
+Michigan,1881,1883,R
+Michigan,1883,1885,D
+Michigan,1885,1887,R
+Michigan,1887,1891,R
+Michigan,1887,1891,R
+Michigan,1891,1893,D
+Michigan,1893,1897,R
+Michigan,1893,1897,R
+Michigan,1893,1897,R
+Michigan,1897,1901,R
+Michigan,1897,1901,R
+Michigan,1901,1905,R
+Michigan,1901,1905,R
+Michigan,1905,1911,R
+Michigan,1905,1911,R
+Michigan,1905,1911,R
+Michigan,1911,1913,R
+Michigan,1913,1917,D
+Michigan,1913,1917,D
+Michigan,1917,1921,R
+Michigan,1917,1921,R
+Michigan,1921,1927,R
+Michigan,1921,1927,R
+Michigan,1921,1927,R
+Michigan,1927,1931,R
+Michigan,1927,1931,R
+Michigan,1931,1933,R
+Michigan,1933,1935,D
+Michigan,1935,1937,R
+Michigan,1937,1939,D
+Michigan,1939,1939,R
+Michigan,1939,1941,R
+Michigan,1941,1943,D
+Michigan,1943,1947,R
+Michigan,1943,1947,R
+Michigan,1947,1949,R
+Michigan,1949,1961,D
+Michigan,1949,1961,D
+Michigan,1949,1961,D
+Michigan,1949,1961,D
+Michigan,1949,1961,D
+Michigan,1949,1961,D
+Michigan,1961,1963,D
+Michigan,1963,1969,R
+Michigan,1963,1969,R
+Michigan,1963,1969,R
+Michigan,1969,1983,R
+Michigan,1969,1983,R
+Michigan,1969,1983,R
+Michigan,1969,1983,R
+Michigan,1983,1991,D
+Michigan,1983,1991,D
+Michigan,1991,2003,R
+Michigan,1991,2003,R
+Michigan,1991,2003,R
+Michigan,2003,2011,D
+Michigan,2003,2011,D
+Michigan,2011,2019,R
+Michigan,2011,2019,R
+Michigan,2019,2025,D
+Michigan,2019,2025,D
+Minnesota,1858,1860,D
+Minnesota,1860,1863,R
+Minnesota,1860,1863,R
+Minnesota,1863,1864,R
+Minnesota,1864,1866,R
+Minnesota,1866,1870,R
+Minnesota,1866,1870,R
+Minnesota,1870,1874,R
+Minnesota,1870,1874,R
+Minnesota,1874,1876,R
+Minnesota,1876,1882,R
+Minnesota,1876,1882,R
+Minnesota,1876,1882,R
+Minnesota,1882,1887,R
+Minnesota,1882,1887,R
+Minnesota,1887,1889,R
+Minnesota,1889,1893,R
+Minnesota,1889,1893,R
+Minnesota,1893,1895,R
+Minnesota,1893,1895,R
+Minnesota,1895,1899,R
+Minnesota,1895,1899,R
+Minnesota,1899,1901,D
+Minnesota,1901,1905,R
+Minnesota,1901,1905,R
+Minnesota,1905,1909,D
+Minnesota,1905,1909,D
+Minnesota,1905,1909,D
+Minnesota,1909,1915,R
+Minnesota,1909,1915,R
+Minnesota,1909,1915,R
+Minnesota,1915,1915,D
+Minnesota,1915,1921,R
+Minnesota,1915,1921,R
+Minnesota,1915,1921,R
+Minnesota,1921,1925,R
+Minnesota,1921,1925,R
+Minnesota,1925,1931,R
+Minnesota,1925,1931,R
+Minnesota,1925,1931,R
+Minnesota,1931,1936,O
+Minnesota,1931,1936,O
+Minnesota,1931,1936,O
+Minnesota,1936,1937,O
+Minnesota,1937,1939,O
+Minnesota,1939,1943,R
+Minnesota,1939,1943,R
+Minnesota,1939,1943,R
+Minnesota,1943,1947,R
+Minnesota,1943,1947,R
+Minnesota,1947,1951,R
+Minnesota,1947,1951,R
+Minnesota,1947,1951,R
+Minnesota,1951,1955,R
+Minnesota,1951,1955,R
+Minnesota,1951,1955,R
+Minnesota,1955,1961,D
+Minnesota,1955,1961,D
+Minnesota,1955,1961,D
+Minnesota,1961,1963,R
+Minnesota,1963,1967,D
+Minnesota,1967,1971,R
+Minnesota,1971,1976,D
+Minnesota,1971,1976,D
+Minnesota,1976,1979,D
+Minnesota,1979,1983,R
+Minnesota,1983,1991,D
+Minnesota,1983,1991,D
+Minnesota,1991,1999,R
+Minnesota,1991,1999,R
+Minnesota,1999,2003,O
+Minnesota,2003,2011,R
+Minnesota,2003,2011,R
+Minnesota,2011,2019,D
+Minnesota,2011,2019,D
+Minnesota,2011,2019,D
+Minnesota,2011,2019,D
+Minnesota,2019,2025,D
+Minnesota,2019,2025,D
+Mississippi,1817,1820,D
+Mississippi,1820,1822,D
+Mississippi,1822,1825,D
+Mississippi,1822,1825,D
+Mississippi,1825,1826,D
+Mississippi,1826,1826,D
+Mississippi,1826,1832,D
+Mississippi,1826,1832,D
+Mississippi,1826,1832,D
+Mississippi,1832,1833,R
+Mississippi,1832,1833,R
+Mississippi,1833,1833,O
+Mississippi,1833,1835,D
+Mississippi,1835,1836,D
+Mississippi,1836,1838,O
+Mississippi,1838,1842,D
+Mississippi,1838,1842,D
+Mississippi,1842,1844,D
+Mississippi,1844,1848,D
+Mississippi,1844,1848,D
+Mississippi,1848,1850,D
+Mississippi,1850,1851,D
+Mississippi,1851,1851,D
+Mississippi,1851,1852,D
+Mississippi,1852,1854,D
+Mississippi,1854,1854,D
+Mississippi,1854,1857,D
+Mississippi,1854,1857,D
+Mississippi,1857,1859,D
+Mississippi,1859,1863,D
+Mississippi,1859,1863,D
+Mississippi,1863,1865,D
+Mississippi,1865,1865,O
+Mississippi,1865,1868,O
+Mississippi,1868,1870,O
+Mississippi,1870,1871,R
+Mississippi,1871,1874,R
+Mississippi,1874,1876,R
+Mississippi,1874,1876,R
+Mississippi,1876,1882,D
+Mississippi,1876,1882,D
+Mississippi,1882,1890,D
+Mississippi,1882,1890,D
+Mississippi,1890,1896,D
+Mississippi,1896,1900,D
+Mississippi,1900,1904,D
+Mississippi,1904,1908,D
+Mississippi,1908,1912,D
+Mississippi,1912,1916,D
+Mississippi,1916,1920,D
+Mississippi,1920,1924,D
+Mississippi,1924,1927,D
+Mississippi,1927,1928,D
+Mississippi,1928,1932,D
+Mississippi,1932,1936,D
+Mississippi,1936,1940,D
+Mississippi,1940,1943,D
+Mississippi,1943,1944,D
+Mississippi,1944,1946,D
+Mississippi,1946,1952,D
+Mississippi,1946,1952,D
+Mississippi,1952,1956,D
+Mississippi,1956,1960,D
+Mississippi,1960,1964,D
+Mississippi,1964,1968,D
+Mississippi,1964,1968,D
+Mississippi,1968,1972,D
+Mississippi,1972,1976,D
+Mississippi,1976,1980,D
+Mississippi,1980,1984,D
+Mississippi,1984,1988,D
+Mississippi,1988,1992,D
+Mississippi,1992,2000,R
+Mississippi,1992,2000,R
+Mississippi,2000,2004,D
+Mississippi,2004,2012,R
+Mississippi,2004,2012,R
+Mississippi,2012,2020,R
+Mississippi,2012,2020,R
+Mississippi,2020,2025,R
+Mississippi,2020,2025,R
+Missouri,1820,1824,D
+Missouri,1824,1825,D
+Missouri,1824,1825,D
+Missouri,1825,1826,D
+Missouri,1826,1832,D
+Missouri,1826,1832,D
+Missouri,1832,1836,D
+Missouri,1836,1840,D
+Missouri,1836,1840,D
+Missouri,1840,1844,D
+Missouri,1844,1844,D
+Missouri,1844,1848,D
+Missouri,1848,1853,D
+Missouri,1853,1857,D
+Missouri,1853,1857,D
+Missouri,1857,1857,D
+Missouri,1857,1857,D
+Missouri,1857,1861,D
+Missouri,1861,1861,D
+Missouri,1861,1864,O
+Missouri,1864,1865,O
+Missouri,1865,1869,R
+Missouri,1869,1871,R
+Missouri,1871,1873,R
+Missouri,1871,1873,R
+Missouri,1873,1875,D
+Missouri,1875,1877,D
+Missouri,1877,1881,D
+Missouri,1881,1885,D
+Missouri,1885,1887,D
+Missouri,1887,1889,D
+Missouri,1889,1893,D
+Missouri,1893,1897,D
+Missouri,1897,1901,D
+Missouri,1901,1905,D
+Missouri,1901,1905,D
+Missouri,1905,1909,D
+Missouri,1909,1913,R
+Missouri,1913,1917,D
+Missouri,1917,1921,D
+Missouri,1921,1925,R
+Missouri,1925,1929,R
+Missouri,1929,1933,R
+Missouri,1933,1937,D
+Missouri,1937,1941,D
+Missouri,1941,1945,R
+Missouri,1941,1945,R
+Missouri,1945,1949,D
+Missouri,1949,1953,D
+Missouri,1953,1957,D
+Missouri,1957,1961,D
+Missouri,1957,1961,D
+Missouri,1961,1965,D
+Missouri,1965,1973,D
+Missouri,1965,1973,D
+Missouri,1965,1973,D
+Missouri,1973,1977,R
+Missouri,1977,1981,D
+Missouri,1981,1985,R
+Missouri,1985,1993,R
+Missouri,1985,1993,R
+Missouri,1993,2000,D
+Missouri,1993,2000,D
+Missouri,2000,2001,D
+Missouri,2000,2001,D
+Missouri,2001,2005,D
+Missouri,2005,2009,R
+Missouri,2009,2017,D
+Missouri,2009,2017,D
+Missouri,2017,2018,R
+Missouri,2018,2025,R
+Missouri,2018,2025,R
+Missouri,2018,2025,R
+Missouri,2025,2025,R
+Montana,1889,1893,D
+Montana,1893,1897,R
+Montana,1897,1901,O
+Montana,1901,1908,D
+Montana,1901,1908,D
+Montana,1908,1913,D
+Montana,1908,1913,D
+Montana,1913,1921,D
+Montana,1913,1921,D
+Montana,1921,1925,R
+Montana,1925,1933,D
+Montana,1925,1933,D
+Montana,1925,1933,D
+Montana,1933,1935,D
+Montana,1933,1935,D
+Montana,1933,1935,D
+Montana,1935,1937,D
+Montana,1937,1941,D
+Montana,1941,1949,R
+Montana,1941,1949,R
+Montana,1949,1953,D
+Montana,1953,1961,R
+Montana,1953,1961,R
+Montana,1961,1962,R
+Montana,1962,1969,R
+Montana,1962,1969,R
+Montana,1969,1973,D
+Montana,1973,1981,D
+Montana,1973,1981,D
+Montana,1981,1989,D
+Montana,1981,1989,D
+Montana,1981,1989,D
+Montana,1989,1993,R
+Montana,1989,1993,R
+Montana,1993,2001,R
+Montana,1993,2001,R
+Montana,2001,2005,R
+Montana,2005,2013,D
+Montana,2005,2013,D
+Montana,2013,2021,D
+Montana,2013,2021,D
+Montana,2013,2021,D
+Montana,2013,2021,D
+Montana,2021,2025,R
+Montana,2021,2025,R
+Nebraska,1867,1871,R
+Nebraska,1867,1871,R
+Nebraska,1867,1871,R
+Nebraska,1871,1873,R
+Nebraska,1873,1875,R
+Nebraska,1875,1879,R
+Nebraska,1875,1879,R
+Nebraska,1879,1883,R
+Nebraska,1879,1883,R
+Nebraska,1883,1887,R
+Nebraska,1883,1887,R
+Nebraska,1887,1891,R
+Nebraska,1887,1891,R
+Nebraska,1887,1891,R
+Nebraska,1891,1891,D
+Nebraska,1891,1892,R
+Nebraska,1892,1893,D
+Nebraska,1893,1895,R
+Nebraska,1895,1899,O
+Nebraska,1895,1899,O
+Nebraska,1899,1901,O
+Nebraska,1901,1901,R
+Nebraska,1901,1903,R
+Nebraska,1903,1907,R
+Nebraska,1903,1907,R
+Nebraska,1907,1909,R
+Nebraska,1909,1911,D
+Nebraska,1911,1913,R
+Nebraska,1911,1913,R
+Nebraska,1913,1917,D
+Nebraska,1913,1917,D
+Nebraska,1917,1919,D
+Nebraska,1919,1923,R
+Nebraska,1919,1923,R
+Nebraska,1923,1925,D
+Nebraska,1925,1929,R
+Nebraska,1925,1929,R
+Nebraska,1929,1931,R
+Nebraska,1931,1935,D
+Nebraska,1931,1935,D
+Nebraska,1935,1941,D
+Nebraska,1935,1941,D
+Nebraska,1935,1941,D
+Nebraska,1935,1941,D
+Nebraska,1935,1941,D
+Nebraska,1941,1947,R
+Nebraska,1941,1947,R
+Nebraska,1941,1947,R
+Nebraska,1947,1953,R
+Nebraska,1947,1953,R
+Nebraska,1947,1953,R
+Nebraska,1953,1955,R
+Nebraska,1955,1959,R
+Nebraska,1955,1959,R
+Nebraska,1955,1959,R
+Nebraska,1959,1960,D
+Nebraska,1960,1961,R
+Nebraska,1961,1967,D
+Nebraska,1961,1967,D
+Nebraska,1961,1967,D
+Nebraska,1967,1971,R
+Nebraska,1971,1979,D
+Nebraska,1971,1979,D
+Nebraska,1979,1983,R
+Nebraska,1983,1987,D
+Nebraska,1987,1991,R
+Nebraska,1991,1999,D
+Nebraska,1991,1999,D
+Nebraska,1991,1999,D
+Nebraska,1999,2005,R
+Nebraska,1999,2005,R
+Nebraska,1999,2005,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2005,2015,R
+Nebraska,2015,2023,R
+Nebraska,2015,2023,R
+Nebraska,2023,2025,R
+Nevada,1864,1871,R
+Nevada,1864,1871,R
+Nevada,1871,1879,D
+Nevada,1871,1879,D
+Nevada,1879,1883,R
+Nevada,1883,1887,D
+Nevada,1887,1890,R
+Nevada,1887,1890,R
+Nevada,1887,1890,R
+Nevada,1890,1891,R
+Nevada,1891,1895,R
+Nevada,1895,1896,O
+Nevada,1896,1903,O
+Nevada,1896,1903,O
+Nevada,1903,1908,D
+Nevada,1903,1908,D
+Nevada,1908,1911,D
+Nevada,1911,1915,R
+Nevada,1915,1923,D
+Nevada,1915,1923,D
+Nevada,1923,1927,D
+Nevada,1927,1934,R
+Nevada,1927,1934,R
+Nevada,1934,1935,R
+Nevada,1935,1939,D
+Nevada,1939,1945,D
+Nevada,1939,1945,D
+Nevada,1945,1951,D
+Nevada,1945,1951,D
+Nevada,1951,1959,R
+Nevada,1951,1959,R
+Nevada,1959,1967,D
+Nevada,1959,1967,D
+Nevada,1959,1967,D
+Nevada,1967,1971,R
+Nevada,1971,1979,D
+Nevada,1971,1979,D
+Nevada,1979,1983,R
+Nevada,1983,1989,D
+Nevada,1983,1989,D
+Nevada,1989,1999,D
+Nevada,1989,1999,D
+Nevada,1989,1999,D
+Nevada,1999,2007,R
+Nevada,1999,2007,R
+Nevada,2007,2011,R
+Nevada,2011,2019,R
+Nevada,2011,2019,R
+Nevada,2019,2023,D
+Nevada,2019,2023,D
+Nevada,2019,2023,D
+Nevada,2023,2025,R
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1805,O
+New Hampshire,1805,1809,D
+New Hampshire,1805,1809,D
+New Hampshire,1805,1809,D
+New Hampshire,1805,1809,D
+New Hampshire,1809,1810,O
+New Hampshire,1810,1812,D
+New Hampshire,1810,1812,D
+New Hampshire,1812,1813,D
+New Hampshire,1813,1816,O
+New Hampshire,1813,1816,O
+New Hampshire,1813,1816,O
+New Hampshire,1816,1819,D
+New Hampshire,1816,1819,D
+New Hampshire,1816,1819,D
+New Hampshire,1819,1823,D
+New Hampshire,1819,1823,D
+New Hampshire,1819,1823,D
+New Hampshire,1819,1823,D
+New Hampshire,1823,1824,D
+New Hampshire,1824,1827,D
+New Hampshire,1824,1827,D
+New Hampshire,1824,1827,D
+New Hampshire,1827,1828,D
+New Hampshire,1828,1829,D
+New Hampshire,1829,1830,D
+New Hampshire,1830,1831,D
+New Hampshire,1831,1831,D
+New Hampshire,1831,1834,D
+New Hampshire,1831,1834,D
+New Hampshire,1831,1834,D
+New Hampshire,1834,1836,D
+New Hampshire,1834,1836,D
+New Hampshire,1836,1839,D
+New Hampshire,1836,1839,D
+New Hampshire,1836,1839,D
+New Hampshire,1839,1842,D
+New Hampshire,1839,1842,D
+New Hampshire,1839,1842,D
+New Hampshire,1842,1844,D
+New Hampshire,1842,1844,D
+New Hampshire,1844,1846,D
+New Hampshire,1844,1846,D
+New Hampshire,1846,1847,O
+New Hampshire,1847,1849,D
+New Hampshire,1847,1849,D
+New Hampshire,1849,1852,D
+New Hampshire,1849,1852,D
+New Hampshire,1849,1852,D
+New Hampshire,1852,1854,D
+New Hampshire,1852,1854,D
+New Hampshire,1854,1855,D
+New Hampshire,1855,1857,O
+New Hampshire,1855,1857,O
+New Hampshire,1857,1859,R
+New Hampshire,1857,1859,R
+New Hampshire,1859,1861,R
+New Hampshire,1859,1861,R
+New Hampshire,1861,1863,R
+New Hampshire,1861,1863,R
+New Hampshire,1863,1865,R
+New Hampshire,1863,1865,R
+New Hampshire,1865,1867,R
+New Hampshire,1865,1867,R
+New Hampshire,1867,1869,R
+New Hampshire,1867,1869,R
+New Hampshire,1869,1871,R
+New Hampshire,1869,1871,R
+New Hampshire,1871,1872,D
+New Hampshire,1872,1874,R
+New Hampshire,1872,1874,R
+New Hampshire,1874,1875,D
+New Hampshire,1875,1877,R
+New Hampshire,1875,1877,R
+New Hampshire,1877,1879,R
+New Hampshire,1877,1879,R
+New Hampshire,1879,1881,R
+New Hampshire,1881,1883,R
+New Hampshire,1883,1885,R
+New Hampshire,1885,1887,R
+New Hampshire,1887,1889,R
+New Hampshire,1889,1891,R
+New Hampshire,1891,1893,R
+New Hampshire,1893,1895,R
+New Hampshire,1895,1897,R
+New Hampshire,1897,1899,R
+New Hampshire,1899,1901,R
+New Hampshire,1901,1903,R
+New Hampshire,1903,1905,R
+New Hampshire,1905,1907,R
+New Hampshire,1907,1909,R
+New Hampshire,1909,1911,R
+New Hampshire,1911,1913,R
+New Hampshire,1913,1915,D
+New Hampshire,1915,1917,R
+New Hampshire,1917,1919,R
+New Hampshire,1919,1921,R
+New Hampshire,1921,1923,R
+New Hampshire,1923,1925,D
+New Hampshire,1925,1927,R
+New Hampshire,1927,1929,R
+New Hampshire,1929,1931,R
+New Hampshire,1931,1935,R
+New Hampshire,1931,1935,R
+New Hampshire,1935,1937,R
+New Hampshire,1937,1941,R
+New Hampshire,1937,1941,R
+New Hampshire,1941,1945,R
+New Hampshire,1941,1945,R
+New Hampshire,1945,1949,R
+New Hampshire,1945,1949,R
+New Hampshire,1949,1953,R
+New Hampshire,1949,1953,R
+New Hampshire,1953,1955,R
+New Hampshire,1955,1959,R
+New Hampshire,1955,1959,R
+New Hampshire,1959,1963,R
+New Hampshire,1959,1963,R
+New Hampshire,1963,1969,D
+New Hampshire,1963,1969,D
+New Hampshire,1963,1969,D
+New Hampshire,1969,1973,R
+New Hampshire,1969,1973,R
+New Hampshire,1973,1979,R
+New Hampshire,1973,1979,R
+New Hampshire,1973,1979,R
+New Hampshire,1979,1982,D
+New Hampshire,1979,1982,D
+New Hampshire,1982,1983,R
+New Hampshire,1983,1989,R
+New Hampshire,1983,1989,R
+New Hampshire,1983,1989,R
+New Hampshire,1989,1993,R
+New Hampshire,1989,1993,R
+New Hampshire,1993,1993,R
+New Hampshire,1993,1997,R
+New Hampshire,1993,1997,R
+New Hampshire,1997,2003,D
+New Hampshire,1997,2003,D
+New Hampshire,1997,2003,D
+New Hampshire,2003,2005,R
+New Hampshire,2005,2013,D
+New Hampshire,2005,2013,D
+New Hampshire,2005,2013,D
+New Hampshire,2005,2013,D
+New Hampshire,2013,2017,D
+New Hampshire,2013,2017,D
+New Hampshire,2017,2017,R
+New Hampshire,2017,2025,R
+New Hampshire,2017,2025,R
+New Hampshire,2017,2025,R
+New Hampshire,2017,2025,R
+New Hampshire,2025,2025,R
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1801,O
+New Jersey,1801,1802,D
+New Jersey,1802,1803,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1803,1812,D
+New Jersey,1812,1813,O
+New Jersey,1813,1815,D
+New Jersey,1813,1815,D
+New Jersey,1815,1815,D
+New Jersey,1815,1817,D
+New Jersey,1815,1817,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1817,1829,D
+New Jersey,1829,1829,D
+New Jersey,1829,1832,D
+New Jersey,1829,1832,D
+New Jersey,1829,1832,D
+New Jersey,1832,1833,O
+New Jersey,1833,1833,O
+New Jersey,1833,1836,D
+New Jersey,1833,1836,D
+New Jersey,1833,1836,D
+New Jersey,1836,1837,D
+New Jersey,1837,1843,O
+New Jersey,1837,1843,O
+New Jersey,1837,1843,O
+New Jersey,1837,1843,O
+New Jersey,1837,1843,O
+New Jersey,1837,1843,O
+New Jersey,1843,1845,D
+New Jersey,1845,1848,O
+New Jersey,1848,1851,D
+New Jersey,1851,1854,D
+New Jersey,1854,1857,D
+New Jersey,1857,1860,R
+New Jersey,1860,1863,R
+New Jersey,1863,1866,D
+New Jersey,1866,1869,R
+New Jersey,1869,1872,D
+New Jersey,1872,1875,D
+New Jersey,1875,1878,D
+New Jersey,1878,1881,D
+New Jersey,1881,1884,D
+New Jersey,1884,1887,D
+New Jersey,1887,1890,D
+New Jersey,1890,1893,D
+New Jersey,1893,1896,D
+New Jersey,1896,1898,R
+New Jersey,1898,1898,R
+New Jersey,1898,1899,R
+New Jersey,1899,1902,R
+New Jersey,1902,1905,R
+New Jersey,1905,1908,R
+New Jersey,1908,1911,R
+New Jersey,1911,1913,D
+New Jersey,1913,1913,D
+New Jersey,1913,1914,D
+New Jersey,1914,1917,D
+New Jersey,1917,1919,R
+New Jersey,1919,1920,R
+New Jersey,1920,1920,R
+New Jersey,1920,1923,D
+New Jersey,1923,1926,D
+New Jersey,1926,1929,D
+New Jersey,1929,1932,R
+New Jersey,1932,1935,D
+New Jersey,1935,1935,R
+New Jersey,1935,1935,R
+New Jersey,1935,1938,R
+New Jersey,1938,1941,D
+New Jersey,1941,1944,D
+New Jersey,1944,1947,R
+New Jersey,1947,1954,R
+New Jersey,1947,1954,R
+New Jersey,1954,1962,D
+New Jersey,1954,1962,D
+New Jersey,1962,1970,D
+New Jersey,1962,1970,D
+New Jersey,1970,1974,R
+New Jersey,1974,1982,D
+New Jersey,1974,1982,D
+New Jersey,1982,1990,R
+New Jersey,1982,1990,R
+New Jersey,1990,1994,D
+New Jersey,1994,2001,R
+New Jersey,1994,2001,R
+New Jersey,2001,2002,R
+New Jersey,2002,2002,R
+New Jersey,2002,2002,R
+New Jersey,2002,2002,D
+New Jersey,2002,2004,D
+New Jersey,2004,2006,D
+New Jersey,2006,2010,D
+New Jersey,2010,2018,R
+New Jersey,2010,2018,R
+New Jersey,2018,2026,D
+New Jersey,2018,2026,D
+New Jersey,2018,2026,D
+New Jersey,2018,2026,D
+New Jersey,2026,2025,D
+New Mexico,1912,1917,D
+New Mexico,1917,1917,D
+New Mexico,1917,1919,R
+New Mexico,1919,1921,R
+New Mexico,1921,1923,R
+New Mexico,1923,1925,D
+New Mexico,1923,1925,D
+New Mexico,1925,1927,D
+New Mexico,1927,1931,R
+New Mexico,1927,1931,R
+New Mexico,1927,1931,R
+New Mexico,1931,1933,D
+New Mexico,1931,1933,D
+New Mexico,1933,1935,D
+New Mexico,1935,1939,D
+New Mexico,1935,1939,D
+New Mexico,1939,1943,D
+New Mexico,1939,1943,D
+New Mexico,1943,1947,D
+New Mexico,1943,1947,D
+New Mexico,1947,1951,D
+New Mexico,1947,1951,D
+New Mexico,1951,1955,R
+New Mexico,1951,1955,R
+New Mexico,1955,1957,D
+New Mexico,1957,1959,R
+New Mexico,1957,1959,R
+New Mexico,1959,1961,D
+New Mexico,1961,1962,R
+New Mexico,1962,1963,R
+New Mexico,1963,1967,D
+New Mexico,1963,1967,D
+New Mexico,1967,1971,R
+New Mexico,1967,1971,R
+New Mexico,1971,1975,D
+New Mexico,1975,1979,D
+New Mexico,1979,1983,D
+New Mexico,1983,1987,D
+New Mexico,1987,1991,R
+New Mexico,1991,1995,D
+New Mexico,1995,2003,R
+New Mexico,1995,2003,R
+New Mexico,2003,2011,D
+New Mexico,2003,2011,D
+New Mexico,2011,2019,R
+New Mexico,2011,2019,R
+New Mexico,2019,2025,D
+New Mexico,2019,2025,D
+New York,1801,1801,O
+New York,1801,1801,O
+New York,1801,1804,D
+New York,1804,1807,D
+New York,1807,1817,D
+New York,1807,1817,D
+New York,1807,1817,D
+New York,1807,1817,D
+New York,1807,1817,D
+New York,1807,1817,D
+New York,1807,1817,D
+New York,1817,1817,D
+New York,1817,1823,D
+New York,1817,1823,D
+New York,1823,1825,D
+New York,1825,1828,D
+New York,1825,1828,D
+New York,1828,1829,D
+New York,1828,1829,D
+New York,1829,1829,D
+New York,1829,1833,D
+New York,1829,1833,D
+New York,1829,1833,D
+New York,1833,1839,D
+New York,1833,1839,D
+New York,1833,1839,D
+New York,1839,1843,O
+New York,1839,1843,O
+New York,1843,1845,D
+New York,1845,1847,D
+New York,1847,1849,O
+New York,1847,1849,O
+New York,1847,1849,O
+New York,1849,1851,O
+New York,1851,1853,O
+New York,1853,1855,D
+New York,1855,1857,O
+New York,1857,1859,R
+New York,1859,1863,R
+New York,1859,1863,R
+New York,1863,1865,D
+New York,1865,1869,O
+New York,1865,1869,O
+New York,1869,1873,D
+New York,1869,1873,D
+New York,1873,1875,R
+New York,1875,1877,D
+New York,1877,1880,D
+New York,1880,1883,R
+New York,1883,1885,D
+New York,1885,1892,D
+New York,1885,1892,D
+New York,1885,1892,D
+New York,1892,1895,D
+New York,1895,1897,R
+New York,1897,1898,R
+New York,1899,1901,R
+New York,1901,1904,R
+New York,1901,1904,R
+New York,1905,1907,R
+New York,1905,1907,R
+New York,1907,1910,R
+New York,1907,1910,R
+New York,1910,1910,R
+New York,1911,1913,D
+New York,1913,1913,D
+New York,1913,1914,D
+New York,1915,1919,R
+New York,1915,1919,R
+New York,1919,1920,D
+New York,1921,1922,R
+New York,1921,1922,R
+New York,1923,1928,D
+New York,1923,1928,D
+New York,1923,1928,D
+New York,1929,1932,D
+New York,1929,1932,D
+New York,1933,1942,D
+New York,1933,1942,D
+New York,1933,1942,D
+New York,1933,1942,D
+New York,1942,1942,D
+New York,1943,1954,R
+New York,1943,1954,R
+New York,1943,1954,R
+New York,1943,1954,R
+New York,1943,1954,R
+New York,1955,1958,D
+New York,1959,1973,R
+New York,1959,1973,R
+New York,1959,1973,R
+New York,1959,1973,R
+New York,1973,1974,R
+New York,1975,1982,D
+New York,1975,1982,D
+New York,1983,1994,D
+New York,1983,1994,D
+New York,1983,1994,D
+New York,1983,1994,D
+New York,1995,2006,R
+New York,1995,2006,R
+New York,1995,2006,R
+New York,2007,2008,D
+New York,2008,2010,D
+New York,2008,2010,D
+New York,2008,2010,D
+New York,2008,2010,D
+New York,2008,2010,D
+New York,2008,2010,D
+New York,2008,2010,D
+New York,2011,2021,D
+New York,2011,2021,D
+New York,2011,2021,D
+New York,2021,2025,D
+New York,2021,2025,D
+New York,2021,2025,D
+New York,2021,2025,D
+New York,2021,2025,D
+North Carolina,1802,1802,O
+North Carolina,1802,1802,O
+North Carolina,1802,1802,O
+North Carolina,1802,1805,D
+North Carolina,1802,1805,D
+North Carolina,1802,1805,D
+North Carolina,1805,1807,D
+North Carolina,1805,1807,D
+North Carolina,1807,1808,O
+North Carolina,1808,1810,D
+North Carolina,1808,1810,D
+North Carolina,1810,1811,D
+North Carolina,1811,1814,D
+North Carolina,1811,1814,D
+North Carolina,1811,1814,D
+North Carolina,1814,1817,D
+North Carolina,1814,1817,D
+North Carolina,1814,1817,D
+North Carolina,1817,1820,D
+North Carolina,1817,1820,D
+North Carolina,1817,1820,D
+North Carolina,1820,1821,D
+North Carolina,1821,1824,D
+North Carolina,1821,1824,D
+North Carolina,1821,1824,D
+North Carolina,1824,1827,D
+North Carolina,1824,1827,D
+North Carolina,1824,1827,D
+North Carolina,1827,1828,D
+North Carolina,1828,1830,D
+North Carolina,1828,1830,D
+North Carolina,1830,1832,D
+North Carolina,1830,1832,D
+North Carolina,1832,1835,R
+North Carolina,1832,1835,R
+North Carolina,1832,1835,R
+North Carolina,1835,1836,D
+North Carolina,1836,1841,O
+North Carolina,1836,1841,O
+North Carolina,1841,1845,O
+North Carolina,1841,1845,O
+North Carolina,1845,1849,O
+North Carolina,1845,1849,O
+North Carolina,1849,1851,O
+North Carolina,1851,1854,D
+North Carolina,1851,1854,D
+North Carolina,1854,1855,D
+North Carolina,1855,1859,D
+North Carolina,1855,1859,D
+North Carolina,1859,1861,D
+North Carolina,1859,1861,D
+North Carolina,1861,1862,D
+North Carolina,1862,1865,O
+North Carolina,1862,1865,O
+North Carolina,1865,1865,O
+North Carolina,1865,1865,O
+North Carolina,1865,1868,O
+North Carolina,1865,1868,O
+North Carolina,1868,1871,R
+North Carolina,1871,1874,R
+North Carolina,1871,1874,R
+North Carolina,1874,1877,R
+North Carolina,1877,1879,D
+North Carolina,1879,1885,D
+North Carolina,1879,1885,D
+North Carolina,1885,1889,D
+North Carolina,1889,1891,D
+North Carolina,1891,1893,D
+North Carolina,1893,1897,D
+North Carolina,1897,1901,R
+North Carolina,1901,1905,D
+North Carolina,1905,1909,D
+North Carolina,1909,1913,D
+North Carolina,1913,1917,D
+North Carolina,1917,1921,D
+North Carolina,1921,1925,D
+North Carolina,1925,1929,D
+North Carolina,1929,1933,D
+North Carolina,1933,1937,D
+North Carolina,1937,1941,D
+North Carolina,1941,1945,D
+North Carolina,1945,1949,D
+North Carolina,1949,1953,D
+North Carolina,1953,1954,D
+North Carolina,1954,1961,D
+North Carolina,1954,1961,D
+North Carolina,1961,1965,D
+North Carolina,1961,1965,D
+North Carolina,1965,1969,D
+North Carolina,1969,1973,D
+North Carolina,1973,1977,R
+North Carolina,1977,1985,D
+North Carolina,1977,1985,D
+North Carolina,1985,1993,R
+North Carolina,1985,1993,R
+North Carolina,1993,2001,D
+North Carolina,1993,2001,D
+North Carolina,2001,2009,D
+North Carolina,2001,2009,D
+North Carolina,2009,2013,D
+North Carolina,2013,2017,R
+North Carolina,2017,2025,D
+North Carolina,2017,2025,D
+North Carolina,2025,2025,D
+North Dakota,1889,1891,R
+North Dakota,1891,1893,R
+North Dakota,1893,1895,O
+North Dakota,1895,1897,R
+North Dakota,1897,1898,R
+North Dakota,1898,1899,R
+North Dakota,1899,1901,R
+North Dakota,1901,1905,R
+North Dakota,1901,1905,R
+North Dakota,1905,1907,R
+North Dakota,1907,1913,D
+North Dakota,1907,1913,D
+North Dakota,1907,1913,D
+North Dakota,1913,1917,R
+North Dakota,1913,1917,R
+North Dakota,1917,1921,R
+North Dakota,1917,1921,R
+North Dakota,1917,1921,R
+North Dakota,1921,1925,R
+North Dakota,1921,1925,R
+North Dakota,1925,1928,R
+North Dakota,1925,1928,R
+North Dakota,1928,1929,R
+North Dakota,1929,1933,R
+North Dakota,1929,1933,R
+North Dakota,1933,1934,R
+North Dakota,1934,1935,R
+North Dakota,1935,1935,D
+North Dakota,1935,1937,R
+North Dakota,1937,1939,O
+North Dakota,1939,1945,D
+North Dakota,1939,1945,D
+North Dakota,1939,1945,D
+North Dakota,1945,1951,R
+North Dakota,1945,1951,R
+North Dakota,1945,1951,R
+North Dakota,1951,1957,R
+North Dakota,1951,1957,R
+North Dakota,1951,1957,R
+North Dakota,1957,1961,R
+North Dakota,1957,1961,R
+North Dakota,1961,1973,D
+North Dakota,1961,1973,D
+North Dakota,1961,1973,D
+North Dakota,1961,1973,D
+North Dakota,1973,1981,D
+North Dakota,1973,1981,D
+North Dakota,1981,1984,R
+North Dakota,1985,1992,D
+North Dakota,1985,1992,D
+North Dakota,1992,2000,R
+North Dakota,1992,2000,R
+North Dakota,2000,2010,R
+North Dakota,2000,2010,R
+North Dakota,2000,2010,R
+North Dakota,2010,2016,R
+North Dakota,2010,2016,R
+North Dakota,2016,2024,R
+North Dakota,2016,2024,R
+North Dakota,2016,2024,R
+North Dakota,2024,2025,R
+Ohio,1803,1807,D
+Ohio,1803,1807,D
+Ohio,1807,1808,D
+Ohio,1807,1808,D
+Ohio,1808,1810,D
+Ohio,1810,1814,D
+Ohio,1810,1814,D
+Ohio,1814,1814,D
+Ohio,1814,1818,D
+Ohio,1814,1818,D
+Ohio,1818,1822,D
+Ohio,1818,1822,D
+Ohio,1822,1822,D
+Ohio,1822,1826,D
+Ohio,1822,1826,D
+Ohio,1826,1830,R
+Ohio,1826,1830,R
+Ohio,1830,1832,R
+Ohio,1832,1836,D
+Ohio,1832,1836,D
+Ohio,1836,1838,O
+Ohio,1838,1840,D
+Ohio,1840,1842,O
+Ohio,1842,1844,D
+Ohio,1844,1844,D
+Ohio,1844,1846,O
+Ohio,1846,1849,O
+Ohio,1849,1850,O
+Ohio,1850,1853,D
+Ohio,1850,1853,D
+Ohio,1853,1856,D
+Ohio,1853,1856,D
+Ohio,1856,1860,R
+Ohio,1856,1860,R
+Ohio,1860,1862,R
+Ohio,1862,1864,O
+Ohio,1864,1865,O
+Ohio,1865,1866,O
+Ohio,1866,1868,R
+Ohio,1868,1872,R
+Ohio,1868,1872,R
+Ohio,1872,1874,R
+Ohio,1874,1876,D
+Ohio,1876,1877,R
+Ohio,1877,1878,R
+Ohio,1878,1880,D
+Ohio,1880,1884,R
+Ohio,1880,1884,R
+Ohio,1884,1886,D
+Ohio,1886,1890,R
+Ohio,1886,1890,R
+Ohio,1886,1890,R
+Ohio,1890,1892,D
+Ohio,1890,1892,D
+Ohio,1892,1896,R
+Ohio,1892,1896,R
+Ohio,1896,1900,R
+Ohio,1896,1900,R
+Ohio,1900,1904,R
+Ohio,1900,1904,R
+Ohio,1900,1904,R
+Ohio,1904,1906,R
+Ohio,1906,1906,D
+Ohio,1906,1909,R
+Ohio,1909,1913,D
+Ohio,1909,1913,D
+Ohio,1909,1913,D
+Ohio,1913,1915,D
+Ohio,1915,1917,R
+Ohio,1917,1921,D
+Ohio,1917,1921,D
+Ohio,1921,1923,R
+Ohio,1923,1929,D
+Ohio,1923,1929,D
+Ohio,1923,1929,D
+Ohio,1923,1929,D
+Ohio,1923,1929,D
+Ohio,1929,1931,R
+Ohio,1931,1935,D
+Ohio,1931,1935,D
+Ohio,1935,1939,D
+Ohio,1935,1939,D
+Ohio,1939,1945,R
+Ohio,1939,1945,R
+Ohio,1939,1945,R
+Ohio,1945,1947,D
+Ohio,1947,1949,R
+Ohio,1949,1957,D
+Ohio,1949,1957,D
+Ohio,1949,1957,D
+Ohio,1949,1957,D
+Ohio,1957,1957,R
+Ohio,1957,1959,R
+Ohio,1959,1963,D
+Ohio,1963,1971,R
+Ohio,1963,1971,R
+Ohio,1971,1975,D
+Ohio,1975,1983,R
+Ohio,1975,1983,R
+Ohio,1975,1983,R
+Ohio,1983,1991,D
+Ohio,1983,1991,D
+Ohio,1983,1991,D
+Ohio,1991,1998,R
+Ohio,1991,1998,R
+Ohio,1991,1998,R
+Ohio,1998,1999,R
+Ohio,1999,2007,R
+Ohio,1999,2007,R
+Ohio,1999,2007,R
+Ohio,1999,2007,R
+Ohio,1999,2007,R
+Ohio,2007,2011,D
+Ohio,2011,2019,R
+Ohio,2011,2019,R
+Ohio,2019,2025,R
+Ohio,2019,2025,R
+Ohio,2019,2025,R
+Ohio,2019,2025,R
+Oklahoma,1907,1911,D
+Oklahoma,1911,1915,D
+Oklahoma,1915,1919,D
+Oklahoma,1919,1923,D
+Oklahoma,1923,1923,D
+Oklahoma,1923,1927,D
+Oklahoma,1927,1929,D
+Oklahoma,1929,1931,D
+Oklahoma,1931,1935,D
+Oklahoma,1935,1939,D
+Oklahoma,1939,1943,D
+Oklahoma,1943,1947,D
+Oklahoma,1947,1951,D
+Oklahoma,1951,1955,D
+Oklahoma,1955,1959,D
+Oklahoma,1959,1963,D
+Oklahoma,1963,1963,D
+Oklahoma,1963,1967,R
+Oklahoma,1967,1971,R
+Oklahoma,1971,1975,D
+Oklahoma,1975,1979,D
+Oklahoma,1979,1987,D
+Oklahoma,1979,1987,D
+Oklahoma,1979,1987,D
+Oklahoma,1987,1991,R
+Oklahoma,1991,1995,D
+Oklahoma,1995,2003,R
+Oklahoma,1995,2003,R
+Oklahoma,2003,2011,D
+Oklahoma,2003,2011,D
+Oklahoma,2011,2019,R
+Oklahoma,2011,2019,R
+Oklahoma,2019,2025,R
+Oklahoma,2019,2025,R
+Oregon,1858,1862,D
+Oregon,1862,1866,R
+Oregon,1866,1870,R
+Oregon,1870,1877,D
+Oregon,1870,1877,D
+Oregon,1877,1878,D
+Oregon,1878,1882,D
+Oregon,1882,1887,R
+Oregon,1887,1895,D
+Oregon,1887,1895,D
+Oregon,1895,1899,R
+Oregon,1899,1903,R
+Oregon,1903,1909,D
+Oregon,1903,1909,D
+Oregon,1909,1910,R
+Oregon,1910,1911,R
+Oregon,1911,1915,D
+Oregon,1915,1919,R
+Oregon,1915,1919,R
+Oregon,1919,1923,R
+Oregon,1923,1927,D
+Oregon,1927,1929,R
+Oregon,1929,1931,R
+Oregon,1931,1935,O
+Oregon,1935,1939,D
+Oregon,1939,1943,R
+Oregon,1943,1947,R
+Oregon,1943,1947,R
+Oregon,1947,1949,R
+Oregon,1949,1952,R
+Oregon,1949,1952,R
+Oregon,1952,1956,R
+Oregon,1952,1956,R
+Oregon,1956,1957,R
+Oregon,1957,1959,D
+Oregon,1959,1967,R
+Oregon,1959,1967,R
+Oregon,1967,1975,R
+Oregon,1967,1975,R
+Oregon,1975,1979,D
+Oregon,1979,1987,R
+Oregon,1979,1987,R
+Oregon,1987,1991,D
+Oregon,1991,1995,D
+Oregon,1995,2003,D
+Oregon,1995,2003,D
+Oregon,2003,2011,D
+Oregon,2003,2011,D
+Oregon,2011,2015,D
+Oregon,2011,2015,D
+Oregon,2015,2023,D
+Oregon,2015,2023,D
+Oregon,2015,2023,D
+Oregon,2023,2025,D
+Pennsylvania,1808,1808,D
+Pennsylvania,1808,1808,D
+Pennsylvania,1808,1808,O
+Pennsylvania,1808,1817,D
+Pennsylvania,1808,1817,D
+Pennsylvania,1808,1817,D
+Pennsylvania,1817,1820,D
+Pennsylvania,1820,1823,O
+Pennsylvania,1823,1829,D
+Pennsylvania,1823,1829,O
+Pennsylvania,1829,1835,D
+Pennsylvania,1829,1835,D
+Pennsylvania,1835,1839,O
+Pennsylvania,1839,1845,D
+Pennsylvania,1839,1845,D
+Pennsylvania,1845,1848,D
+Pennsylvania,1845,1848,D
+Pennsylvania,1848,1852,O
+Pennsylvania,1848,1852,O
+Pennsylvania,1852,1855,D
+Pennsylvania,1855,1858,O
+Pennsylvania,1858,1861,D
+Pennsylvania,1861,1867,R
+Pennsylvania,1861,1867,R
+Pennsylvania,1867,1873,R
+Pennsylvania,1867,1873,R
+Pennsylvania,1873,1879,R
+Pennsylvania,1873,1879,R
+Pennsylvania,1879,1883,R
+Pennsylvania,1883,1887,D
+Pennsylvania,1887,1891,R
+Pennsylvania,1891,1895,D
+Pennsylvania,1895,1899,R
+Pennsylvania,1899,1903,R
+Pennsylvania,1903,1907,R
+Pennsylvania,1907,1911,R
+Pennsylvania,1911,1915,R
+Pennsylvania,1915,1919,R
+Pennsylvania,1919,1923,R
+Pennsylvania,1923,1927,R
+Pennsylvania,1927,1931,R
+Pennsylvania,1931,1935,R
+Pennsylvania,1935,1939,D
+Pennsylvania,1939,1943,R
+Pennsylvania,1943,1947,R
+Pennsylvania,1947,1947,R
+Pennsylvania,1947,1951,R
+Pennsylvania,1951,1955,R
+Pennsylvania,1955,1959,D
+Pennsylvania,1959,1963,D
+Pennsylvania,1963,1967,R
+Pennsylvania,1967,1971,R
+Pennsylvania,1971,1979,D
+Pennsylvania,1971,1979,D
+Pennsylvania,1979,1987,R
+Pennsylvania,1979,1987,R
+Pennsylvania,1987,1995,D
+Pennsylvania,1987,1995,D
+Pennsylvania,1995,2001,R
+Pennsylvania,1995,2001,R
+Pennsylvania,2001,2003,R
+Pennsylvania,2003,2011,D
+Pennsylvania,2003,2011,D
+Pennsylvania,2003,2011,D
+Pennsylvania,2011,2015,R
+Pennsylvania,2015,2023,D
+Pennsylvania,2015,2023,D
+Pennsylvania,2015,2023,D
+Pennsylvania,2023,2025,D
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1805,O
+Rhode Island,1805,1806,D
+Rhode Island,1806,1807,D
+Rhode Island,1807,1811,D
+Rhode Island,1807,1811,D
+Rhode Island,1807,1811,D
+Rhode Island,1807,1811,D
+Rhode Island,1811,1817,O
+Rhode Island,1811,1817,O
+Rhode Island,1811,1817,O
+Rhode Island,1811,1817,O
+Rhode Island,1811,1817,O
+Rhode Island,1811,1817,O
+Rhode Island,1817,1821,D
+Rhode Island,1817,1821,D
+Rhode Island,1817,1821,D
+Rhode Island,1817,1821,D
+Rhode Island,1821,1821,D
+Rhode Island,1821,1824,D
+Rhode Island,1821,1824,D
+Rhode Island,1821,1824,D
+Rhode Island,1824,1831,D
+Rhode Island,1824,1831,D
+Rhode Island,1824,1831,D
+Rhode Island,1824,1831,D
+Rhode Island,1824,1831,D
+Rhode Island,1824,1831,D
+Rhode Island,1824,1831,D
+Rhode Island,1831,1833,R
+Rhode Island,1831,1833,R
+Rhode Island,1833,1838,D
+Rhode Island,1833,1838,D
+Rhode Island,1833,1838,D
+Rhode Island,1833,1838,D
+Rhode Island,1833,1838,D
+Rhode Island,1838,1839,O
+Rhode Island,1839,1843,O
+Rhode Island,1839,1843,O
+Rhode Island,1839,1843,O
+Rhode Island,1839,1843,O
+Rhode Island,1843,1845,O
+Rhode Island,1843,1845,O
+Rhode Island,1845,1846,O
+Rhode Island,1846,1847,O
+Rhode Island,1847,1849,O
+Rhode Island,1847,1849,O
+Rhode Island,1849,1851,O
+Rhode Island,1849,1851,O
+Rhode Island,1851,1853,D
+Rhode Island,1851,1853,D
+Rhode Island,1851,1853,D
+Rhode Island,1853,1854,D
+Rhode Island,1854,1857,O
+Rhode Island,1854,1857,O
+Rhode Island,1854,1857,O
+Rhode Island,1857,1859,R
+Rhode Island,1857,1859,R
+Rhode Island,1859,1860,R
+Rhode Island,1860,1863,D
+Rhode Island,1860,1863,D
+Rhode Island,1860,1863,D
+Rhode Island,1860,1863,D
+Rhode Island,1863,1863,D
+Rhode Island,1863,1866,R
+Rhode Island,1863,1866,R
+Rhode Island,1863,1866,R
+Rhode Island,1866,1869,R
+Rhode Island,1866,1869,R
+Rhode Island,1866,1869,R
+Rhode Island,1869,1873,R
+Rhode Island,1869,1873,R
+Rhode Island,1869,1873,R
+Rhode Island,1869,1873,R
+Rhode Island,1873,1875,R
+Rhode Island,1873,1875,R
+Rhode Island,1875,1877,R
+Rhode Island,1875,1877,R
+Rhode Island,1877,1880,R
+Rhode Island,1877,1880,R
+Rhode Island,1877,1880,R
+Rhode Island,1880,1883,R
+Rhode Island,1880,1883,R
+Rhode Island,1880,1883,R
+Rhode Island,1883,1885,R
+Rhode Island,1883,1885,R
+Rhode Island,1885,1887,R
+Rhode Island,1885,1887,R
+Rhode Island,1887,1888,D
+Rhode Island,1888,1889,R
+Rhode Island,1889,1890,R
+Rhode Island,1890,1891,D
+Rhode Island,1891,1892,R
+Rhode Island,1892,1895,R
+Rhode Island,1892,1895,R
+Rhode Island,1892,1895,R
+Rhode Island,1895,1897,R
+Rhode Island,1895,1897,R
+Rhode Island,1897,1900,R
+Rhode Island,1897,1900,R
+Rhode Island,1897,1900,R
+Rhode Island,1900,1901,R
+Rhode Island,1901,1903,R
+Rhode Island,1901,1903,R
+Rhode Island,1901,1903,R
+Rhode Island,1903,1905,D
+Rhode Island,1903,1905,D
+Rhode Island,1905,1907,R
+Rhode Island,1905,1907,R
+Rhode Island,1907,1909,D
+Rhode Island,1907,1909,D
+Rhode Island,1909,1915,R
+Rhode Island,1909,1915,R
+Rhode Island,1909,1915,R
+Rhode Island,1909,1915,R
+Rhode Island,1909,1915,R
+Rhode Island,1915,1921,R
+Rhode Island,1915,1921,R
+Rhode Island,1915,1921,R
+Rhode Island,1921,1923,R
+Rhode Island,1923,1925,D
+Rhode Island,1925,1928,R
+Rhode Island,1925,1928,R
+Rhode Island,1928,1933,R
+Rhode Island,1928,1933,R
+Rhode Island,1928,1933,R
+Rhode Island,1933,1937,D
+Rhode Island,1933,1937,D
+Rhode Island,1937,1939,D
+Rhode Island,1939,1941,R
+Rhode Island,1941,1945,D
+Rhode Island,1941,1945,D
+Rhode Island,1941,1945,D
+Rhode Island,1945,1950,D
+Rhode Island,1945,1950,D
+Rhode Island,1945,1950,D
+Rhode Island,1950,1951,D
+Rhode Island,1951,1959,D
+Rhode Island,1951,1959,D
+Rhode Island,1951,1959,D
+Rhode Island,1951,1959,D
+Rhode Island,1959,1961,R
+Rhode Island,1961,1963,D
+Rhode Island,1963,1969,R
+Rhode Island,1963,1969,R
+Rhode Island,1963,1969,R
+Rhode Island,1969,1973,D
+Rhode Island,1969,1973,D
+Rhode Island,1973,1977,D
+Rhode Island,1973,1977,D
+Rhode Island,1977,1985,D
+Rhode Island,1977,1985,D
+Rhode Island,1977,1985,D
+Rhode Island,1977,1985,D
+Rhode Island,1985,1991,R
+Rhode Island,1985,1991,R
+Rhode Island,1985,1991,R
+Rhode Island,1991,1995,D
+Rhode Island,1991,1995,D
+Rhode Island,1995,2003,R
+Rhode Island,1995,2003,R
+Rhode Island,1995,2003,R
+Rhode Island,2003,2011,R
+Rhode Island,2003,2011,R
+Rhode Island,2011,2015,O
+Rhode Island,2015,2021,D
+Rhode Island,2015,2021,D
+Rhode Island,2021,2025,D
+Rhode Island,2021,2025,D
+South Carolina,1800,1800,O
+South Carolina,1800,1802,D
+South Carolina,1800,1802,D
+South Carolina,1802,1804,D
+South Carolina,1804,1806,D
+South Carolina,1806,1808,D
+South Carolina,1808,1810,D
+South Carolina,1810,1812,D
+South Carolina,1812,1814,D
+South Carolina,1814,1816,D
+South Carolina,1816,1818,D
+South Carolina,1818,1820,D
+South Carolina,1820,1822,D
+South Carolina,1822,1824,D
+South Carolina,1824,1826,D
+South Carolina,1826,1828,D
+South Carolina,1828,1830,O
+South Carolina,1830,1832,O
+South Carolina,1832,1834,O
+South Carolina,1834,1836,D
+South Carolina,1836,1838,D
+South Carolina,1838,1840,D
+South Carolina,1840,1840,D
+South Carolina,1840,1842,D
+South Carolina,1842,1844,D
+South Carolina,1844,1846,D
+South Carolina,1846,1848,D
+South Carolina,1848,1850,D
+South Carolina,1850,1852,D
+South Carolina,1852,1854,D
+South Carolina,1854,1856,D
+South Carolina,1856,1858,D
+South Carolina,1858,1860,D
+South Carolina,1860,1862,D
+South Carolina,1862,1864,D
+South Carolina,1862,1864,D
+South Carolina,1864,1865,D
+South Carolina,1865,1865,O
+South Carolina,1865,1865,O
+South Carolina,1865,1868,D
+South Carolina,1868,1872,R
+South Carolina,1868,1872,R
+South Carolina,1872,1874,R
+South Carolina,1874,1877,R
+South Carolina,1874,1877,R
+South Carolina,1876,1879,D
+South Carolina,1876,1879,D
+South Carolina,1879,1880,D
+South Carolina,1880,1880,D
+South Carolina,1880,1882,D
+South Carolina,1882,1886,D
+South Carolina,1882,1886,D
+South Carolina,1886,1886,D
+South Carolina,1886,1890,D
+South Carolina,1886,1890,D
+South Carolina,1890,1894,D
+South Carolina,1890,1894,D
+South Carolina,1894,1897,D
+South Carolina,1897,1899,D
+South Carolina,1897,1899,D
+South Carolina,1899,1903,D
+South Carolina,1899,1903,D
+South Carolina,1903,1907,D
+South Carolina,1903,1907,D
+South Carolina,1907,1911,D
+South Carolina,1907,1911,D
+South Carolina,1911,1915,D
+South Carolina,1911,1915,D
+South Carolina,1915,1915,D
+South Carolina,1915,1919,D
+South Carolina,1915,1919,D
+South Carolina,1919,1922,D
+South Carolina,1919,1922,D
+South Carolina,1922,1923,D
+South Carolina,1923,1927,D
+South Carolina,1923,1927,D
+South Carolina,1927,1931,D
+South Carolina,1927,1931,D
+South Carolina,1931,1935,D
+South Carolina,1935,1939,D
+South Carolina,1939,1941,D
+South Carolina,1941,1942,D
+South Carolina,1942,1942,O
+South Carolina,1942,1943,D
+South Carolina,1943,1945,D
+South Carolina,1945,1947,D
+South Carolina,1947,1951,D
+South Carolina,1951,1955,D
+South Carolina,1955,1959,D
+South Carolina,1959,1963,D
+South Carolina,1963,1965,D
+South Carolina,1965,1971,D
+South Carolina,1965,1971,D
+South Carolina,1971,1975,D
+South Carolina,1975,1979,R
+South Carolina,1979,1987,D
+South Carolina,1979,1987,D
+South Carolina,1987,1995,R
+South Carolina,1987,1995,R
+South Carolina,1995,1999,R
+South Carolina,1999,2003,D
+South Carolina,2003,2011,R
+South Carolina,2003,2011,R
+South Carolina,2011,2017,R
+South Carolina,2011,2017,R
+South Carolina,2011,2017,R
+South Carolina,2011,2017,R
+South Carolina,2017,2025,R
+South Carolina,2017,2025,R
+South Carolina,2017,2025,R
+South Dakota,1889,1893,R
+South Dakota,1889,1893,R
+South Dakota,1893,1897,R
+South Dakota,1893,1897,R
+South Dakota,1897,1901,O
+South Dakota,1897,1901,O
+South Dakota,1901,1905,R
+South Dakota,1901,1905,R
+South Dakota,1905,1907,R
+South Dakota,1907,1909,R
+South Dakota,1909,1913,R
+South Dakota,1909,1913,R
+South Dakota,1913,1917,R
+South Dakota,1913,1917,R
+South Dakota,1917,1921,R
+South Dakota,1917,1921,R
+South Dakota,1921,1925,R
+South Dakota,1921,1925,R
+South Dakota,1925,1927,R
+South Dakota,1927,1931,D
+South Dakota,1927,1931,D
+South Dakota,1927,1931,D
+South Dakota,1931,1933,R
+South Dakota,1933,1937,D
+South Dakota,1933,1937,D
+South Dakota,1937,1939,R
+South Dakota,1939,1943,R
+South Dakota,1939,1943,R
+South Dakota,1943,1947,R
+South Dakota,1943,1947,R
+South Dakota,1947,1951,R
+South Dakota,1947,1951,R
+South Dakota,1951,1955,R
+South Dakota,1951,1955,R
+South Dakota,1955,1959,R
+South Dakota,1955,1959,R
+South Dakota,1959,1961,D
+South Dakota,1961,1965,R
+South Dakota,1961,1965,R
+South Dakota,1965,1969,R
+South Dakota,1965,1969,R
+South Dakota,1969,1971,R
+South Dakota,1971,1978,D
+South Dakota,1971,1978,D
+South Dakota,1971,1978,D
+South Dakota,1978,1979,D
+South Dakota,1979,1987,R
+South Dakota,1979,1987,R
+South Dakota,1987,1993,R
+South Dakota,1987,1993,R
+South Dakota,1993,1995,R
+South Dakota,1995,2003,R
+South Dakota,1995,2003,R
+South Dakota,2003,2011,R
+South Dakota,2003,2011,R
+South Dakota,2011,2019,R
+South Dakota,2011,2019,R
+South Dakota,2019,2025,R
+South Dakota,2019,2025,R
+South Dakota,2025,2025,R
+South Dakota,2025,2025,R
+Tennessee,1801,1801,D
+Tennessee,1801,1801,D
+Tennessee,1801,1801,D
+Tennessee,1801,1803,D
+Tennessee,1803,1809,D
+Tennessee,1803,1809,D
+Tennessee,1803,1809,D
+Tennessee,1809,1815,D
+Tennessee,1809,1815,D
+Tennessee,1809,1815,D
+Tennessee,1815,1821,D
+Tennessee,1815,1821,D
+Tennessee,1815,1821,D
+Tennessee,1821,1827,D
+Tennessee,1821,1827,D
+Tennessee,1821,1827,D
+Tennessee,1827,1829,D
+Tennessee,1829,1829,D
+Tennessee,1829,1835,D
+Tennessee,1829,1835,D
+Tennessee,1829,1835,D
+Tennessee,1835,1839,O
+Tennessee,1835,1839,O
+Tennessee,1839,1841,D
+Tennessee,1841,1845,O
+Tennessee,1841,1845,O
+Tennessee,1845,1847,D
+Tennessee,1847,1849,O
+Tennessee,1849,1851,D
+Tennessee,1851,1853,O
+Tennessee,1853,1857,D
+Tennessee,1853,1857,D
+Tennessee,1857,1862,D
+Tennessee,1857,1862,D
+Tennessee,1857,1862,D
+Tennessee,1862,1865,O
+Tennessee,1865,1865,O
+Tennessee,1865,1869,R
+Tennessee,1865,1869,R
+Tennessee,1869,1871,R
+Tennessee,1869,1871,R
+Tennessee,1871,1875,D
+Tennessee,1871,1875,D
+Tennessee,1875,1879,D
+Tennessee,1875,1879,D
+Tennessee,1879,1881,D
+Tennessee,1881,1883,R
+Tennessee,1883,1887,D
+Tennessee,1883,1887,D
+Tennessee,1887,1891,D
+Tennessee,1887,1891,D
+Tennessee,1891,1893,D
+Tennessee,1893,1897,D
+Tennessee,1893,1897,D
+Tennessee,1897,1899,D
+Tennessee,1899,1903,D
+Tennessee,1899,1903,D
+Tennessee,1903,1905,D
+Tennessee,1903,1905,D
+Tennessee,1905,1907,D
+Tennessee,1907,1911,D
+Tennessee,1907,1911,D
+Tennessee,1911,1915,R
+Tennessee,1911,1915,R
+Tennessee,1915,1919,D
+Tennessee,1915,1919,D
+Tennessee,1919,1921,D
+Tennessee,1921,1923,R
+Tennessee,1923,1927,D
+Tennessee,1923,1927,D
+Tennessee,1923,1927,D
+Tennessee,1927,1933,D
+Tennessee,1927,1933,D
+Tennessee,1927,1933,D
+Tennessee,1933,1937,D
+Tennessee,1933,1937,D
+Tennessee,1937,1939,D
+Tennessee,1939,1945,D
+Tennessee,1939,1945,D
+Tennessee,1939,1945,D
+Tennessee,1945,1949,D
+Tennessee,1945,1949,D
+Tennessee,1949,1953,D
+Tennessee,1949,1953,D
+Tennessee,1953,1959,D
+Tennessee,1953,1959,D
+Tennessee,1959,1963,D
+Tennessee,1963,1967,D
+Tennessee,1963,1967,D
+Tennessee,1967,1971,D
+Tennessee,1971,1975,R
+Tennessee,1975,1979,D
+Tennessee,1979,1987,R
+Tennessee,1979,1987,R
+Tennessee,1987,1995,D
+Tennessee,1987,1995,D
+Tennessee,1995,2003,R
+Tennessee,1995,2003,R
+Tennessee,2003,2011,D
+Tennessee,2003,2011,D
+Tennessee,2011,2019,R
+Tennessee,2011,2019,R
+Tennessee,2011,2019,R
+Tennessee,2019,2025,R
+Tennessee,2019,2025,R
+Texas,1846,1847,D
+Texas,1847,1849,D
+Texas,1849,1853,D
+Texas,1849,1853,D
+Texas,1853,1853,D
+Texas,1853,1857,D
+Texas,1853,1857,D
+Texas,1857,1859,D
+Texas,1859,1861,O
+Texas,1861,1861,D
+Texas,1861,1863,D
+Texas,1863,1865,D
+Texas,1865,1866,O
+Texas,1866,1867,D
+Texas,1867,1869,O
+Texas,1869,1870,O
+Texas,1870,1874,R
+Texas,1874,1876,D
+Texas,1874,1876,D
+Texas,1876,1879,D
+Texas,1879,1883,D
+Texas,1879,1883,D
+Texas,1883,1887,D
+Texas,1883,1887,D
+Texas,1887,1891,D
+Texas,1887,1891,D
+Texas,1891,1895,D
+Texas,1891,1895,D
+Texas,1895,1899,D
+Texas,1895,1899,D
+Texas,1899,1903,D
+Texas,1899,1903,D
+Texas,1903,1907,D
+Texas,1903,1907,D
+Texas,1907,1911,D
+Texas,1907,1911,D
+Texas,1911,1915,D
+Texas,1911,1915,D
+Texas,1915,1917,D
+Texas,1915,1917,D
+Texas,1917,1921,D
+Texas,1917,1921,D
+Texas,1921,1925,D
+Texas,1921,1925,D
+Texas,1925,1927,D
+Texas,1927,1931,D
+Texas,1927,1931,D
+Texas,1931,1933,D
+Texas,1933,1935,D
+Texas,1935,1939,D
+Texas,1935,1939,D
+Texas,1939,1941,D
+Texas,1939,1941,D
+Texas,1941,1947,D
+Texas,1941,1947,D
+Texas,1941,1947,D
+Texas,1947,1949,D
+Texas,1947,1949,D
+Texas,1949,1957,D
+Texas,1949,1957,D
+Texas,1949,1957,D
+Texas,1949,1957,D
+Texas,1957,1963,D
+Texas,1957,1963,D
+Texas,1957,1963,D
+Texas,1957,1963,D
+Texas,1963,1969,D
+Texas,1963,1969,D
+Texas,1963,1969,D
+Texas,1969,1973,D
+Texas,1969,1973,D
+Texas,1973,1979,D
+Texas,1973,1979,D
+Texas,1979,1983,R
+Texas,1983,1987,D
+Texas,1987,1991,R
+Texas,1991,1995,D
+Texas,1995,2000,R
+Texas,1995,2000,R
+Texas,2000,2015,R
+Texas,2000,2015,R
+Texas,2000,2015,R
+Texas,2000,2015,R
+Texas,2015,2025,R
+Texas,2015,2025,R
+Texas,2015,2025,R
+Utah,1896,1905,R
+Utah,1896,1905,R
+Utah,1905,1909,R
+Utah,1909,1917,R
+Utah,1909,1917,R
+Utah,1917,1921,D
+Utah,1921,1925,R
+Utah,1925,1933,D
+Utah,1925,1933,D
+Utah,1933,1941,D
+Utah,1933,1941,D
+Utah,1941,1949,D
+Utah,1941,1949,D
+Utah,1949,1957,R
+Utah,1949,1957,R
+Utah,1957,1965,R
+Utah,1957,1965,R
+Utah,1965,1977,D
+Utah,1965,1977,D
+Utah,1965,1977,D
+Utah,1977,1985,D
+Utah,1977,1985,D
+Utah,1985,1993,R
+Utah,1985,1993,R
+Utah,1993,2003,R
+Utah,1993,2003,R
+Utah,1993,2003,R
+Utah,2003,2005,R
+Utah,2005,2009,R
+Utah,2005,2009,R
+Utah,2009,2021,R
+Utah,2009,2021,R
+Utah,2009,2021,R
+Utah,2009,2021,R
+Utah,2009,2021,R
+Utah,2009,2021,R
+Utah,2021,2025,R
+Utah,2021,2025,R
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1807,O
+Vermont,1807,1808,D
+Vermont,1808,1809,O
+Vermont,1809,1813,D
+Vermont,1809,1813,D
+Vermont,1809,1813,D
+Vermont,1809,1813,D
+Vermont,1813,1815,O
+Vermont,1813,1815,O
+Vermont,1815,1820,D
+Vermont,1815,1820,D
+Vermont,1815,1820,D
+Vermont,1815,1820,D
+Vermont,1815,1820,D
+Vermont,1820,1823,D
+Vermont,1820,1823,D
+Vermont,1820,1823,D
+Vermont,1823,1826,D
+Vermont,1823,1826,D
+Vermont,1823,1826,D
+Vermont,1826,1828,R
+Vermont,1826,1828,R
+Vermont,1828,1831,R
+Vermont,1828,1831,R
+Vermont,1828,1831,R
+Vermont,1831,1835,O
+Vermont,1831,1835,O
+Vermont,1831,1835,O
+Vermont,1831,1835,O
+Vermont,1835,1841,O
+Vermont,1835,1841,O
+Vermont,1835,1841,O
+Vermont,1835,1841,O
+Vermont,1835,1841,O
+Vermont,1835,1841,O
+Vermont,1841,1843,O
+Vermont,1841,1843,O
+Vermont,1843,1844,O
+Vermont,1844,1846,O
+Vermont,1844,1846,O
+Vermont,1846,1848,O
+Vermont,1846,1848,O
+Vermont,1848,1850,O
+Vermont,1848,1850,O
+Vermont,1850,1852,O
+Vermont,1850,1852,O
+Vermont,1852,1853,O
+Vermont,1853,1854,D
+Vermont,1854,1856,O
+Vermont,1854,1856,R
+Vermont,1856,1858,R
+Vermont,1856,1858,R
+Vermont,1858,1860,R
+Vermont,1858,1860,R
+Vermont,1860,1861,R
+Vermont,1861,1863,R
+Vermont,1861,1863,R
+Vermont,1863,1865,R
+Vermont,1863,1865,R
+Vermont,1865,1867,R
+Vermont,1865,1867,R
+Vermont,1867,1869,R
+Vermont,1867,1869,R
+Vermont,1869,1870,R
+Vermont,1870,1870,R
+Vermont,1870,1872,R
+Vermont,1872,1874,R
+Vermont,1874,1876,R
+Vermont,1876,1878,R
+Vermont,1878,1880,R
+Vermont,1880,1882,R
+Vermont,1882,1884,R
+Vermont,1884,1886,R
+Vermont,1886,1888,R
+Vermont,1888,1890,R
+Vermont,1890,1892,R
+Vermont,1892,1894,R
+Vermont,1894,1896,R
+Vermont,1896,1898,R
+Vermont,1898,1900,R
+Vermont,1900,1902,R
+Vermont,1902,1904,R
+Vermont,1904,1906,R
+Vermont,1906,1908,R
+Vermont,1908,1910,R
+Vermont,1910,1912,R
+Vermont,1912,1915,R
+Vermont,1915,1917,R
+Vermont,1917,1919,R
+Vermont,1919,1921,R
+Vermont,1921,1923,R
+Vermont,1923,1925,R
+Vermont,1925,1927,R
+Vermont,1927,1931,R
+Vermont,1927,1931,R
+Vermont,1927,1931,R
+Vermont,1931,1935,R
+Vermont,1931,1935,R
+Vermont,1935,1937,R
+Vermont,1937,1941,R
+Vermont,1937,1941,R
+Vermont,1941,1945,R
+Vermont,1941,1945,R
+Vermont,1945,1947,R
+Vermont,1947,1950,R
+Vermont,1947,1950,R
+Vermont,1950,1951,R
+Vermont,1951,1955,R
+Vermont,1951,1955,R
+Vermont,1955,1959,R
+Vermont,1955,1959,R
+Vermont,1959,1961,R
+Vermont,1961,1963,R
+Vermont,1963,1969,D
+Vermont,1963,1969,D
+Vermont,1963,1969,D
+Vermont,1969,1973,R
+Vermont,1969,1973,R
+Vermont,1973,1977,D
+Vermont,1973,1977,D
+Vermont,1977,1985,R
+Vermont,1977,1985,R
+Vermont,1977,1985,R
+Vermont,1977,1985,R
+Vermont,1985,1991,D
+Vermont,1985,1991,D
+Vermont,1985,1991,D
+Vermont,1991,1991,R
+Vermont,1991,2003,D
+Vermont,1991,2003,D
+Vermont,1991,2003,D
+Vermont,1991,2003,D
+Vermont,1991,2003,D
+Vermont,1991,2003,D
+Vermont,2003,2011,R
+Vermont,2003,2011,R
+Vermont,2003,2011,R
+Vermont,2003,2011,R
+Vermont,2011,2017,D
+Vermont,2011,2017,D
+Vermont,2011,2017,D
+Vermont,2017,2025,R
+Vermont,2017,2025,R
+Vermont,2017,2025,R
+Vermont,2017,2025,R
+Vermont,2017,2025,R
+Virginia,1802,1802,D
+Virginia,1802,1802,D
+Virginia,1802,1802,D
+Virginia,1802,1805,D
+Virginia,1802,1805,D
+Virginia,1802,1805,D
+Virginia,1805,1808,D
+Virginia,1805,1808,D
+Virginia,1805,1808,D
+Virginia,1808,1811,D
+Virginia,1808,1811,D
+Virginia,1808,1811,D
+Virginia,1811,1811,D
+Virginia,1811,1811,D
+Virginia,1811,1811,D
+Virginia,1811,1811,D
+Virginia,1811,1812,D
+Virginia,1812,1814,D
+Virginia,1812,1814,D
+Virginia,1812,1814,D
+Virginia,1814,1816,D
+Virginia,1814,1816,D
+Virginia,1816,1819,D
+Virginia,1816,1819,D
+Virginia,1816,1819,D
+Virginia,1819,1822,D
+Virginia,1819,1822,D
+Virginia,1819,1822,D
+Virginia,1822,1825,D
+Virginia,1822,1825,D
+Virginia,1822,1825,D
+Virginia,1825,1827,D
+Virginia,1825,1827,D
+Virginia,1827,1830,D
+Virginia,1827,1830,D
+Virginia,1827,1830,D
+Virginia,1830,1834,D
+Virginia,1830,1834,D
+Virginia,1834,1836,D
+Virginia,1836,1837,O
+Virginia,1837,1840,D
+Virginia,1840,1841,O
+Virginia,1841,1841,O
+Virginia,1841,1842,D
+Virginia,1842,1843,O
+Virginia,1843,1846,D
+Virginia,1846,1849,D
+Virginia,1849,1852,D
+Virginia,1852,1856,D
+Virginia,1856,1860,D
+Virginia,1856,1860,D
+Virginia,1860,1864,D
+Virginia,1864,1865,D
+Virginia,1861,1868,O
+Virginia,1861,1868,O
+Virginia,1861,1868,O
+Virginia,1868,1869,O
+Virginia,1869,1874,O
+Virginia,1869,1874,R
+Virginia,1874,1878,D
+Virginia,1874,1878,D
+Virginia,1878,1882,D
+Virginia,1882,1886,O
+Virginia,1886,1890,D
+Virginia,1890,1894,D
+Virginia,1894,1898,D
+Virginia,1898,1902,D
+Virginia,1902,1906,D
+Virginia,1906,1910,D
+Virginia,1910,1914,D
+Virginia,1914,1918,D
+Virginia,1918,1922,D
+Virginia,1922,1926,D
+Virginia,1926,1930,D
+Virginia,1930,1934,D
+Virginia,1934,1938,D
+Virginia,1938,1942,D
+Virginia,1938,1942,D
+Virginia,1942,1946,D
+Virginia,1946,1950,D
+Virginia,1950,1954,D
+Virginia,1950,1954,D
+Virginia,1950,1954,D
+Virginia,1954,1958,D
+Virginia,1958,1962,D
+Virginia,1962,1966,D
+Virginia,1966,1970,D
+Virginia,1970,1974,R
+Virginia,1970,1974,R
+Virginia,1970,1974,R
+Virginia,1974,1978,R
+Virginia,1978,1982,R
+Virginia,1982,1986,D
+Virginia,1986,1990,D
+Virginia,1990,1994,D
+Virginia,1994,1998,R
+Virginia,1998,2002,R
+Virginia,2002,2006,D
+Virginia,2006,2010,D
+Virginia,2010,2014,R
+Virginia,2014,2018,D
+Virginia,2018,2022,D
+Virginia,2022,2026,R
+Virginia,2026,2025,D
+Washington,1889,1893,R
+Washington,1893,1897,R
+Washington,1897,1901,O
+Washington,1897,1901,D
+Washington,1901,1905,R
+Washington,1905,1909,R
+Washington,1909,1909,R
+Washington,1909,1913,R
+Washington,1913,1919,D
+Washington,1913,1919,D
+Washington,1919,1925,R
+Washington,1919,1925,R
+Washington,1925,1933,R
+Washington,1925,1933,R
+Washington,1933,1941,D
+Washington,1933,1941,D
+Washington,1941,1945,R
+Washington,1945,1949,D
+Washington,1949,1957,R
+Washington,1949,1957,R
+Washington,1957,1965,D
+Washington,1957,1965,D
+Washington,1965,1977,R
+Washington,1965,1977,R
+Washington,1965,1977,R
+Washington,1977,1981,D
+Washington,1981,1985,R
+Washington,1985,1993,D
+Washington,1985,1993,D
+Washington,1993,1997,D
+Washington,1997,2005,D
+Washington,1997,2005,D
+Washington,2005,2013,D
+Washington,2005,2013,D
+Washington,2013,2025,D
+Washington,2013,2025,D
+Washington,2013,2025,D
+Washington,2025,2025,D
+West Virginia,1863,1869,R
+West Virginia,1863,1869,R
+West Virginia,1863,1869,R
+West Virginia,1869,1869,R
+West Virginia,1869,1871,R
+West Virginia,1871,1877,D
+West Virginia,1871,1877,O
+West Virginia,1877,1881,D
+West Virginia,1881,1885,D
+West Virginia,1885,1890,D
+West Virginia,1890,1893,D
+West Virginia,1893,1897,D
+West Virginia,1897,1901,R
+West Virginia,1901,1905,R
+West Virginia,1905,1909,R
+West Virginia,1909,1913,R
+West Virginia,1913,1917,R
+West Virginia,1917,1921,D
+West Virginia,1921,1925,R
+West Virginia,1925,1929,R
+West Virginia,1929,1933,R
+West Virginia,1933,1937,D
+West Virginia,1937,1941,D
+West Virginia,1941,1945,D
+West Virginia,1945,1949,D
+West Virginia,1949,1953,D
+West Virginia,1953,1957,D
+West Virginia,1957,1961,R
+West Virginia,1961,1965,D
+West Virginia,1965,1969,D
+West Virginia,1969,1977,R
+West Virginia,1969,1977,R
+West Virginia,1977,1985,D
+West Virginia,1977,1985,D
+West Virginia,1985,1989,R
+West Virginia,1989,1997,D
+West Virginia,1989,1997,D
+West Virginia,1997,2001,R
+West Virginia,2001,2005,D
+West Virginia,2005,2010,D
+West Virginia,2005,2010,D
+West Virginia,2010,2017,D
+West Virginia,2010,2017,D
+West Virginia,2010,2017,D
+West Virginia,2017,2025,D
+West Virginia,2017,2025,R
+West Virginia,2025,2025,R
+Wisconsin,1848,1852,D
+Wisconsin,1848,1852,D
+Wisconsin,1852,1854,O
+Wisconsin,1852,1854,O
+Wisconsin,1854,1856,D
+Wisconsin,1854,1856,D
+Wisconsin,1856,1856,D
+Wisconsin,1856,1858,R
+Wisconsin,1858,1862,R
+Wisconsin,1858,1862,R
+Wisconsin,1862,1862,R
+Wisconsin,1862,1864,R
+Wisconsin,1864,1866,R
+Wisconsin,1866,1872,R
+Wisconsin,1866,1872,R
+Wisconsin,1866,1872,R
+Wisconsin,1872,1874,R
+Wisconsin,1872,1874,R
+Wisconsin,1874,1876,O
+Wisconsin,1876,1878,R
+Wisconsin,1878,1882,R
+Wisconsin,1878,1882,R
+Wisconsin,1882,1889,R
+Wisconsin,1882,1889,R
+Wisconsin,1882,1889,R
+Wisconsin,1889,1891,R
+Wisconsin,1891,1895,D
+Wisconsin,1891,1895,D
+Wisconsin,1891,1895,D
+Wisconsin,1895,1897,R
+Wisconsin,1897,1901,R
+Wisconsin,1897,1901,R
+Wisconsin,1901,1906,R
+Wisconsin,1901,1906,R
+Wisconsin,1901,1906,R
+Wisconsin,1901,1906,R
+Wisconsin,1906,1911,R
+Wisconsin,1906,1911,R
+Wisconsin,1906,1911,R
+Wisconsin,1911,1915,R
+Wisconsin,1911,1915,R
+Wisconsin,1915,1921,R
+Wisconsin,1915,1921,R
+Wisconsin,1915,1921,R
+Wisconsin,1921,1927,R
+Wisconsin,1921,1927,R
+Wisconsin,1921,1927,R
+Wisconsin,1927,1929,R
+Wisconsin,1929,1931,R
+Wisconsin,1931,1933,R
+Wisconsin,1933,1935,D
+Wisconsin,1935,1939,O
+Wisconsin,1935,1939,O
+Wisconsin,1935,1939,O
+Wisconsin,1935,1939,O
+Wisconsin,1935,1939,O
+Wisconsin,1939,1943,R
+Wisconsin,1939,1943,R
+Wisconsin,1943,1947,R
+Wisconsin,1943,1947,R
+Wisconsin,1943,1947,R
+Wisconsin,1947,1951,R
+Wisconsin,1947,1951,R
+Wisconsin,1951,1957,R
+Wisconsin,1951,1957,R
+Wisconsin,1951,1957,R
+Wisconsin,1957,1959,R
+Wisconsin,1959,1963,D
+Wisconsin,1959,1963,D
+Wisconsin,1963,1965,D
+Wisconsin,1965,1971,R
+Wisconsin,1965,1971,R
+Wisconsin,1965,1971,R
+Wisconsin,1971,1977,D
+Wisconsin,1971,1977,D
+Wisconsin,1977,1979,D
+Wisconsin,1979,1983,R
+Wisconsin,1983,1987,D
+Wisconsin,1987,2001,R
+Wisconsin,1987,2001,R
+Wisconsin,1987,2001,R
+Wisconsin,1987,2001,R
+Wisconsin,2001,2003,R
+Wisconsin,2001,2003,R
+Wisconsin,2003,2011,D
+Wisconsin,2003,2011,D
+Wisconsin,2011,2019,R
+Wisconsin,2011,2019,R
+Wisconsin,2011,2019,R
+Wisconsin,2019,2025,D
+Wisconsin,2019,2025,D
+Wyoming,1890,1890,R
+Wyoming,1890,1890,R
+Wyoming,1890,1893,R
+Wyoming,1893,1895,D
+Wyoming,1895,1899,R
+Wyoming,1899,1903,R
+Wyoming,1899,1903,R
+Wyoming,1903,1905,R
+Wyoming,1905,1911,R
+Wyoming,1905,1911,R
+Wyoming,1911,1915,D
+Wyoming,1915,1917,D
+Wyoming,1917,1919,D
+Wyoming,1919,1923,R
+Wyoming,1923,1924,D
+Wyoming,1924,1925,R
+Wyoming,1925,1927,D
+Wyoming,1927,1931,R
+Wyoming,1927,1931,R
+Wyoming,1931,1933,R
+Wyoming,1933,1939,D
+Wyoming,1933,1939,D
+Wyoming,1939,1943,R
+Wyoming,1943,1949,D
+Wyoming,1943,1949,D
+Wyoming,1943,1949,D
+Wyoming,1949,1951,R
+Wyoming,1951,1953,R
+Wyoming,1953,1955,R
+Wyoming,1955,1959,R
+Wyoming,1959,1961,D
+Wyoming,1961,1963,D
+Wyoming,1963,1967,R
+Wyoming,1967,1975,R
+Wyoming,1967,1975,R
+Wyoming,1975,1987,D
+Wyoming,1975,1987,D
+Wyoming,1975,1987,D
+Wyoming,1987,1995,D
+Wyoming,1987,1995,D
+Wyoming,1995,2003,R
+Wyoming,1995,2003,R
+Wyoming,2003,2011,D
+Wyoming,2003,2011,D
+Wyoming,2011,2019,R
+Wyoming,2011,2019,R
+Wyoming,2011,2019,R
+Wyoming,2019,2025,R
+Wyoming,2019,2025,R
+Wyoming,2019,2025,R

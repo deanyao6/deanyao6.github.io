@@ -1,0 +1,105 @@
+/* ============================================================
+   tokens.css — design tokens for the Philadelphia theme
+
+   Dark = Center City at night, seen from South Philly.
+   Light = golden hour over the skyline.
+
+   Midnight green is the theme, not an accent: it tints the sky, the
+   surfaces and the borders, and only then the glow. Pure #004C54 is far
+   too dark to emit light, so the green lives at three levels — a deep
+   fill, a mid surface tint, and a brightened neon for anything that has
+   to glow. Phillies red is the counterpoint that keeps it from going
+   monochrome.
+   ============================================================ */
+
+:root {
+  /* ---- accents (shared across themes) ----
+     --cyan / --magenta keep their names so every existing rule still
+     resolves; the values are now Philadelphia's. */
+  --cyan:       #19e0b4;   /* midnight green, brightened to glow */
+  --cyan-dim:   #0b8f74;
+  --green:      #045c5a;   /* midnight green, surface tint */
+  --green-deep: #004c54;   /* the true Eagles green */
+  --green-ink:  #02201f;   /* the green at its darkest, for grounds */
+  --magenta:    #ff2e55;   /* Phillies red, pushed toward neon */
+  --magenta-dim:#a8102c;
+  --gold:       #f0b23c;   /* Liberty Bell bronze */
+  --red:        #e81828;   /* Phillies red */
+  --bridge:     #4a90e2;   /* Ben Franklin Bridge blue */
+  --septa:      #ef7622;   /* Broad Street Line orange */
+  --vinyl:      #f5f7fc;   /* paper white */
+
+  /* ---- sky phase colors, interpolated by scroll (see city.js) ---- */
+  --sky-top:    #02100f;
+  --sky-mid:    #04252a;
+  --sky-bottom: #073238;
+
+  /* ---- surfaces ---- */
+  --bg:         #02100f;
+  --panel:      rgba(5, 44, 46, 0.66);
+  --panel-solid:#05262a;
+  --panel-brd:  rgba(52, 168, 150, 0.26);
+  --panel-brd-hot: rgba(25, 224, 180, 0.55);
+
+  /* ---- type ---- */
+  --ink:        #e6f4f0;
+  --ink-dim:    #8fb2ab;
+  --ink-faint:  #587c76;
+
+  /* ---- geometry: soft corners throughout ---- */
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --r-xl: 40px;
+  --r-pill: 999px;
+
+  /* ---- rhythm ---- */
+  --gut: clamp(1.25rem, 4vw, 3rem);
+  --section-pad: clamp(5rem, 12vh, 9rem);
+  --maxw: 1140px;
+
+  /* ---- motion ---- */
+  --ease-soft: cubic-bezier(.22, 1, .36, 1);
+  --ease-pop:  cubic-bezier(.34, 1.56, .64, 1);
+
+  /* ---- fonts ---- */
+  --font-display: 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ---- scroll-driven, written by JS ---- */
+  --scroll: 0;
+  --city-glow: 0.55;
+}
+
+/* ============ LIGHT: golden hour over Center City ============ */
+/* ============ LIGHT: golden hour over Center City ============ */
+[data-theme="light"] {
+  --sky-top:    #bcd8ee;
+  --sky-mid:    #e7e2dc;
+  --sky-bottom: #f6ece0;
+
+  --bg:         #f3efe9;
+  --panel:      rgba(255, 255, 255, 0.84);
+  --panel-solid:#ffffff;
+  --panel-brd:  rgba(40, 60, 70, 0.14);
+  --panel-brd-hot: rgba(0, 122, 105, 0.45);
+
+  --ink:        #14211f;
+  --ink-dim:    #4d5f5e;
+  --ink-faint:  #8a9a98;
+
+  --cyan:       #007a69;
+  --magenta:    #c8102e;
+  --gold:       #a8701c;
+
+  --city-glow:  0.14;
+}
+
+/* ============ EASTER EGG: red armor mode (konami) ============ */
+[data-armor="on"] {
+  --cyan:    #ff6a4a;
+  --magenta: #e81828;
+  --gold:    #ffd166;
+  --panel-brd-hot: rgba(232, 24, 40, 0.6);
+}

@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dean Yao, CS @ Caltech</title>
+<meta name="description" content="Dean Yao. Computer Science at Caltech, class of 2028. Cofounder and founding engineer at SalusLink, software engineering intern at TikTok. ML serving, care agents, and robotics.">
+<meta name="author" content="Dean Yao">
+
+<meta property="og:title" content="Dean Yao, CS @ Caltech">
+<meta property="og:description" content="Computer Science at Caltech '28. Cofounder @ SalusLink. SWE Intern @ TikTok.">
+<meta property="og:type" content="website">
+<!-- PLACEHOLDER: add assets/img/og-card.png (1200x630) and set og:image -->
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2302100f'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='18' font-weight='bold' fill='%2319e0b4' text-anchor='middle'%3EDY%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/network.css">
+<link rel="stylesheet" href="css/sections.css">
+
+<script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#contact">Skip to contact &amp; résumé</a>
+
+<!-- ============ BACKGROUND ============ -->
+<div class="sky" aria-hidden="true"></div>
+<canvas id="net" aria-hidden="true"></canvas>
+
+<!-- ============ CHROME ============ -->
+<header class="topbar">
+  <a class="brand" href="#hero"><span class="dot"></span> DEAN YAO</a>
+  <button class="theme-toggle" id="theme-toggle" type="button"
+          aria-label="Switch between night city and daylight">🌙</button>
+</header>
+
+<nav class="rail" id="rail" aria-label="Sections">
+  <a href="#hero"><span class="label">Top</span><span class="node"></span></a>
+  <a href="#about"><span class="label">About</span><span class="node"></span></a>
+  <a href="#experience"><span class="label">Experience</span><span class="node"></span></a>
+  <a href="#projects"><span class="label">Projects</span><span class="node"></span></a>
+  <a href="#beyond"><span class="label">Beyond</span><span class="node"></span></a>
+  <a href="#contact"><span class="label">Contact</span><span class="node"></span></a>
+</nav>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="section" id="hero">
+  <div class="wrap">
+    <h1 class="hero-name reveal">DEAN YAO</h1>
+    <p class="hero-role reveal" style="--d:180ms">
+      CS @ Caltech ’28 <span class="sep">/</span> Cofounder @ SalusLink <span class="sep">/</span> SWE Intern @ TikTok
+    </p>
+    <div class="hero-actions reveal" style="--d:340ms">
+      <a class="btn btn-primary" href="#about">See the work</a>
+      <a class="btn" href="#contact">Get in touch ↓</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <span class="line"></span>
+    Scroll
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow">Who</p>
+      <h2 class="sec-title">About</h2>
+    </header>
+
+    <div class="about-grid">
+      <div class="portrait reveal">
+        <picture>
+          <source srcset="assets/img/dean.webp" type="image/webp">
+          <img src="assets/img/dean.jpg" width="1000" height="1250"
+               alt="Dean Yao on the Philadelphia Art Museum steps, with the city skyline behind him.">
+        </picture>
+      </div>
+
+      <div class="panel readout reveal" style="--d:120ms">
+        <dl class="readout-rows">
+          <div class="readout-row">
+            <dt>Name</dt>
+            <dd>Dean Yao</dd>
+          </div>
+          <div class="readout-row">
+            <dt>School</dt>
+            <dd>California Institute of Technology
+              <small>Pasadena, California</small></dd>
+          </div>
+          <div class="readout-row">
+            <dt>Major</dt>
+            <dd>B.S. Computer Science</dd>
+          </div>
+          <div class="readout-row">
+            <dt>Class of</dt>
+            <dd>June 2028</dd>
+          </div>
+        </dl>
+
+        <p class="interests">
+          I'm interested in <strong>applications of technology in healthcare,
+          robotics, and sports</strong>, and I'm fascinated by research in
+          <strong>computer vision</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow">Where I have worked</p>
+      <h2 class="sec-title">Experience</h2>
+    </header>
+
+    <div class="timeline">
+
+      <article class="stop panel reveal">
+        <div class="stop-head">
+          <h3 class="stop-role">Cofounder &amp; Founding Engineer
+            <span class="stop-org">@ SalusLink</span>
+            <span class="badge live">Current</span>
+          </h3>
+          <span class="stop-when">Feb 2026 – Present</span>
+        </div>
+        <p class="stop-meta">
+          <em>AI health companion for older adults aging at home</em> · Pasadena, California
+        </p>
+        <ul class="bullets">
+          <li>Cofounded and built an AI health companion for the days a caregiver can't be there. An agent runs short wellbeing check-ins by phone call, builds a longitudinal health record, and alerts family when something needs attention. One of two engineers. I built the mobile app, backend, telephony pipeline, and database.</li>
+          <li>Built the call pipeline on Twilio telephony with streaming speech-to-text, synthesized voice, and an LLM conducting and summarizing each conversation in English and Mandarin. Generates a monthly doctor-facing summary in which every clinical number is computed deterministically in code, with the LLM writing only narrative sourced from the patient's own words.</li>
+        </ul>
+      </article>
+
+      <article class="stop panel reveal" style="--d:90ms">
+        <div class="stop-head">
+          <h3 class="stop-role">Software Engineering Intern
+            <span class="stop-org">@ TikTok</span>
+          </h3>
+          <span class="stop-when">Jun 2026 – Aug 2026</span>
+        </div>
+        <p class="stop-meta">
+          <em>Recommendation Architecture and Data Ecosystem</em> · San Jose, California
+        </p>
+        <ul class="bullets">
+          <li>Found through kernel-level profiling that the serving engine caches vision-encoder output by image hash, so load tests replaying a fixed image pool skipped the vision tower on most requests and inflated measured throughput. Rebuilt the harness for unique inputs and re-measured the study, revising one model's real capacity from 51 to 12 QPS per GPU.</li>
+          <li>Measured input resolution as the dominant throughput lever for a dynamic-resolution vision model, scaling near-linearly with vision-token count across a 39× range against low single-digit percentages from every serving parameter combined, and traced the super-linear per-token cost to quadratic attention in the vision tower.</li>
+          <li>Root-caused a production embedding model stalled at 12 QPS with the GPU only 28% busy: a platform check silently forced a fallback attention path costing roughly 2,400 blocking CPU–GPU synchronizations per request. Rewrote it to issue one batched FlashAttention call per layer, verified numerically equivalent.</li>
+          <li>Designed and shipped a model-agnostic serving framework on Ray Serve and vLLM, replacing a legacy in-house stack and migrating two production multimodal models end to end.</li>
+        </ul>
+      </article>
+
+      <article class="stop panel reveal" style="--d:180ms">
+        <div class="stop-head">
+          <h3 class="stop-role">Summer Undergraduate Research Fellow (SURF)
+            <span class="stop-org">@ University of Pennsylvania</span>
+          </h3>
+          <span class="stop-when">Jun 2025 – Aug 2025</span>
+        </div>
+        <p class="stop-meta">
+          <em>Forecasting Alzheimer's progression from brain-age slopes</em> · Philadelphia, Pennsylvania
+        </p>
+        <ul class="bullets">
+          <li>Built a two-stage framework forecasting Alzheimer's diagnosis and brain age up to ten years past a patient's baseline MRI, using only that single scan at prediction time. Curated a 114-subject converter cohort of 840 scans from raw multi-study ADNI records and trained eleven models across five future checkpoints, writing the pipeline end to end from cohort filtering through evaluation and figures.</li>
+          <li>Designed the validation so no model was scored on a patient it had seen: patients split whole between train and test, each training patient's brain-age feature drawn out-of-fold from a model blind to them, and each checkpoint model given the baseline scan and earlier checkpoints only.</li>
+          <li>Tracked label provenance through the pipeline, flagging whether each checkpoint target was interpolated from observed scans or extrapolated past a patient's last scan. The share of extrapolated targets rose from 17% at two years to 100% at ten, so the strongest-looking scores were also the least grounded in observed data.</li>
+          <li>Advised by Professor Pratik Chaudhari.</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow">What I have built</p>
+      <h2 class="sec-title">Projects</h2>
+    </header>
+
+    <div class="proj-list">
+
+      <!-- ============ SalusLink ============ -->
+      <article class="proj panel reveal">
+        <div class="proj-body">
+          <div class="proj-text">
+            <p class="proj-role">Cofounder &amp; Founding Engineer</p>
+            <h3 class="proj-title">SalusLink</h3>
+            <p>
+              An AI health companion for the days a caregiver can't be there. An
+              agent runs short wellbeing check-ins by phone call, builds a
+              longitudinal health record, and alerts family when something needs
+              attention.
+            </p>
+            <p>
+              The hard part isn't the call. Scheduling and escalation run across
+              roughly 30 serverless functions with per-patient learned call times,
+              a retry ladder from call to push to family alert, and timezone
+              handling that survives DST and cross-country travel. The monthly
+              doctor-facing summary computes every clinical number deterministically
+              in code; the LLM writes only narrative, sourced from the patient's
+              own words.
+            </p>
+            <ul class="chips">
+              <li class="chip">React Native</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">Expo</li>
+              <li class="chip">Twilio</li>
+              <li class="chip">Streaming speech-to-text</li>
+              <li class="chip">LLM orchestration</li>
+              <li class="chip">Postgres</li>
+              <li class="chip">Row-level security</li>
+              <li class="chip">Supabase</li>
+              <li class="chip">Serverless functions</li>
+              <li class="chip">Agent design</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://salus-link.com" target="_blank" rel="noopener">Try it for yourself! salus-link.com ↗</a>
+            </div>
+          </div>
+
+          <div class="proj-figure">
+            <div class="phones">
+              <figure class="phone phone-back">
+                <picture><source srcset="assets/img/projects/saluslink-monthly-summary-pdf.webp" type="image/webp">
+                <img src="assets/img/projects/saluslink-monthly-summary-pdf.jpg" loading="lazy" decoding="async"
+                     alt="SalusLink monthly doctor-facing summary."></picture>
+              </figure>
+              <figure class="phone phone-mid">
+                <picture><source srcset="assets/img/projects/saluslink-alert-detail.webp" type="image/webp">
+                <img src="assets/img/projects/saluslink-alert-detail.jpg" loading="lazy" decoding="async"
+                     alt="SalusLink caregiver alert detail."></picture>
+              </figure>
+              <figure class="phone phone-front">
+                <picture><source srcset="assets/img/projects/saluslink-caregiver-home.webp" type="image/webp">
+                <img src="assets/img/projects/saluslink-caregiver-home.jpg" loading="lazy" decoding="async"
+                     alt="SalusLink caregiver home screen."></picture>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ Robot ============ -->
+      <article class="proj panel reveal flip">
+        <div class="proj-body">
+          <div class="proj-text">
+            <p class="proj-role">Caltech ME/EE/CS 129</p>
+            <h3 class="proj-title">Autonomous Mapping &amp; Navigation Robot</h3>
+            <p>
+              A ground robot that explores an unknown street grid, maps it, and
+              drives to any commanded coordinate. An IR line array, three
+              ultrasonic rangefinders and a gyroscope are fused for motion; NFC
+              tags at each intersection give absolute identity and cancel
+              dead-reckoning drift.
+            </p>
+            <p>
+              The map is a graph: every intersection holds eight headings, each
+              in one of five states, plus a separate blockage flag so a street can
+              be known and blocked at once. One Dijkstra routine does both
+              jobs: seed the goal for a shortest path, or seed every unfinished
+              intersection to get a distance-to-frontier field that drives
+              exploration.
+            </p>
+            <ul class="chips">
+              <li class="chip">Python</li><li class="chip">ROS2</li>
+              <li class="chip">Raspberry Pi</li><li class="chip">Sensor fusion</li>
+              <li class="chip">Graph search</li>
+            </ul>
+            <p class="proj-team">
+              <span class="team-label">Built with</span>
+              <a href="https://www.linkedin.com/in/piotr-zawislan/" target="_blank" rel="noopener">Piotr Zawislan</a>
+            </p>
+          </div>
+
+          <div class="proj-figure figure-pair">
+            <figure class="dgm-fig">
+<svg class="dgm floorplan" viewBox="0 0 584 572" role="img" aria-label="Overhead plan of the lab course: black tape streets between lattice points with diagonals and dead ends, NFC tags at each intersection, a cardboard blockage, and another team robot."><rect width="584" height="572" rx="10" class="floor"/><g class="tape"><line x1="102" y1="178" x2="178" y2="178"/><line x1="178" y1="330" x2="178" y2="254"/><line x1="178" y1="254" x2="254" y2="254"/><line x1="178" y1="178" x2="254" y2="102"/><line x1="254" y1="254" x2="330" y2="254"/><line x1="254" y1="102" x2="330" y2="178"/><line x1="330" y1="406" x2="330" y2="330"/><line x1="330" y1="330" x2="330" y2="254"/><line x1="330" y1="330" x2="406" y2="330"/><line x1="330" y1="254" x2="330" y2="178"/><line x1="330" y1="254" x2="406" y2="254"/><line x1="330" y1="178" x2="406" y2="102"/><line x1="406" y1="330" x2="406" y2="254"/><line x1="406" y1="254" x2="482" y2="254"/><line x1="406" y1="102" x2="482" y2="178"/><line x1="482" y1="254" x2="482" y2="178"/><line x1="102" y1="178" x2="102.0" y2="111.12"/><line x1="102" y1="178" x2="35.120000000000005" y2="178.0"/><line x1="178" y1="254" x2="178.0" y2="187.12"/><line x1="178" y1="254" x2="130.88" y2="254.0"/><line x1="178" y1="178" x2="178.0" y2="244.88"/><line x1="254" y1="102" x2="187.12" y2="35.120000000000005"/><line x1="406" y1="254" x2="406.0" y2="206.88"/></g><g class="tags"><circle cx="406" cy="254" r="5" class="nfc"/><circle cx="330" cy="254" r="5" class="nfc"/><circle cx="330" cy="178" r="5" class="nfc"/><circle cx="406" cy="102" r="5" class="nfc"/><circle cx="482" cy="178" r="5" class="nfc"/><circle cx="482" cy="254" r="5" class="nfc"/><circle cx="406" cy="330" r="5" class="nfc"/><circle cx="330" cy="330" r="5" class="nfc"/><circle cx="254" cy="254" r="5" class="nfc"/><circle cx="254" cy="102" r="5" class="nfc"/><circle cx="178" cy="178" r="5" class="nfc"/><circle cx="102" cy="178" r="5" class="nfc"/><circle cx="330" cy="406" r="5" class="nfc"/><circle cx="178" cy="254" r="5" class="nfc"/><circle cx="178" cy="330" r="5" class="nfc"/></g><g class="bot other" transform="translate(70 178)"><circle r="11"/><path d="M0 -11 L5 -3 L-5 -3 Z"/></g><g class="bot ours" transform="translate(406 254) rotate(-90)"><circle r="11"/><path d="M0 -11 L5 -3 L-5 -3 Z"/></g><text class="cap" x="26" y="534">black tape · NFC tag at every intersection</text><text class="cap" x="26" y="554">our robot at (0,0) · another team’s robot blocking (−4,1)</text></svg><figcaption>The course. Reconstructed from the same saved map.</figcaption></figure>
+            <figure class="dgm-fig">
+<svg class="dgm plotmap" viewBox="0 0 584 572" role="img" aria-label="The map the robot built, from the saved map59 pickle, in plot.py’s exact colours: green connected, blue unexplored, red dead end, light grey nonexistent, black unknown, orange blockage."><rect width="584" height="572" rx="10" fill="#ffffff"/><circle cx="26" cy="482" r="2" fill="#d3d3d3"/><circle cx="26" cy="406" r="2" fill="#d3d3d3"/><circle cx="26" cy="330" r="2" fill="#d3d3d3"/><circle cx="26" cy="254" r="2" fill="#d3d3d3"/><circle cx="26" cy="178" r="2" fill="#d3d3d3"/><circle cx="26" cy="102" r="2" fill="#d3d3d3"/><circle cx="26" cy="26" r="2" fill="#d3d3d3"/><circle cx="102" cy="482" r="2" fill="#d3d3d3"/><circle cx="102" cy="406" r="2" fill="#d3d3d3"/><circle cx="102" cy="330" r="2" fill="#d3d3d3"/><circle cx="102" cy="254" r="2" fill="#d3d3d3"/><circle cx="102" cy="178" r="2" fill="#d3d3d3"/><circle cx="102" cy="102" r="2" fill="#d3d3d3"/><circle cx="102" cy="26" r="2" fill="#d3d3d3"/><circle cx="178" cy="482" r="2" fill="#d3d3d3"/><circle cx="178" cy="406" r="2" fill="#d3d3d3"/><circle cx="178" cy="330" r="2" fill="#d3d3d3"/><circle cx="178" cy="254" r="2" fill="#d3d3d3"/><circle cx="178" cy="178" r="2" fill="#d3d3d3"/><circle cx="178" cy="102" r="2" fill="#d3d3d3"/><circle cx="178" cy="26" r="2" fill="#d3d3d3"/><circle cx="254" cy="482" r="2" fill="#d3d3d3"/><circle cx="254" cy="406" r="2" fill="#d3d3d3"/><circle cx="254" cy="330" r="2" fill="#d3d3d3"/><circle cx="254" cy="254" r="2" fill="#d3d3d3"/><circle cx="254" cy="178" r="2" fill="#d3d3d3"/><circle cx="254" cy="102" r="2" fill="#d3d3d3"/><circle cx="254" cy="26" r="2" fill="#d3d3d3"/><circle cx="330" cy="482" r="2" fill="#d3d3d3"/><circle cx="330" cy="406" r="2" fill="#d3d3d3"/><circle cx="330" cy="330" r="2" fill="#d3d3d3"/><circle cx="330" cy="254" r="2" fill="#d3d3d3"/><circle cx="330" cy="178" r="2" fill="#d3d3d3"/><circle cx="330" cy="102" r="2" fill="#d3d3d3"/><circle cx="330" cy="26" r="2" fill="#d3d3d3"/><circle cx="406" cy="482" r="2" fill="#d3d3d3"/><circle cx="406" cy="406" r="2" fill="#d3d3d3"/><circle cx="406" cy="330" r="2" fill="#d3d3d3"/><circle cx="406" cy="254" r="2" fill="#d3d3d3"/><circle cx="406" cy="178" r="2" fill="#d3d3d3"/><circle cx="406" cy="102" r="2" fill="#d3d3d3"/><circle cx="406" cy="26" r="2" fill="#d3d3d3"/><circle cx="482" cy="482" r="2" fill="#d3d3d3"/><circle cx="482" cy="406" r="2" fill="#d3d3d3"/><circle cx="482" cy="330" r="2" fill="#d3d3d3"/><circle cx="482" cy="254" r="2" fill="#d3d3d3"/><circle cx="482" cy="178" r="2" fill="#d3d3d3"/><circle cx="482" cy="102" r="2" fill="#d3d3d3"/><circle cx="482" cy="26" r="2" fill="#d3d3d3"/><circle cx="558" cy="482" r="2" fill="#d3d3d3"/><circle cx="558" cy="406" r="2" fill="#d3d3d3"/><circle cx="558" cy="330" r="2" fill="#d3d3d3"/><circle cx="558" cy="254" r="2" fill="#d3d3d3"/><circle cx="558" cy="178" r="2" fill="#d3d3d3"/><circle cx="558" cy="102" r="2" fill="#d3d3d3"/><circle cx="558" cy="26" r="2" fill="#d3d3d3"/><line x1="102" y1="178" x2="102.0" y2="140.0" stroke="#0000ff" stroke-width="4"/><line x1="102" y1="178" x2="64.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="102" y1="178" x2="64.0" y2="178.0" stroke="#0000ff" stroke-width="4"/><line x1="102" y1="178" x2="64.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="102" y1="178" x2="102.0" y2="216.0" stroke="#000000" stroke-width="4"/><line x1="102" y1="178" x2="140.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="102" y1="178" x2="140.0" y2="178.0" stroke="#008000" stroke-width="4"/><line x1="102" y1="178" x2="140.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="330" x2="178.0" y2="292.0" stroke="#008000" stroke-width="4"/><line x1="178" y1="330" x2="140.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="330" x2="140.0" y2="330.0" stroke="#000000" stroke-width="4"/><line x1="178" y1="330" x2="140.0" y2="368.0" stroke="#000000" stroke-width="4"/><line x1="178" y1="330" x2="178.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="330" x2="216.0" y2="368.0" stroke="#000000" stroke-width="4"/><line x1="178" y1="330" x2="216.0" y2="330.0" stroke="#000000" stroke-width="4"/><line x1="178" y1="330" x2="216.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="254" x2="178.0" y2="216.0" stroke="#0000ff" stroke-width="4"/><line x1="178" y1="254" x2="140.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="254" x2="140.0" y2="254.0" stroke="#ff0000" stroke-width="4"/><line x1="178" y1="254" x2="140.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="254" x2="178.0" y2="292.0" stroke="#008000" stroke-width="4"/><line x1="178" y1="254" x2="216.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="254" x2="216.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="178" y1="254" x2="216.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="178" x2="178.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="178" x2="140.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="178" x2="140.0" y2="178.0" stroke="#008000" stroke-width="4"/><line x1="178" y1="178" x2="140.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="178" x2="178.0" y2="216.0" stroke="#0000ff" stroke-width="4"/><line x1="178" y1="178" x2="216.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="178" x2="216.0" y2="178.0" stroke="#d3d3d3" stroke-width="4"/><line x1="178" y1="178" x2="216.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="254" y1="254" x2="254.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="254" x2="216.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="254" x2="216.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="254" y1="254" x2="216.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="254" x2="254.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="254" x2="292.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="254" x2="292.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="254" y1="254" x2="292.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="102" x2="254.0" y2="64.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="102" x2="216.0" y2="64.0" stroke="#0000ff" stroke-width="4"/><line x1="254" y1="102" x2="216.0" y2="102.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="102" x2="216.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="254" y1="102" x2="254.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="102" x2="292.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="254" y1="102" x2="292.0" y2="102.0" stroke="#d3d3d3" stroke-width="4"/><line x1="254" y1="102" x2="292.0" y2="64.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="330.0" y2="368.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="406" x2="292.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="292.0" y2="406.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="292.0" y2="444.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="330.0" y2="444.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="368.0" y2="444.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="368.0" y2="406.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="406" x2="368.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="330" x2="330.0" y2="292.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="330" x2="292.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="330" x2="292.0" y2="330.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="330" x2="292.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="330" x2="330.0" y2="368.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="330" x2="368.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="330" x2="368.0" y2="330.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="330" x2="368.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="254" x2="330.0" y2="216.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="254" x2="292.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="254" x2="292.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="254" x2="292.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="254" x2="330.0" y2="292.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="254" x2="368.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="254" x2="368.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="254" x2="368.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="178" x2="330.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="178" x2="292.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="178" x2="292.0" y2="178.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="178" x2="292.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="178" x2="330.0" y2="216.0" stroke="#008000" stroke-width="4"/><line x1="330" y1="178" x2="368.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="178" x2="368.0" y2="178.0" stroke="#d3d3d3" stroke-width="4"/><line x1="330" y1="178" x2="368.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="330" x2="406.0" y2="292.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="330" x2="368.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="330" x2="368.0" y2="330.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="330" x2="368.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="330" x2="406.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="330" x2="444.0" y2="368.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="330" x2="444.0" y2="330.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="330" x2="444.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="254" x2="406.0" y2="216.0" stroke="#ff0000" stroke-width="4"/><line x1="406" y1="254" x2="368.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="254" x2="368.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="254" x2="368.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="254" x2="406.0" y2="292.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="254" x2="444.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="254" x2="444.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="254" x2="444.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="102" x2="406.0" y2="64.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="102" x2="368.0" y2="64.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="102" x2="368.0" y2="102.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="102" x2="368.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="102" x2="406.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="102" x2="444.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="406" y1="102" x2="444.0" y2="102.0" stroke="#d3d3d3" stroke-width="4"/><line x1="406" y1="102" x2="444.0" y2="64.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="254" x2="482.0" y2="216.0" stroke="#008000" stroke-width="4"/><line x1="482" y1="254" x2="444.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="254" x2="444.0" y2="254.0" stroke="#008000" stroke-width="4"/><line x1="482" y1="254" x2="444.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="254" x2="482.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="254" x2="520.0" y2="292.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="254" x2="520.0" y2="254.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="254" x2="520.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="178" x2="482.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="178" x2="444.0" y2="140.0" stroke="#008000" stroke-width="4"/><line x1="482" y1="178" x2="444.0" y2="178.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="178" x2="444.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="178" x2="482.0" y2="216.0" stroke="#008000" stroke-width="4"/><line x1="482" y1="178" x2="520.0" y2="216.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="178" x2="520.0" y2="178.0" stroke="#d3d3d3" stroke-width="4"/><line x1="482" y1="178" x2="520.0" y2="140.0" stroke="#d3d3d3" stroke-width="4"/><line x1="102" y1="178" x2="83.0" y2="178.0" stroke="#ffa500" stroke-width="8"/><polygon points="406.0,246.4 383.2,246.4 383.2,235.0 368.0,254.0 383.2,273.0 383.2,261.6 406.0,261.6" fill="#ff00ff"/><g transform="translate(26 530)"><line x1="0" y1="0" x2="18" y2="0" stroke="#008000" stroke-width="4"/><text x="24" y="4" class="lg">CONNECTED</text></g><g transform="translate(125 530)"><line x1="0" y1="0" x2="18" y2="0" stroke="#0000ff" stroke-width="4"/><text x="24" y="4" class="lg">UNEXPLORED</text></g><g transform="translate(231 530)"><line x1="0" y1="0" x2="18" y2="0" stroke="#ff0000" stroke-width="4"/><text x="24" y="4" class="lg">DEADEND</text></g><g transform="translate(26 550)"><line x1="0" y1="0" x2="18" y2="0" stroke="#d3d3d3" stroke-width="4"/><text x="24" y="4" class="lg">NONEXISTENT</text></g><g transform="translate(139 550)"><line x1="0" y1="0" x2="18" y2="0" stroke="#000000" stroke-width="4"/><text x="24" y="4" class="lg">UNKNOWN</text></g><g transform="translate(224 550)"><line x1="0" y1="0" x2="18" y2="0" stroke="#ffa500" stroke-width="8"/><text x="24" y="4" class="lg">BLOCKAGE</text></g><g transform="translate(324 550)"><polygon points="0,-4 12,-4 12,-8 20,0 12,8 12,4 0,4" fill="#ff00ff"/><text x="26" y="4" class="lg">ROBOT POSE</text></g></svg><figcaption>What the robot knew, drawn straight from <code>map59.pickle</code> in <code>plot.py</code>&rsquo;s own colors.</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ Chest X-ray ============ -->
+      <article class="proj panel reveal">
+        <div class="proj-body">
+          <div class="proj-text">
+            <p class="proj-role">Caltech CS 156b</p>
+            <h3 class="proj-title">Chest X-ray Pathology Prediction</h3>
+            <p>
+              DenseNet-121 predicting nine pathologies from frontal and lateral
+              chest radiographs, cutting competition MSE from 0.967 to 0.727 across
+              three controlled experiments.
+            </p>
+            <p>
+              One model was competitive on densely labeled pathologies and
+              collapsing on sparse imbalanced ones, so the nine findings were
+              partitioned into three groups by label density and class balance,
+              each trained under its own learning rate, epoch count and dropout
+              schedule. Pleural Other fell from 1.554 to 1.05 MSE, Pneumonia from
+              2.357 to 0.926.
+            </p>
+            <p>
+              Preprocessing was rebuilt for radiology rather than generic
+              augmentation: pad-to-square before resize to preserve anatomical
+              aspect ratio, CLAHE on the luminance channel in LAB space, 320px
+              inputs. Uncertain labels were kept as an explicit third value rather
+              than discarded, so the model could learn the uncertain class.
+            </p>
+            <ul class="chips">
+              <li class="chip">PyTorch</li><li class="chip">DenseNet-121</li>
+              <li class="chip">CheXpert</li><li class="chip">CLAHE</li>
+              <li class="chip">Transfer learning</li>
+            </ul>
+            <p class="proj-team">
+              <span class="team-label">Built with</span>
+              <a href="https://www.linkedin.com/in/piotr-zawislan/" target="_blank" rel="noopener">Piotr Zawislan</a>
+              <a href="https://www.linkedin.com/in/jenna-wang-91a643307/" target="_blank" rel="noopener">Jenna Wang</a>
+            </p>
+          </div>
+
+          <div class="proj-figure">
+            <svg class="dgm" viewBox="0 0 580 470" role="img"
+                 aria-label="Pipeline: radiograph through pad-to-square, CLAHE and 320px resize, split into three label-density groups, each its own DenseNet-121, ensembled to nine pathologies.">
+              <!-- clip-art radiograph -->
+              <g class="xray" transform="translate(38 24)">
+                <rect x="0" y="0" width="118" height="150" rx="10" class="film"/>
+                <path class="bone" d="M59 22 V126"/>
+                <g class="rib">
+                  <path d="M59 38 C 36 38 24 52 22 70"/><path d="M59 38 C 82 38 94 52 96 70"/>
+                  <path d="M59 56 C 32 56 20 72 19 90"/><path d="M59 56 C 86 56 98 72 99 90"/>
+                  <path d="M59 74 C 34 74 24 90 24 106"/><path d="M59 74 C 84 74 94 90 94 106"/>
+                  <path d="M59 92 C 38 92 30 106 30 118"/><path d="M59 92 C 80 92 88 106 88 118"/>
+                </g>
+                <ellipse class="lung" cx="38" cy="76" rx="20" ry="34"/>
+                <ellipse class="lung" cx="80" cy="76" rx="20" ry="34"/>
+              </g>
+
+              <g class="dgm-edges">
+                <path d="M156 99 H180"/>
+                <path d="M290 128 V166"/>
+                <path d="M290 214 V244"/>
+                <path d="M150 244 V268"/><path d="M290 244 V268"/><path d="M430 244 V268"/>
+                <path d="M150 244 H430"/>
+                <path d="M150 316 V344"/><path d="M290 316 V344"/><path d="M430 316 V344"/>
+                <path d="M150 344 H430"/>
+                <path d="M290 344 V378"/>
+              </g>
+              <g class="dgm-nodes">
+                <rect x="180" y="76" width="220" height="46" rx="11"/>
+                <rect x="170" y="166" width="240" height="46" rx="11"/>
+                <rect x="80"  y="268" width="140" height="48" rx="11" class="hot"/>
+                <rect x="220" y="268" width="140" height="48" rx="11" class="hot"/>
+                <rect x="360" y="268" width="140" height="48" rx="11" class="hot"/>
+                <rect x="180" y="378" width="220" height="48" rx="11"/>
+              </g>
+              <g class="dgm-labels">
+                <text x="290" y="94">pad-to-square · 320px</text>
+                <text x="290" y="112" class="sm">anatomical aspect ratio kept</text>
+                <text x="290" y="184">CLAHE on LAB luminance</text>
+                <text x="290" y="202" class="sm">uncertain kept as a third label</text>
+                <text x="150" y="290">dense labels</text>
+                <text x="150" y="307" class="sm">DenseNet-121</text>
+                <text x="290" y="290">mid density</text>
+                <text x="290" y="307" class="sm">own LR · epochs</text>
+                <text x="430" y="290">sparse</text>
+                <text x="430" y="307" class="sm">own dropout</text>
+                <text x="290" y="399">9 pathologies</text>
+                <text x="290" y="417" class="sm">MSE 0.967 → 0.727</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ Political alignment ============ -->
+      <article class="proj panel reveal flip">
+        <div class="proj-body">
+          <div class="proj-text">
+            <p class="proj-role">Caltech BEM 114</p>
+            <h3 class="proj-title">Political Alignment as a Hedge Fund Strategy</h3>
+            <p>
+              A replication of Kim, Pantzalis &amp; Park (2012), which reports
+              about 4% a year of alpha from going long firms headquartered in
+              states aligned with the sitting president and short the rest. We
+              rebuilt the pipeline from CRSP returns, SEC 10-K headquarters and a
+              per-state Political Alignment Indicator each election cycle.
+            </p>
+            <p>
+              <strong>Plotting the cumulative series showed what a pooled alpha
+              hides.</strong> Over 1960&ndash;2020 the annualized Sharpe is 0.11
+              with no significant alpha. Nearly the whole gain lands in
+              1997&ndash;2000 and is handed back in 2017&ndash;2020, with a
+              &minus;0.95 loading on business equipment (t = &minus;15.6). The
+              signal was a levered bet on California, and therefore on tech,
+              not on political power.
+            </p>
+            <ul class="chips">
+              <li class="chip">Python</li>
+              <li class="chip">pandas</li>
+              <li class="chip">statsmodels</li>
+              <li class="chip">CRSP</li>
+              <li class="chip">Compustat</li>
+              <li class="chip">Fama-French factors</li>
+              <li class="chip">Portfolio construction</li>
+              <li class="chip">Long-short equity</li>
+            </ul>
+            <p class="proj-team">
+              <span class="team-label">Built with</span>
+              <a href="https://www.linkedin.com/in/piotr-zawislan/" target="_blank" rel="noopener">Piotr Zawislan</a>
+              <a href="https://www.linkedin.com/in/aaron-henslovitz-88b93327b/" target="_blank" rel="noopener">Aaron Henslovitz</a>
+            </p>
+            <div class="proj-links">
+              <a href="assets/BEM114_Political_Alignment.pdf" target="_blank" rel="noopener">Read our report ↗</a>
+            </div>
+          </div>
+
+          <div class="proj-figure figure-pair">
+            <svg class="dgm chart" viewBox="0 0 580 430" role="img"
+                 aria-label="Cumulative long-short returns 1960 to 2020: flat until 1996, a sharp rise through 2000, a long plateau, then a collapse after 2016.">
+              <g class="axis">
+                <line x1="58" y1="34" x2="58" y2="330"/>
+                <line x1="58" y1="330" x2="552" y2="330"/>
+                <line class="grid" x1="58" y1="252" x2="552" y2="252"/>
+                <line class="grid" x1="58" y1="174" x2="552" y2="174"/>
+                <line class="grid" x1="58" y1="96"  x2="552" y2="96"/>
+              </g>
+              <!-- the two windows that carry the whole result -->
+              <rect class="band up"   x="330" y="34" width="46" height="296"/>
+              <rect class="band down" x="486" y="34" width="52" height="296"/>
+
+              <path class="series" d="M58 258 L86 250 L114 262 L142 254 L170 268 L198 260
+                L226 272 L254 268 L282 276 L310 272 L330 268 L344 150 L360 108 L376 96
+                L400 132 L424 118 L448 104 L470 92 L486 78 L506 120 L524 176 L540 214 L552 226"/>
+
+              <g class="tick">
+                <text x="50" y="334" class="ax">0</text>
+                <text x="50" y="256" class="ax">1×</text>
+                <text x="50" y="178" class="ax">2×</text>
+                <text x="50" y="100" class="ax">3×</text>
+                <text x="66"  y="350" class="ax">1960</text>
+                <text x="290" y="350" class="ax">1990</text>
+                <text x="540" y="350" class="ax">2020</text>
+              </g>
+              <g class="annot">
+                <text x="353" y="26">1997–2000</text>
+                <text x="353" y="392" class="sm">the entire gain</text>
+                <text x="512" y="26">2017–2020</text>
+                <text x="512" y="392" class="sm">handed back</text>
+              </g>
+              <text class="dgm-note" x="58" y="418">cumulative long-short return, value-weighted quintiles</text>
+            </svg>
+<div id="paimap" class="paimap-host" aria-label="Interactive map of state political lean by election cycle"></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEYOND THE LAB ================= -->
+<section class="section" id="beyond">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow">Outside the lab</p>
+      <h2 class="sec-title">Beyond the lab</h2>
+    </header>
+
+    <div class="beyond-grid">
+      <a class="beyond-card panel reveal"
+         href="https://gocaltech.com/sports/mens-soccer/roster/dean-yao/6164"
+         target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">⚽</span>
+        <h3>Caltech Men's Soccer</h3>
+        <p>NCAA varsity team <span class="beyond-link">roster ↗</span></p>
+      </a>
+      <div class="beyond-card panel reveal" style="--d:70ms">
+        <span class="ico" aria-hidden="true">📷</span>
+        <h3>Photography</h3>
+        <p>Always carrying a camera</p>
+      </div>
+    </div>
+
+    <h3 class="strip-title reveal">Where I've been recently</h3>
+
+    <div class="photo-strip reveal" id="photo-strip">
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/rocky-philadelphia.webp" type="image/webp">
+          <img src="assets/img/photos/rocky-philadelphia.jpg" loading="lazy" decoding="async" alt="The Rocky statue at the Philadelphia Museum of Art with the city skyline behind it.">
+        </picture>
+        <figcaption>Rocky steps, Philadelphia</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/barca-vs-rayo.webp" type="image/webp">
+          <img src="assets/img/photos/barca-vs-rayo.jpg" loading="lazy" decoding="async" alt="A packed stadium during an FC Barcelona match against Rayo Vallecano.">
+        </picture>
+        <figcaption>Barcelona vs. Rayo Vallecano</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/sequoia-national-park.webp" type="image/webp">
+          <img src="assets/img/photos/sequoia-national-park.jpg" loading="lazy" decoding="async" alt="Light breaking through giant sequoias along a forest road.">
+        </picture>
+        <figcaption>Sequoia National Park</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/sharkfincove-santacruz.webp" type="image/webp">
+          <img src="assets/img/photos/sharkfincove-santacruz.jpg" loading="lazy" decoding="async" alt="The sea stack at Shark Fin Cove framed by the mouth of a coastal cave.">
+        </picture>
+        <figcaption>Shark Fin Cove, Santa Cruz</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/eagles.webp" type="image/webp">
+          <img src="assets/img/photos/eagles.jpg" loading="lazy" decoding="async" alt="A floodlit NFL stadium at dusk, seen from the upper deck.">
+        </picture>
+        <figcaption>Philadelphia Eagles</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/maui.webp" type="image/webp">
+          <img src="assets/img/photos/maui.jpg" loading="lazy" decoding="async" alt="Surf rolling into a Maui coastline with mountains in the distance.">
+        </picture>
+        <figcaption>Maui, Hawaii</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="sec-eyebrow">Say hello</p>
+      <h2 class="sec-title">Get in touch</h2>
+    </header>
+
+    <div class="contact-grid">
+      <a class="contact-card panel reveal" href="mailto:dyao2@caltech.edu">
+        <span class="k">Email</span>
+        <span class="v">dyao2@caltech.edu</span>
+      </a>
+      <a class="contact-card panel reveal" style="--d:140ms"
+         href="https://www.linkedin.com/in/dean-yao-a335492b7/" target="_blank" rel="noopener">
+        <span class="k">LinkedIn</span>
+        <span class="v">dean-yao</span>
+      </a>
+      <a class="contact-card panel reveal" style="--d:210ms" href="https://github.com/deanyao6" target="_blank" rel="noopener">
+        <span class="k">GitHub</span>
+        <span class="v">@deanyao6</span>
+      </a>
+    </div>
+
+    <div class="contact-actions reveal">
+      <a class="btn btn-primary" href="assets/Dean_Yao_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+      <a class="btn" href="#hero">Back to the top</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  Built by Dean Yao · <span id="year">2026</span>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Full-resolution camera originals. Optimized web copies live in assets/img/
+# and are what actually ships; these are kept locally for re-exports.
+_raw/
+
+.DS_Store
