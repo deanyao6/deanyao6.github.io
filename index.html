@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dean Yao, CS @ Caltech</title>
-<meta name="description" content="Dean Yao. Computer Science at Caltech, class of 2028. Cofounder and founding engineer at SalusLink, software engineering intern at TikTok. ML serving, care agents, and robotics.">
+<meta name="description" content="Dean Yao. Computer Science at Caltech, class of 2028. ML serving, care agents, and robotics.">
 <meta name="author" content="Dean Yao">
 
 <meta property="og:title" content="Dean Yao, CS @ Caltech">
-<meta property="og:description" content="Computer Science at Caltech '28. Cofounder @ SalusLink. SWE Intern @ TikTok.">
+<meta property="og:description" content="Computer Science @ Caltech '28.">
 <meta property="og:type" content="website">
 <!-- PLACEHOLDER: add assets/img/og-card.png (1200x630) and set og:image -->
 
@@ -54,10 +54,8 @@
 <!-- ================= HERO ================= -->
 <section class="section" id="hero">
   <div class="wrap">
-    <h1 class="hero-name reveal">DEAN YAO</h1>
-    <p class="hero-role reveal" style="--d:180ms">
-      CS @ Caltech ’28 <span class="sep">/</span> Cofounder @ SalusLink <span class="sep">/</span> SWE Intern @ TikTok
-    </p>
+    <h1 class="hero-name reveal">Dean Yao</h1>
+    <p class="hero-role reveal" style="--d:180ms">Computer Science @ Caltech ’28</p>
     <div class="hero-actions reveal" style="--d:340ms">
       <a class="btn btn-primary" href="#about">See the work</a>
       <a class="btn" href="#contact">Get in touch ↓</a>
@@ -129,40 +127,23 @@
 
       <article class="stop panel reveal">
         <div class="stop-head">
-          <h3 class="stop-role">Cofounder &amp; Founding Engineer
-            <span class="stop-org">@ SalusLink</span>
-            <span class="badge live">Current</span>
-          </h3>
-          <span class="stop-when">Feb 2026 – Present</span>
-        </div>
-        <p class="stop-meta">
-          <em>AI health companion for older adults aging at home</em> · Pasadena, California
-        </p>
-        <ul class="bullets">
-          <li>Cofounded and built an AI health companion for the days a caregiver can't be there. An agent runs short wellbeing check-ins by phone call, builds a longitudinal health record, and alerts family when something needs attention. One of two engineers. I built the mobile app, backend, telephony pipeline, and database.</li>
-          <li>Built the call pipeline on Twilio telephony with streaming speech-to-text, synthesized voice, and an LLM conducting and summarizing each conversation in English and Mandarin. Generates a monthly doctor-facing summary in which every clinical number is computed deterministically in code, with the LLM writing only narrative sourced from the patient's own words.</li>
-        </ul>
-      </article>
-
-      <article class="stop panel reveal" style="--d:90ms">
-        <div class="stop-head">
           <h3 class="stop-role">Software Engineering Intern
             <span class="stop-org">@ TikTok</span>
           </h3>
           <span class="stop-when">Jun 2026 – Aug 2026</span>
         </div>
         <p class="stop-meta">
-          <em>Recommendation Architecture and Data Ecosystem</em> · San Jose, California
+          <em>Serving Infrastructure for Content Understanding Models</em> · San Jose, California
         </p>
         <ul class="bullets">
-          <li>Found through kernel-level profiling that the serving engine caches vision-encoder output by image hash, so load tests replaying a fixed image pool skipped the vision tower on most requests and inflated measured throughput. Rebuilt the harness for unique inputs and re-measured the study, revising one model's real capacity from 51 to 12 QPS per GPU.</li>
-          <li>Measured input resolution as the dominant throughput lever for a dynamic-resolution vision model, scaling near-linearly with vision-token count across a 39× range against low single-digit percentages from every serving parameter combined, and traced the super-linear per-token cost to quadratic attention in the vision tower.</li>
-          <li>Root-caused a production embedding model stalled at 12 QPS with the GPU only 28% busy: a platform check silently forced a fallback attention path costing roughly 2,400 blocking CPU–GPU synchronizations per request. Rewrote it to issue one batched FlashAttention call per layer, verified numerically equivalent.</li>
-          <li>Designed and shipped a model-agnostic serving framework on Ray Serve and vLLM, replacing a legacy in-house stack and migrating two production multimodal models end to end.</li>
+          <li>Delivered a model-agnostic ML serving framework on Ray Serve and vLLM, replacing an internal multi-process stack of custom RPC, shared-memory transport, dispatch and submission threads, and liveness supervision. Migrated two production vision-language models end to end. Onboarding a new model is an adapter and a config in its own directory, with no framework changes.</li>
+          <li>Found through kernel-level profiling that the serving engine caches vision-encoder output by image hash, causing benchmarks replaying a fixed image pool to measure inflated throughput up to 4.5× on the vision-heavy model. Rebuilt the harness for unique inputs per request, re-ran the full study, and revised that model's real capacity from roughly 51 to 12.8 QPS per GPU.</li>
+          <li>Root-caused a production vision-language scoring model stalled at 12.8 QPS with the GPU 28% busy: a fallback vision-attention path that vLLM forces on Blackwell GPUs, which blocked on roughly 2,900 device-to-host reads per request. Rewrote it to read the window boundaries to the host once and run equal-length windows as batched attention calls, cutting blocking reads to about 14 per request. Throughput 12.8 to 30.2 QPS, GPU busy 28% to 93%, p50 latency 617 to 260 ms.</li>
+          <li>Measured input resolution as the dominant throughput lever for a dynamic-resolution vision model, moving throughput across a 39× range against low single-digit percentages from every serving parameter combined. Traced the rising per-token cost to quadratic attention in the vision tower, and delivered it as a priced curve for the model owner's quality versus cost decision.</li>
         </ul>
       </article>
 
-      <article class="stop panel reveal" style="--d:180ms">
+      <article class="stop panel reveal" style="--d:90ms">
         <div class="stop-head">
           <h3 class="stop-role">Summer Undergraduate Research Fellow (SURF)
             <span class="stop-org">@ University of Pennsylvania</span>
@@ -198,22 +179,20 @@
       <article class="proj panel reveal">
         <div class="proj-body">
           <div class="proj-text">
-            <p class="proj-role">Cofounder &amp; Founding Engineer</p>
-            <h3 class="proj-title">SalusLink</h3>
+            <p class="proj-role">SalusLink (Cofounder)</p>
+            <h3 class="proj-title">AI Caregiver Agent for Older Adults Living at Home</h3>
             <p>
-              An AI health companion for the days a caregiver can't be there. An
-              agent runs short wellbeing check-ins by phone call, builds a
-              longitudinal health record, and alerts family when something needs
-              attention.
+              Built as sole engineer an AI agent that runs short wellbeing
+              check-in calls in English and Mandarin, builds a longitudinal health
+              record, and alerts family when something needs attention.
             </p>
             <p>
-              The hard part isn't the call. Scheduling and escalation run across
-              roughly 30 serverless functions with per-patient learned call times,
-              a retry ladder from call to push to family alert, and timezone
-              handling that survives DST and cross-country travel. The monthly
-              doctor-facing summary computes every clinical number deterministically
-              in code; the LLM writes only narrative, sourced from the patient's
-              own words.
+              Scheduling and escalation run across about 30 serverless functions
+              backed by Postgres with row-level security, including learned
+              per-patient call times and a retry ladder from call to push
+              notification to family alert. Every number in the monthly
+              doctor-facing summary is computed in code, with the LLM writing
+              only the narrative.
             </p>
             <ul class="chips">
               <li class="chip">React Native</li>
@@ -580,7 +559,7 @@
 </main>
 
 <footer class="site-footer">
-  Built by Dean Yao · <span id="year">2026</span>
+  Built by Dean Yao · Last updated <span id="updated">Oct 2026</span>
 </footer>
 
 <script type="module" src="js/main.js"></script>

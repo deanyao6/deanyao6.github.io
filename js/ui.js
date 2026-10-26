@@ -91,6 +91,15 @@ export function initEggs() {
 /* ---------------- misc ---------------- */
 
 export function initMisc() {
-  const y = document.getElementById('year');
-  if (y) y.textContent = new Date().getFullYear();
+  // "Last updated" = date of the latest commit pushed to main
+  const u = document.getElementById('updated');
+  if (u) {
+    fetch('https://api.github.com/repos/deanyao6/deanyao6.github.io/commits/main')
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(c => {
+        const d = new Date(c.commit.committer.date);
+        u.textContent = d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+      })
+      .catch(() => {});
+  }
 }
