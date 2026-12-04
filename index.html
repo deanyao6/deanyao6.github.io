@@ -80,7 +80,7 @@
         <picture>
           <source srcset="assets/img/dean.webp" type="image/webp">
           <img src="assets/img/dean.jpg" width="1000" height="1250"
-               alt="Dean Yao on the Philadelphia Art Museum steps, with the city skyline behind him.">
+               alt="Dean Yao smiling in a white Caltech soccer jersey against an orange backdrop.">
         </picture>
       </div>
 
@@ -139,7 +139,7 @@
           <li>Delivered a model-agnostic ML serving framework on Ray Serve and vLLM, replacing an internal multi-process stack of custom RPC, shared-memory transport, dispatch and submission threads, and liveness supervision. Migrated two production vision-language models end to end. Onboarding a new model is an adapter and a config in its own directory, with no framework changes.</li>
           <li>Found through kernel-level profiling that the serving engine caches vision-encoder output by image hash, causing benchmarks replaying a fixed image pool to measure inflated throughput up to 4.5× on the vision-heavy model. Rebuilt the harness for unique inputs per request, re-ran the full study, and revised that model's real capacity from roughly 51 to 12.8 QPS per GPU.</li>
           <li>Root-caused a production vision-language scoring model stalled at 12.8 QPS with the GPU 28% busy: a fallback vision-attention path that vLLM forces on Blackwell GPUs, which blocked on roughly 2,900 device-to-host reads per request. Rewrote it to read the window boundaries to the host once and run equal-length windows as batched attention calls, cutting blocking reads to about 14 per request. Throughput 12.8 to 30.2 QPS, GPU busy 28% to 93%, p50 latency 617 to 260 ms.</li>
-          <li>Measured input resolution as the dominant throughput lever for a dynamic-resolution vision model, moving throughput across a 39× range against low single-digit percentages from every serving parameter combined. Traced the rising per-token cost to quadratic attention in the vision tower, and delivered it as a priced curve for the model owner's quality versus cost decision.</li>
+          <li>Measured input resolution as the dominant throughput lever for dynamic-resolution vision models. Delivered a resolution vs. throughput priced curve for the model owner's quality versus cost decision.</li>
         </ul>
       </article>
 
@@ -154,9 +154,10 @@
           <em>Forecasting Alzheimer's progression from brain-age slopes</em> · Philadelphia, Pennsylvania
         </p>
         <ul class="bullets">
-          <li>Built a two-stage framework forecasting Alzheimer's diagnosis and brain age up to ten years past a patient's baseline MRI, using only that single scan at prediction time. Curated a 114-subject converter cohort of 840 scans from raw multi-study ADNI records and trained eleven models across five future checkpoints, writing the pipeline end to end from cohort filtering through evaluation and figures.</li>
-          <li>Designed the validation so no model was scored on a patient it had seen: patients split whole between train and test, each training patient's brain-age feature drawn out-of-fold from a model blind to them, and each checkpoint model given the baseline scan and earlier checkpoints only.</li>
-          <li>Tracked label provenance through the pipeline, flagging whether each checkpoint target was interpolated from observed scans or extrapolated past a patient's last scan. The share of extrapolated targets rose from 17% at two years to 100% at ten, so the strongest-looking scores were also the least grounded in observed data.</li>
+          <li>Curated a 114-subject cohort of 840 MRI scans from raw multi-study ADNI records, covering patients who were cognitively normal at baseline who later converted to MCI or AD. Built a two-stage framework forecasting their diagnosis and brain age up to ten years past the baseline MRI. Wrote the pipeline end to end, from cohort filtering and label construction through evaluation and figures.</li>
+          <li>Trained a cross-sectional Stage One regressor that estimates brain age as months elapsed since baseline from a single scan's regional brain volumes, and used it to project each patient's trajectory and diagnosis onto five checkpoints from 24 to 120 months.</li>
+          <li>Trained ten Stage Two checkpoint models, a diagnosis classifier and a brain-age regressor at each checkpoint, predicting from the baseline scan and earlier-checkpoint targets with every later-checkpoint column dropped.</li>
+          <li>Results showed substantial improvement in detecting mild cognitive impairment, raising MCI F1 from 0.10&ndash;0.46 with a single-scan baseline to 0.38&ndash;0.77 across the 24- to 96-month checkpoints.</li>
           <li>Advised by Professor Pratik Chaudhari.</li>
         </ul>
       </article>
@@ -179,10 +180,10 @@
       <article class="proj panel reveal">
         <div class="proj-body">
           <div class="proj-text">
-            <p class="proj-role">SalusLink (Cofounder)</p>
+            <p class="proj-role">SalusLink</p>
             <h3 class="proj-title">AI Caregiver Agent for Older Adults Living at Home</h3>
             <p>
-              Built as sole engineer an AI agent that runs short wellbeing
+              An AI agent that runs short wellbeing
               check-in calls in English and Mandarin, builds a longitudinal health
               record, and alerts family when something needs attention.
             </p>
@@ -191,8 +192,8 @@
               backed by Postgres with row-level security, including learned
               per-patient call times and a retry ladder from call to push
               notification to family alert. Every number in the monthly
-              doctor-facing summary is computed in code, with the LLM writing
-              only the narrative.
+              doctor-facing summary is computed in code, and the narrative is
+              written by an LLM.
             </p>
             <ul class="chips">
               <li class="chip">React Native</li>
@@ -481,6 +482,20 @@
     <div class="photo-strip reveal" id="photo-strip">
       <figure class="photo">
         <picture>
+          <source srcset="assets/img/photos/philly.webp" type="image/webp">
+          <img src="assets/img/photos/philly.jpg" loading="lazy" decoding="async" alt="The Philadelphia skyline over the Schuylkill River under a blue evening sky.">
+        </picture>
+        <figcaption>Schuylkill River, Philadelphia</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
+          <source srcset="assets/img/photos/nyc.webp" type="image/webp">
+          <img src="assets/img/photos/nyc.jpg" loading="lazy" decoding="async" alt="The Brooklyn Bridge and lower Manhattan skyline lit up at night.">
+        </picture>
+        <figcaption>Brooklyn Bridge, New York City</figcaption>
+      </figure>
+      <figure class="photo">
+        <picture>
           <source srcset="assets/img/photos/rocky-philadelphia.webp" type="image/webp">
           <img src="assets/img/photos/rocky-philadelphia.jpg" loading="lazy" decoding="async" alt="The Rocky statue at the Philadelphia Museum of Art with the city skyline behind it.">
         </picture>
@@ -550,7 +565,7 @@
     </div>
 
     <div class="contact-actions reveal">
-      <a class="btn btn-primary" href="assets/Dean_Yao_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+      <a class="btn btn-primary" href="assets/DY_resume.pdf" target="_blank" rel="noopener">Download résumé</a>
       <a class="btn" href="#hero">Back to the top</a>
     </div>
   </div>
