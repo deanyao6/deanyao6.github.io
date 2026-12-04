@@ -235,8 +235,68 @@
         </div>
       </article>
 
-      <!-- ============ Robot ============ -->
+      <!-- ============ Jinx ============ -->
       <article class="proj panel reveal flip">
+        <div class="proj-body">
+          <div class="proj-text">
+            <p class="proj-role">Personal project</p>
+            <h3 class="proj-title">Jinx: A Passport for Sports Fans</h3>
+            <p>
+              An iOS app that turns every game you attend into a living record:
+              your win-loss record in the stands, the stadiums you have collected
+              as stamps, and the players and moments you saw in person. It covers
+              MLB, the NFL, the NBA, MLS and college sports, and is in TestFlight.
+            </p>
+            <p>
+              Games are logged by search, by a ticket screenshot that a vision
+              model reads on the server, or by a geofenced check-in at the
+              stadium. At a game where you have no team, you pick a side before
+              a lock time and the app scores you against expectation, using Elo
+              win probabilities computed and backtested per sport. Schedules,
+              results and play-by-play come from free public sources behind one
+              provider interface, ingested by scheduled GitHub Actions into
+              Postgres with row-level security.
+            </p>
+            <ul class="chips">
+              <li class="chip">React Native</li>
+              <li class="chip">Expo</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">Supabase</li>
+              <li class="chip">Postgres</li>
+              <li class="chip">Edge Functions</li>
+              <li class="chip">GitHub Actions</li>
+              <li class="chip">Elo ratings</li>
+              <li class="chip">pgTAP</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://github.com/deanyao6/Jinx" target="_blank" rel="noopener">View the code on GitHub ↗</a>
+            </div>
+          </div>
+
+          <div class="proj-figure">
+            <div class="phones">
+              <figure class="phone phone-back">
+                <picture><source srcset="assets/img/projects/jinx-welcome.webp" type="image/webp">
+                <img src="assets/img/projects/jinx-welcome.jpg" loading="lazy" decoding="async"
+                     alt="Jinx welcome screen with sign-in options."></picture>
+              </figure>
+              <figure class="phone phone-mid">
+                <picture><source srcset="assets/img/projects/jinx-games-history.webp" type="image/webp">
+                <img src="assets/img/projects/jinx-games-history.jpg" loading="lazy" decoding="async"
+                     alt="Jinx games history, a list of attended games marked win or loss."></picture>
+              </figure>
+              <figure class="phone phone-front">
+                <picture><source srcset="assets/img/projects/jinx-passport.webp" type="image/webp">
+                <img src="assets/img/projects/jinx-passport.jpg" loading="lazy" decoding="async"
+                     alt="Jinx fan passport showing a 6-1 lifetime record, team records and stadium stamps."></picture>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ Robot ============ -->
+      <article class="proj panel reveal">
         <div class="proj-body">
           <div class="proj-text">
             <p class="proj-role">Caltech ME/EE/CS 129</p>
@@ -277,7 +337,7 @@
       </article>
 
       <!-- ============ Chest X-ray ============ -->
-      <article class="proj panel reveal">
+      <article class="proj panel reveal flip">
         <div class="proj-body">
           <div class="proj-text">
             <p class="proj-role">Caltech CS 156b</p>
@@ -369,7 +429,7 @@
       </article>
 
       <!-- ============ Political alignment ============ -->
-      <article class="proj panel reveal flip">
+      <article class="proj panel reveal">
         <div class="proj-body">
           <div class="proj-text">
             <p class="proj-role">Caltech BEM 114</p>
